@@ -7,50 +7,10 @@
       "image": "https://board.dookeela.live/wp-content/uploads/2024/07/cropped-favicon-32x32-1.png",
       "stations": [
         {
-          "name": "01:00 New Orleans Saints at Cincinnati Bengals",
-          "image": "https://static.ppvservices.st/assets/thumb/04515848d29837bb5bed84d1257c6c77-thumbnail.jpg",
-          "url": "https://ppv.st/live/nfl/2026-11-29/no-cin",
-          "referer": "https://ppv.st/live/nfl/2026-11-29/no-cin",
-          "userAgent": "Mozilla/5.0 (Linux; Android 12; Wiseplay TV Build/SQ1A.220105.002) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36",
-          "playInNatPlayer": "true"
-        },
-        {
-          "name": "01:00 New York Giants at Indianapolis Colts",
-          "image": "https://static.ppvservices.st/assets/thumb/5911dded8e6ccdfca954b885b0afe8e2-thumbnail.jpg",
-          "url": "https://ppv.st/live/nfl/2026-11-29/nyg-ind",
-          "referer": "https://ppv.st/live/nfl/2026-11-29/nyg-ind",
-          "userAgent": "Mozilla/5.0 (Linux; Android 12; Wiseplay TV Build/SQ1A.220105.002) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36",
-          "playInNatPlayer": "true"
-        },
-        {
-          "name": "01:00 New York Jets at Miami Dolphins",
-          "image": "https://static.ppvservices.st/assets/thumb/5dc3b2bb64b0b3359d07f084bc8bd2fd-thumbnail.jpg",
-          "url": "https://ppv.st/live/nfl/2026-11-29/nyj-mia",
-          "referer": "https://ppv.st/live/nfl/2026-11-29/nyj-mia",
-          "userAgent": "Mozilla/5.0 (Linux; Android 12; Wiseplay TV Build/SQ1A.220105.002) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36",
-          "playInNatPlayer": "true"
-        },
-        {
-          "name": "01:00 Atlanta Falcons at Minnesota Vikings",
-          "image": "https://static.ppvservices.st/assets/thumb/fab8e930e9ef6ad257643d965aeea32c-thumbnail.jpg",
-          "url": "https://ppv.st/live/nfl/2026-11-29/atl-min",
-          "referer": "https://ppv.st/live/nfl/2026-11-29/atl-min",
-          "userAgent": "Mozilla/5.0 (Linux; Android 12; Wiseplay TV Build/SQ1A.220105.002) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36",
-          "playInNatPlayer": "true"
-        },
-        {
-          "name": "01:00 Tennessee Titans at Jacksonville Jaguars",
-          "image": "https://static.ppvservices.st/assets/thumb/67a77fa58b7c1067df3eeb4dac46f6a5-thumbnail.jpg",
-          "url": "https://ppv.st/live/nfl/2026-11-29/ten-jax",
-          "referer": "https://ppv.st/live/nfl/2026-11-29/ten-jax",
-          "userAgent": "Mozilla/5.0 (Linux; Android 12; Wiseplay TV Build/SQ1A.220105.002) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36",
-          "playInNatPlayer": "true"
-        },
-        {
-          "name": "01:00 Baltimore Ravens at Houston Texans",
-          "image": "https://static.ppvservices.st/assets/thumb/e1ddb27c82e98dae7d3c8659d35b0075-thumbnail.jpg",
-          "url": "https://ppv.st/live/nfl/2026-11-29/bal-hou",
-          "referer": "https://ppv.st/live/nfl/2026-11-29/bal-hou",
+          "name": "01:00 NFL RedZone",
+          "image": "https://static.ppvservices.st/assets/thumb/a66bbcaa04317bdc032f473fdc8c9add-thumbnail.jpg",
+          "url": "https://ppv.st/live/nfl-redzone-33106",
+          "referer": "https://ppv.st/live/nfl-redzone-33106",
           "userAgent": "Mozilla/5.0 (Linux; Android 12; Wiseplay TV Build/SQ1A.220105.002) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36",
           "playInNatPlayer": "true"
         },
@@ -97,47 +57,9 @@
       ]
     },
     {
-      "name": "College Basketball",
-      "image": "https://board.dookeela.live/wp-content/uploads/2024/07/cropped-favicon-32x32-1.png",
-      "stations": [
-        {
-          "name": "01:00 Memphis Tigers at Dayton Flyers",
-          "image": "https://static.ppvservices.st/assets/thumb/bc04e85bdae45cb77f6d4d40f66e06e7-thumbnail.jpg",
-          "url": "https://ppv.st/live/cbb/2026-11-29/mem-day",
-          "referer": "https://ppv.st/live/cbb/2026-11-29/mem-day",
-          "userAgent": "Mozilla/5.0 (Linux; Android 12; Wiseplay TV Build/SQ1A.220105.002) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36",
-          "playInNatPlayer": "true"
-        },
-        {
-          "name": "04:00 Queens University Royals at Houston Cougars",
-          "image": "https://static.ppvservices.st/assets/thumb/cb2e07645094b5c1c3bfb3c38b76cfa4-thumbnail.jpg",
-          "url": "https://ppv.st/live/cbb/2026-11-29/quc-hou",
-          "referer": "https://ppv.st/live/cbb/2026-11-29/quc-hou",
-          "userAgent": "Mozilla/5.0 (Linux; Android 12; Wiseplay TV Build/SQ1A.220105.002) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36",
-          "playInNatPlayer": "true"
-        },
-        {
-          "name": "06:30 Rider Broncs at UConn Huskies",
-          "image": "https://static.ppvservices.st/assets/thumb/295941b8e75797d3a6ebf5364c778768-thumbnail.jpg",
-          "url": "https://ppv.st/live/cbb/2026-11-30/rid-conn",
-          "referer": "https://ppv.st/live/cbb/2026-11-30/rid-conn",
-          "userAgent": "Mozilla/5.0 (Linux; Android 12; Wiseplay TV Build/SQ1A.220105.002) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36",
-          "playInNatPlayer": "true"
-        }
-      ]
-    },
-    {
       "name": "NBA",
       "image": "https://board.dookeela.live/wp-content/uploads/2024/07/cropped-favicon-32x32-1.png",
       "stations": [
-        {
-          "name": "03:30 Miami Heat -. Cleveland Cavaliers",
-          "image": "https://static.ppvservices.st/assets/thumb/4a56361ce0e0de05042b64a58a980b89-thumbnail.jpg",
-          "url": "https://ppv.st/live/nba/2026-11-29/mia-cle",
-          "referer": "https://ppv.st/live/nba/2026-11-29/mia-cle",
-          "userAgent": "Mozilla/5.0 (Linux; Android 12; Wiseplay TV Build/SQ1A.220105.002) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36",
-          "playInNatPlayer": "true"
-        },
         {
           "name": "04:00 Los Angeles Lakers -. Memphis Grizzlies",
           "image": "https://static.ppvservices.st/assets/thumb/83aaa97845449755481889c3826c1413-thumbnail.jpg",
@@ -269,126 +191,22 @@
       ]
     },
     {
-      "name": "Darts",
+      "name": "College Basketball",
       "image": "https://board.dookeela.live/wp-content/uploads/2024/07/cropped-favicon-32x32-1.png",
       "stations": [
         {
-          "name": "20:00 Players Championship Finals | Day 3 Session 1",
-          "image": "https://static.ppvservices.st/assets/thumb/aaceb79bab84f3b63d778d5ec12c796b-thumbnail.jpg",
-          "url": "https://ppv.st/live/players-championship-finals--day-3-session-1-33045",
-          "referer": "https://ppv.st/live/players-championship-finals--day-3-session-1-33045",
+          "name": "04:00 Queens University Royals at Houston Cougars",
+          "image": "https://static.ppvservices.st/assets/thumb/cb2e07645094b5c1c3bfb3c38b76cfa4-thumbnail.jpg",
+          "url": "https://ppv.st/live/cbb/2026-11-29/quc-hou",
+          "referer": "https://ppv.st/live/cbb/2026-11-29/quc-hou",
           "userAgent": "Mozilla/5.0 (Linux; Android 12; Wiseplay TV Build/SQ1A.220105.002) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36",
           "playInNatPlayer": "true"
         },
         {
-          "name": "02:00 Players Championship Finals | Day 3 Session 2",
-          "image": "https://static.ppvservices.st/assets/thumb/aaceb79bab84f3b63d778d5ec12c796b-thumbnail.jpg",
-          "url": "https://ppv.st/live/players-championship-finals--day-3-session-2-33047",
-          "referer": "https://ppv.st/live/players-championship-finals--day-3-session-2-33047",
-          "userAgent": "Mozilla/5.0 (Linux; Android 12; Wiseplay TV Build/SQ1A.220105.002) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36",
-          "playInNatPlayer": "true"
-        }
-      ]
-    },
-    {
-      "name": "Bundesliga",
-      "image": "https://board.dookeela.live/wp-content/uploads/2024/07/cropped-favicon-32x32-1.png",
-      "stations": [
-        {
-          "name": "21:30 SC Freiburg -. RB Leipzig",
-          "image": "https://static.ppvservices.st/assets/thumb/89de945b950b4ae468218da011951e37-thumbnail.jpg",
-          "url": "https://ppv.st/live/bundesliga/2026-11-29/scf-rbl",
-          "referer": "https://ppv.st/live/bundesliga/2026-11-29/scf-rbl",
-          "userAgent": "Mozilla/5.0 (Linux; Android 12; Wiseplay TV Build/SQ1A.220105.002) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36",
-          "playInNatPlayer": "true"
-        },
-        {
-          "name": "23:30 TSG Hoffenheim -. FC Augsburg",
-          "image": "https://static.ppvservices.st/assets/thumb/9a2353c7078d2d5b1b9273a71c0c9ae3-thumbnail.jpg",
-          "url": "https://ppv.st/live/bundesliga/2026-11-29/tsg-fca",
-          "referer": "https://ppv.st/live/bundesliga/2026-11-29/tsg-fca",
-          "userAgent": "Mozilla/5.0 (Linux; Android 12; Wiseplay TV Build/SQ1A.220105.002) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36",
-          "playInNatPlayer": "true"
-        },
-        {
-          "name": "01:30 Borussia Dortmund -. Bayer Leverkusen",
-          "image": "https://static.ppvservices.st/assets/thumb/5caed2d07f286a819ad165d21b241451-thumbnail.jpg",
-          "url": "https://ppv.st/live/bundesliga/2026-11-29/dor-b04",
-          "referer": "https://ppv.st/live/bundesliga/2026-11-29/dor-b04",
-          "userAgent": "Mozilla/5.0 (Linux; Android 12; Wiseplay TV Build/SQ1A.220105.002) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36",
-          "playInNatPlayer": "true"
-        }
-      ]
-    },
-    {
-      "name": "LaLiga",
-      "image": "https://board.dookeela.live/wp-content/uploads/2024/07/cropped-favicon-32x32-1.png",
-      "stations": [
-        {
-          "name": "22:15 Deportivo -. Barcelona",
-          "image": "https://static.ppvservices.st/assets/thumb/c6feda10e574eec750f56041f2924759-thumbnail.jpg",
-          "url": "https://ppv.st/live/laliga/2026-11-29/dep-bar",
-          "referer": "https://ppv.st/live/laliga/2026-11-29/dep-bar",
-          "userAgent": "Mozilla/5.0 (Linux; Android 12; Wiseplay TV Build/SQ1A.220105.002) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36",
-          "playInNatPlayer": "true"
-        },
-        {
-          "name": "00:30 Celta Vigo -. Villarreal",
-          "image": "https://static.ppvservices.st/assets/thumb/c894ec81b5542d753ddd9b43ad7cfc26-thumbnail.jpg",
-          "url": "https://ppv.st/live/laliga/2026-11-29/cel-vil",
-          "referer": "https://ppv.st/live/laliga/2026-11-29/cel-vil",
-          "userAgent": "Mozilla/5.0 (Linux; Android 12; Wiseplay TV Build/SQ1A.220105.002) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36",
-          "playInNatPlayer": "true"
-        },
-        {
-          "name": "03:00 Real Sociedad -. Sevilla",
-          "image": "https://static.ppvservices.st/assets/thumb/c94709c546e082312d4a6a39b6908ab3-thumbnail.jpg",
-          "url": "https://ppv.st/live/laliga/2026-11-29/rso-sev",
-          "referer": "https://ppv.st/live/laliga/2026-11-29/rso-sev",
-          "userAgent": "Mozilla/5.0 (Linux; Android 12; Wiseplay TV Build/SQ1A.220105.002) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36",
-          "playInNatPlayer": "true"
-        },
-        {
-          "name": "03:00 Espanyol -. Getafe",
-          "image": "https://static.ppvservices.st/assets/thumb/a22f135898bdb59ff43fd1966f745ba1-thumbnail.jpg",
-          "url": "https://ppv.st/live/laliga/2026-11-30/esp-get",
-          "referer": "https://ppv.st/live/laliga/2026-11-30/esp-get",
-          "userAgent": "Mozilla/5.0 (Linux; Android 12; Wiseplay TV Build/SQ1A.220105.002) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36",
-          "playInNatPlayer": "true"
-        }
-      ]
-    },
-    {
-      "name": "Eredivisie",
-      "image": "https://board.dookeela.live/wp-content/uploads/2024/07/cropped-favicon-32x32-1.png",
-      "stations": [
-        {
-          "name": "22:45 PEC Zwolle -. AZ Alkmaar",
-          "image": "https://static.ppvservices.st/assets/thumb/b1e9384e10f82b464e3ed6133421edc6-thumbnail.jpg",
-          "url": "https://ppv.st/live/eredivisie/2026-11-29/pec-az",
-          "referer": "https://ppv.st/live/eredivisie/2026-11-29/pec-az",
-          "userAgent": "Mozilla/5.0 (Linux; Android 12; Wiseplay TV Build/SQ1A.220105.002) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36",
-          "playInNatPlayer": "true"
-        },
-        {
-          "name": "02:00 NEC Nijmegen -. FC Twente",
-          "image": "https://static.ppvservices.st/assets/thumb/35085efea6f0b4e308787f6bc4c2c3e6-thumbnail.jpg",
-          "url": "https://ppv.st/live/eredivisie/2026-11-29/nec-twe",
-          "referer": "https://ppv.st/live/eredivisie/2026-11-29/nec-twe",
-          "userAgent": "Mozilla/5.0 (Linux; Android 12; Wiseplay TV Build/SQ1A.220105.002) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36",
-          "playInNatPlayer": "true"
-        }
-      ]
-    },
-    {
-      "name": "Premier League",
-      "image": "https://board.dookeela.live/wp-content/uploads/2024/07/cropped-favicon-32x32-1.png",
-      "stations": [
-        {
-          "name": "23:30 Arsenal -. Manchester City",
-          "image": "https://static.ppvservices.st/assets/thumb/d1a0da2b6128776baa051c29376b46e9-thumbnail.jpg",
-          "url": "https://ppv.st/live/pl/2026-11-29/ars-mci",
-          "referer": "https://ppv.st/live/pl/2026-11-29/ars-mci",
+          "name": "06:30 Rider Broncs at UConn Huskies",
+          "image": "https://static.ppvservices.st/assets/thumb/295941b8e75797d3a6ebf5364c778768-thumbnail.jpg",
+          "url": "https://ppv.st/live/cbb/2026-11-30/rid-conn",
+          "referer": "https://ppv.st/live/cbb/2026-11-30/rid-conn",
           "userAgent": "Mozilla/5.0 (Linux; Android 12; Wiseplay TV Build/SQ1A.220105.002) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36",
           "playInNatPlayer": "true"
         }
@@ -398,22 +216,6 @@
       "name": "Serie A",
       "image": "https://board.dookeela.live/wp-content/uploads/2024/07/cropped-favicon-32x32-1.png",
       "stations": [
-        {
-          "name": "00:00 AS Roma -. Monza",
-          "image": "https://static.ppvservices.st/assets/thumb/cdb15cb20a0bdaec01226b941f076230-thumbnail.jpg",
-          "url": "https://ppv.st/live/seriea/2026-11-29/roma-mon",
-          "referer": "https://ppv.st/live/seriea/2026-11-29/roma-mon",
-          "userAgent": "Mozilla/5.0 (Linux; Android 12; Wiseplay TV Build/SQ1A.220105.002) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36",
-          "playInNatPlayer": "true"
-        },
-        {
-          "name": "02:45 Como -. Juventus",
-          "image": "https://static.ppvservices.st/assets/thumb/cd1f89ba736e180d1377203cba11f055-thumbnail.jpg",
-          "url": "https://ppv.st/live/seriea/2026-11-29/como-juv",
-          "referer": "https://ppv.st/live/seriea/2026-11-29/como-juv",
-          "userAgent": "Mozilla/5.0 (Linux; Android 12; Wiseplay TV Build/SQ1A.220105.002) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36",
-          "playInNatPlayer": "true"
-        },
         {
           "name": "00:30 Lecce -. Atalanta",
           "image": "https://static.ppvservices.st/assets/thumb/d82e4fbb8144264f2e594561c160ab5a-thumbnail.jpg",
@@ -433,17 +235,23 @@
       ]
     },
     {
-      "name": "NHL",
+      "name": "LaLiga",
       "image": "https://board.dookeela.live/wp-content/uploads/2024/07/cropped-favicon-32x32-1.png",
       "stations": [
         {
-          "name": "02:00 Minnesota Wild -. Chicago Blackhawks",
-          "image": "https://static.ppvservices.st/assets/thumb/912e6703cc418686a3183b303a823f43-thumbnail.jpg",
-          "url": "https://ppv.st/live/nhl/2026-11-29/min-chi",
-          "referer": "https://ppv.st/live/nhl/2026-11-29/min-chi",
+          "name": "03:00 Espanyol -. Getafe",
+          "image": "https://static.ppvservices.st/assets/thumb/a22f135898bdb59ff43fd1966f745ba1-thumbnail.jpg",
+          "url": "https://ppv.st/live/laliga/2026-11-30/esp-get",
+          "referer": "https://ppv.st/live/laliga/2026-11-30/esp-get",
           "userAgent": "Mozilla/5.0 (Linux; Android 12; Wiseplay TV Build/SQ1A.220105.002) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36",
           "playInNatPlayer": "true"
-        },
+        }
+      ]
+    },
+    {
+      "name": "NHL",
+      "image": "https://board.dookeela.live/wp-content/uploads/2024/07/cropped-favicon-32x32-1.png",
+      "stations": [
         {
           "name": "05:00 Vancouver Canucks -. Boston Bruins",
           "image": "https://static.ppvservices.st/assets/thumb/8e25bfa56111f15a4dd42cc2044a1a8f-thumbnail.jpg",
@@ -463,20 +271,6 @@
           "image": "https://static.ppvservices.st/assets/thumb/b34215465588fabefc5ed64051b4f8fc-thumbnail.jpg",
           "url": "https://ppv.st/live/kill-tony-live-new-years-eve-2026-33049",
           "referer": "https://ppv.st/live/kill-tony-live-new-years-eve-2026-33049",
-          "userAgent": "Mozilla/5.0 (Linux; Android 12; Wiseplay TV Build/SQ1A.220105.002) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36",
-          "playInNatPlayer": "true"
-        }
-      ]
-    },
-    {
-      "name": "Formula 1",
-      "image": "https://board.dookeela.live/wp-content/uploads/2024/07/cropped-favicon-32x32-1.png",
-      "stations": [
-        {
-          "name": "23:00 Qatar Grand Prix - Race",
-          "image": "https://static.ppvservices.st/assets/thumb/1c101a2bf68991031fd1361be6bb57cb-thumbnail.jpg",
-          "url": "https://ppv.st/live/f1/2026/qatar/race",
-          "referer": "https://ppv.st/live/f1/2026/qatar/race",
           "userAgent": "Mozilla/5.0 (Linux; Android 12; Wiseplay TV Build/SQ1A.220105.002) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36",
           "playInNatPlayer": "true"
         }

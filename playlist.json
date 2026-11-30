@@ -383,14 +383,6 @@
       "image": "https://board.dookeela.live/wp-content/uploads/2024/07/cropped-favicon-32x32-1.png",
       "stations": [
         {
-          "name": "00:30 Lecce -. Atalanta",
-          "image": "https://static.ppvservices.st/assets/thumb/d82e4fbb8144264f2e594561c160ab5a-thumbnail.jpg",
-          "url": "https://ppv.st/live/seriea/2026-11-30/lec-ata",
-          "referer": "https://ppv.st/live/seriea/2026-11-30/lec-ata",
-          "userAgent": "Mozilla/5.0 (Linux; Android 12; Wiseplay TV Build/SQ1A.220105.002) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36",
-          "playInNatPlayer": "true"
-        },
-        {
           "name": "02:45 Cagliari -. AC Milan",
           "image": "https://static.ppvservices.st/assets/thumb/735b4ac3c0ad525e27ad794bdbf4a090-thumbnail.jpg",
           "url": "https://ppv.st/live/seriea/2026-11-30/cag-mil",

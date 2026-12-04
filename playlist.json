@@ -165,52 +165,6 @@
       ]
     },
     {
-      "name": "NBL",
-      "image": "https://board.dookeela.live/wp-content/uploads/2024/07/cropped-favicon-32x32-1.png",
-      "stations": [
-        {
-          "name": "13:30 New Zealand Breakers -. Melbourne United",
-          "image": "https://static.ppvservices.st/assets/thumb/2d8e89d410c38f7cb62e249bd1e3e488-thumbnail.jpg",
-          "url": "https://ppv.st/live/nbl/2026-12-04/nzl-mel",
-          "referer": "https://ppv.st/live/nbl/2026-12-04/nzl-mel",
-          "userAgent": "Mozilla/5.0 (Linux; Android 12; Wiseplay TV Build/SQ1A.220105.002) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36",
-          "playInNatPlayer": "true"
-        },
-        {
-          "name": "15:30 Illawarra Hawks -. Sydney Kings",
-          "image": "https://static.ppvservices.st/assets/thumb/158910895bad35a6626182e0ab01d626-thumbnail.jpg",
-          "url": "https://ppv.st/live/nbl/2026-12-04/hwk-syd",
-          "referer": "https://ppv.st/live/nbl/2026-12-04/hwk-syd",
-          "userAgent": "Mozilla/5.0 (Linux; Android 12; Wiseplay TV Build/SQ1A.220105.002) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36",
-          "playInNatPlayer": "true"
-        },
-        {
-          "name": "13:30 Cairns Taipans -. South East Melbourne Phoenix",
-          "image": "https://static.ppvservices.st/assets/thumb/66810d9a275fc3627ea6c42a5338a011-thumbnail.jpg",
-          "url": "https://ppv.st/live/nbl/2026-12-05/cns-pnx",
-          "referer": "https://ppv.st/live/nbl/2026-12-05/cns-pnx",
-          "userAgent": "Mozilla/5.0 (Linux; Android 12; Wiseplay TV Build/SQ1A.220105.002) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36",
-          "playInNatPlayer": "true"
-        },
-        {
-          "name": "15:30 Adelaide 36ers -. Tasmania JackJumpers",
-          "image": "https://static.ppvservices.st/assets/thumb/e54113568595308d4d53de736f3fc012-thumbnail.jpg",
-          "url": "https://ppv.st/live/nbl/2026-12-05/adl-tas",
-          "referer": "https://ppv.st/live/nbl/2026-12-05/adl-tas",
-          "userAgent": "Mozilla/5.0 (Linux; Android 12; Wiseplay TV Build/SQ1A.220105.002) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36",
-          "playInNatPlayer": "true"
-        },
-        {
-          "name": "11:00 Melbourne United -. Brisbane Bullets",
-          "image": "https://static.ppvservices.st/assets/thumb/0ef0c269f8c8e2da7252b29e2932d128-thumbnail.jpg",
-          "url": "https://ppv.st/live/nbl/2026-12-06/mel-bri",
-          "referer": "https://ppv.st/live/nbl/2026-12-06/mel-bri",
-          "userAgent": "Mozilla/5.0 (Linux; Android 12; Wiseplay TV Build/SQ1A.220105.002) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36",
-          "playInNatPlayer": "true"
-        }
-      ]
-    },
-    {
       "name": "NBA",
       "image": "https://board.dookeela.live/wp-content/uploads/2024/07/cropped-favicon-32x32-1.png",
       "stations": [
@@ -353,6 +307,36 @@
           "image": "https://static.ppvservices.st/assets/thumb/9b64abc43a54e730e461443da173b51d-thumbnail.jpg",
           "url": "https://ppv.st/live/cbb/2026-12-05/gonz-ucla",
           "referer": "https://ppv.st/live/cbb/2026-12-05/gonz-ucla",
+          "userAgent": "Mozilla/5.0 (Linux; Android 12; Wiseplay TV Build/SQ1A.220105.002) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36",
+          "playInNatPlayer": "true"
+        }
+      ]
+    },
+    {
+      "name": "NBL",
+      "image": "https://board.dookeela.live/wp-content/uploads/2024/07/cropped-favicon-32x32-1.png",
+      "stations": [
+        {
+          "name": "13:30 Cairns Taipans -. South East Melbourne Phoenix",
+          "image": "https://static.ppvservices.st/assets/thumb/66810d9a275fc3627ea6c42a5338a011-thumbnail.jpg",
+          "url": "https://ppv.st/live/nbl/2026-12-05/cns-pnx",
+          "referer": "https://ppv.st/live/nbl/2026-12-05/cns-pnx",
+          "userAgent": "Mozilla/5.0 (Linux; Android 12; Wiseplay TV Build/SQ1A.220105.002) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36",
+          "playInNatPlayer": "true"
+        },
+        {
+          "name": "15:30 Adelaide 36ers -. Tasmania JackJumpers",
+          "image": "https://static.ppvservices.st/assets/thumb/e54113568595308d4d53de736f3fc012-thumbnail.jpg",
+          "url": "https://ppv.st/live/nbl/2026-12-05/adl-tas",
+          "referer": "https://ppv.st/live/nbl/2026-12-05/adl-tas",
+          "userAgent": "Mozilla/5.0 (Linux; Android 12; Wiseplay TV Build/SQ1A.220105.002) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36",
+          "playInNatPlayer": "true"
+        },
+        {
+          "name": "11:00 Melbourne United -. Brisbane Bullets",
+          "image": "https://static.ppvservices.st/assets/thumb/0ef0c269f8c8e2da7252b29e2932d128-thumbnail.jpg",
+          "url": "https://ppv.st/live/nbl/2026-12-06/mel-bri",
+          "referer": "https://ppv.st/live/nbl/2026-12-06/mel-bri",
           "userAgent": "Mozilla/5.0 (Linux; Android 12; Wiseplay TV Build/SQ1A.220105.002) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36",
           "playInNatPlayer": "true"
         }
@@ -911,6 +895,36 @@
           "image": "https://static.ppvservices.st/assets/thumb/b34215465588fabefc5ed64051b4f8fc-thumbnail.jpg",
           "url": "https://ppv.st/live/kill-tony-live-new-years-eve-2026-33049",
           "referer": "https://ppv.st/live/kill-tony-live-new-years-eve-2026-33049",
+          "userAgent": "Mozilla/5.0 (Linux; Android 12; Wiseplay TV Build/SQ1A.220105.002) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36",
+          "playInNatPlayer": "true"
+        }
+      ]
+    },
+    {
+      "name": "Formula 1",
+      "image": "https://board.dookeela.live/wp-content/uploads/2024/07/cropped-favicon-32x32-1.png",
+      "stations": [
+        {
+          "name": "17:30 Abu Dhabi Grand Prix - Practice 3",
+          "image": "https://static.ppvservices.st/assets/thumb/2a02d4884eb36e35a467275cf5a542b0-thumbnail.jpg",
+          "url": "https://ppv.st/live/f1/2026/united-arab-emirates/fp3",
+          "referer": "https://ppv.st/live/f1/2026/united-arab-emirates/fp3",
+          "userAgent": "Mozilla/5.0 (Linux; Android 12; Wiseplay TV Build/SQ1A.220105.002) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36",
+          "playInNatPlayer": "true"
+        },
+        {
+          "name": "21:00 Abu Dhabi Grand Prix - Qualifying",
+          "image": "https://static.ppvservices.st/assets/thumb/b7a0d5b7555c4e41536793ebce3150af-thumbnail.jpg",
+          "url": "https://ppv.st/live/f1/2026/united-arab-emirates/qualifying",
+          "referer": "https://ppv.st/live/f1/2026/united-arab-emirates/qualifying",
+          "userAgent": "Mozilla/5.0 (Linux; Android 12; Wiseplay TV Build/SQ1A.220105.002) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36",
+          "playInNatPlayer": "true"
+        },
+        {
+          "name": "20:00 Abu Dhabi Grand Prix - Race",
+          "image": "https://static.ppvservices.st/assets/thumb/e975cefdb37f3bde150f03d2b195e7c3-thumbnail.jpg",
+          "url": "https://ppv.st/live/f1/2026/united-arab-emirates/race",
+          "referer": "https://ppv.st/live/f1/2026/united-arab-emirates/race",
           "userAgent": "Mozilla/5.0 (Linux; Android 12; Wiseplay TV Build/SQ1A.220105.002) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36",
           "playInNatPlayer": "true"
         }

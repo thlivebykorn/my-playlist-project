@@ -7,14 +7,6 @@
       "image": "https://board.dookeela.live/wp-content/uploads/2024/07/cropped-favicon-32x32-1.png",
       "stations": [
         {
-          "name": "00:00 Wake Forest Demon Deacons at Miami Hurricanes",
-          "image": "https://static.ppvservices.st/assets/thumb/55b7ff1057d44307954bc79485f80571-thumbnail.jpg",
-          "url": "https://ppv.st/live/cfb/2026-12-05/wake-mia",
-          "referer": "https://ppv.st/live/cfb/2026-12-05/wake-mia",
-          "userAgent": "Mozilla/5.0 (Linux; Android 12; Wiseplay TV Build/SQ1A.220105.002) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36",
-          "playInNatPlayer": "true"
-        },
-        {
           "name": "04:00 Texas Longhorns at Georgia Bulldogs",
           "image": "https://static.ppvservices.st/assets/thumb/fc82038823b04771c7bdd73ea1b159f9-thumbnail.jpg",
           "url": "https://ppv.st/live/cfb/2026-12-05/tex-uga",
@@ -146,30 +138,6 @@
       "name": "College Basketball",
       "image": "https://board.dookeela.live/wp-content/uploads/2024/07/cropped-favicon-32x32-1.png",
       "stations": [
-        {
-          "name": "00:00 Arizona Wildcats at St. John's Red Storm",
-          "image": "https://static.ppvservices.st/assets/thumb/7050d2aec03a37e8f98981bb1cf2f28f-thumbnail.jpg",
-          "url": "https://ppv.st/live/cbb/2026-12-05/ariz-sju",
-          "referer": "https://ppv.st/live/cbb/2026-12-05/ariz-sju",
-          "userAgent": "Mozilla/5.0 (Linux; Android 12; Wiseplay TV Build/SQ1A.220105.002) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36",
-          "playInNatPlayer": "true"
-        },
-        {
-          "name": "00:00 Louisville Cardinals at Michigan Wolverines",
-          "image": "https://static.ppvservices.st/assets/thumb/c09deafb2618e6966dd5d8f6be5b523d-thumbnail.jpg",
-          "url": "https://ppv.st/live/cbb/2026-12-05/lou-mich",
-          "referer": "https://ppv.st/live/cbb/2026-12-05/lou-mich",
-          "userAgent": "Mozilla/5.0 (Linux; Android 12; Wiseplay TV Build/SQ1A.220105.002) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36",
-          "playInNatPlayer": "true"
-        },
-        {
-          "name": "01:00 Nebraska Cornhuskers at Creighton Bluejays",
-          "image": "https://static.ppvservices.st/assets/thumb/f082e885dd0af8468ab71f64252e7f21-thumbnail.jpg",
-          "url": "https://ppv.st/live/cbb/2026-12-05/neb-crei",
-          "referer": "https://ppv.st/live/cbb/2026-12-05/neb-crei",
-          "userAgent": "Mozilla/5.0 (Linux; Android 12; Wiseplay TV Build/SQ1A.220105.002) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36",
-          "playInNatPlayer": "true"
-        },
         {
           "name": "02:00 Hofstra Pride at LSU Tigers",
           "image": "https://static.ppvservices.st/assets/thumb/8389473ba311b95a11788890b728b8d3-thumbnail.jpg",
@@ -397,189 +365,9 @@
       ]
     },
     {
-      "name": "Premier League",
-      "image": "https://board.dookeela.live/wp-content/uploads/2024/07/cropped-favicon-32x32-1.png",
-      "stations": [
-        {
-          "name": "19:30 Chelsea -. Liverpool",
-          "image": "https://static.ppvservices.st/assets/thumb/84c9da9953e0f36486ca09573b558b21-thumbnail.jpg",
-          "url": "https://ppv.st/live/pl/2026-12-05/che-liv",
-          "referer": "https://ppv.st/live/pl/2026-12-05/che-liv",
-          "userAgent": "Mozilla/5.0 (Linux; Android 12; Wiseplay TV Build/SQ1A.220105.002) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36",
-          "playInNatPlayer": "true"
-        },
-        {
-          "name": "22:00 AFC Bournemouth -. Hull City",
-          "image": "https://static.ppvservices.st/assets/thumb/bfb4200b89e061a9b981e3d735400c05-thumbnail.jpg",
-          "url": "https://ppv.st/live/pl/2026-12-05/bou-hul",
-          "referer": "https://ppv.st/live/pl/2026-12-05/bou-hul",
-          "userAgent": "Mozilla/5.0 (Linux; Android 12; Wiseplay TV Build/SQ1A.220105.002) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36",
-          "playInNatPlayer": "true"
-        },
-        {
-          "name": "22:00 Aston Villa -. Crystal Palace",
-          "image": "https://static.ppvservices.st/assets/thumb/979215d240c8a3bf8ab18e9e3a162c9c-thumbnail.jpg",
-          "url": "https://ppv.st/live/pl/2026-12-05/avl-cry",
-          "referer": "https://ppv.st/live/pl/2026-12-05/avl-cry",
-          "userAgent": "Mozilla/5.0 (Linux; Android 12; Wiseplay TV Build/SQ1A.220105.002) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36",
-          "playInNatPlayer": "true"
-        },
-        {
-          "name": "22:00 Leeds United -. Ipswich Town",
-          "image": "https://static.ppvservices.st/assets/thumb/e4495cefe2cf53084972cee05e682376-thumbnail.jpg",
-          "url": "https://ppv.st/live/pl/2026-12-05/lee-ips",
-          "referer": "https://ppv.st/live/pl/2026-12-05/lee-ips",
-          "userAgent": "Mozilla/5.0 (Linux; Android 12; Wiseplay TV Build/SQ1A.220105.002) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36",
-          "playInNatPlayer": "true"
-        },
-        {
-          "name": "22:00 Manchester United -. Coventry City",
-          "image": "https://static.ppvservices.st/assets/thumb/07ce678de48b34ab5dacee04e37d9e2e-thumbnail.jpg",
-          "url": "https://ppv.st/live/pl/2026-12-05/mun-cov",
-          "referer": "https://ppv.st/live/pl/2026-12-05/mun-cov",
-          "userAgent": "Mozilla/5.0 (Linux; Android 12; Wiseplay TV Build/SQ1A.220105.002) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36",
-          "playInNatPlayer": "true"
-        },
-        {
-          "name": "00:30 Nottingham Forest -. Brighton & Hove Albion",
-          "image": "https://static.ppvservices.st/assets/thumb/faf2cc2691170ec6587d74cb57c3e75c-thumbnail.jpg",
-          "url": "https://ppv.st/live/pl/2026-12-05/nfo-bha",
-          "referer": "https://ppv.st/live/pl/2026-12-05/nfo-bha",
-          "userAgent": "Mozilla/5.0 (Linux; Android 12; Wiseplay TV Build/SQ1A.220105.002) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36",
-          "playInNatPlayer": "true"
-        },
-        {
-          "name": "03:00 Brentford -. Manchester City",
-          "image": "https://static.ppvservices.st/assets/thumb/23489b01a62172fa035abc096808c8ed-thumbnail.jpg",
-          "url": "https://ppv.st/live/pl/2026-12-05/bre-mci",
-          "referer": "https://ppv.st/live/pl/2026-12-05/bre-mci",
-          "userAgent": "Mozilla/5.0 (Linux; Android 12; Wiseplay TV Build/SQ1A.220105.002) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36",
-          "playInNatPlayer": "true"
-        },
-        {
-          "name": "21:00 Everton -. Fulham",
-          "image": "https://static.ppvservices.st/assets/thumb/67286dc502b5b295229d77bae58166c7-thumbnail.jpg",
-          "url": "https://ppv.st/live/pl/2026-12-06/eve-ful",
-          "referer": "https://ppv.st/live/pl/2026-12-06/eve-ful",
-          "userAgent": "Mozilla/5.0 (Linux; Android 12; Wiseplay TV Build/SQ1A.220105.002) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36",
-          "playInNatPlayer": "true"
-        },
-        {
-          "name": "21:00 Newcastle United -. Sunderland",
-          "image": "https://static.ppvservices.st/assets/thumb/e4c48d036032e5e3a0d32f1e8a59e7f4-thumbnail.jpg",
-          "url": "https://ppv.st/live/pl/2026-12-06/new-sun",
-          "referer": "https://ppv.st/live/pl/2026-12-06/new-sun",
-          "userAgent": "Mozilla/5.0 (Linux; Android 12; Wiseplay TV Build/SQ1A.220105.002) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36",
-          "playInNatPlayer": "true"
-        },
-        {
-          "name": "23:30 Tottenham Hotspur -. Arsenal",
-          "image": "https://static.ppvservices.st/assets/thumb/d3a1dbf18001545c2133d62ed3029266-thumbnail.jpg",
-          "url": "https://ppv.st/live/pl/2026-12-06/tot-ars",
-          "referer": "https://ppv.st/live/pl/2026-12-06/tot-ars",
-          "userAgent": "Mozilla/5.0 (Linux; Android 12; Wiseplay TV Build/SQ1A.220105.002) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36",
-          "playInNatPlayer": "true"
-        }
-      ]
-    },
-    {
-      "name": "LaLiga",
-      "image": "https://board.dookeela.live/wp-content/uploads/2024/07/cropped-favicon-32x32-1.png",
-      "stations": [
-        {
-          "name": "20:00 Racing Santander -. Deportivo",
-          "image": "https://static.ppvservices.st/assets/thumb/f8e5690ee34e02ee9edfb59b95eb4efe-thumbnail.jpg",
-          "url": "https://ppv.st/live/laliga/2026-12-05/rac-dep",
-          "referer": "https://ppv.st/live/laliga/2026-12-05/rac-dep",
-          "userAgent": "Mozilla/5.0 (Linux; Android 12; Wiseplay TV Build/SQ1A.220105.002) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36",
-          "playInNatPlayer": "true"
-        },
-        {
-          "name": "22:15 Rayo Vallecano -. Levante",
-          "image": "https://static.ppvservices.st/assets/thumb/ec007181a6b116ae57ec68869aeea0d2-thumbnail.jpg",
-          "url": "https://ppv.st/live/laliga/2026-12-05/ray-lev",
-          "referer": "https://ppv.st/live/laliga/2026-12-05/ray-lev",
-          "userAgent": "Mozilla/5.0 (Linux; Android 12; Wiseplay TV Build/SQ1A.220105.002) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36",
-          "playInNatPlayer": "true"
-        },
-        {
-          "name": "00:30 Villarreal -. Real Sociedad",
-          "image": "https://static.ppvservices.st/assets/thumb/05beb6af531c6a76c1cdd58458ad66f1-thumbnail.jpg",
-          "url": "https://ppv.st/live/laliga/2026-12-05/vil-rso",
-          "referer": "https://ppv.st/live/laliga/2026-12-05/vil-rso",
-          "userAgent": "Mozilla/5.0 (Linux; Android 12; Wiseplay TV Build/SQ1A.220105.002) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36",
-          "playInNatPlayer": "true"
-        },
-        {
-          "name": "03:00 Barcelona -. Celta Vigo",
-          "image": "https://static.ppvservices.st/assets/thumb/baab0ccac534acf1c57f3f86328a796b-thumbnail.jpg",
-          "url": "https://ppv.st/live/laliga/2026-12-05/bar-cel",
-          "referer": "https://ppv.st/live/laliga/2026-12-05/bar-cel",
-          "userAgent": "Mozilla/5.0 (Linux; Android 12; Wiseplay TV Build/SQ1A.220105.002) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36",
-          "playInNatPlayer": "true"
-        },
-        {
-          "name": "20:00 Osasuna -. Elche",
-          "image": "https://static.ppvservices.st/assets/thumb/62d143162cb32f64ef3a7a32d3e4c448-thumbnail.jpg",
-          "url": "https://ppv.st/live/laliga/2026-12-06/osa-elc",
-          "referer": "https://ppv.st/live/laliga/2026-12-06/osa-elc",
-          "userAgent": "Mozilla/5.0 (Linux; Android 12; Wiseplay TV Build/SQ1A.220105.002) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36",
-          "playInNatPlayer": "true"
-        },
-        {
-          "name": "22:15 Athletic Club -. Real Madrid",
-          "image": "https://static.ppvservices.st/assets/thumb/43831e45d98f3b66c849afaa9cd7012b-thumbnail.jpg",
-          "url": "https://ppv.st/live/laliga/2026-12-06/ath-rma",
-          "referer": "https://ppv.st/live/laliga/2026-12-06/ath-rma",
-          "userAgent": "Mozilla/5.0 (Linux; Android 12; Wiseplay TV Build/SQ1A.220105.002) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36",
-          "playInNatPlayer": "true"
-        },
-        {
-          "name": "00:30 Getafe -. Valencia",
-          "image": "https://static.ppvservices.st/assets/thumb/8e9c3bb9a1c5a83e941600fb761aa354-thumbnail.jpg",
-          "url": "https://ppv.st/live/laliga/2026-12-06/get-val",
-          "referer": "https://ppv.st/live/laliga/2026-12-06/get-val",
-          "userAgent": "Mozilla/5.0 (Linux; Android 12; Wiseplay TV Build/SQ1A.220105.002) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36",
-          "playInNatPlayer": "true"
-        },
-        {
-          "name": "03:00 Atlético Madrid -. Real Betis",
-          "image": "https://static.ppvservices.st/assets/thumb/176b2bd2bb4d721911a734ac71d53e07-thumbnail.jpg",
-          "url": "https://ppv.st/live/laliga/2026-12-06/atm-bet",
-          "referer": "https://ppv.st/live/laliga/2026-12-06/atm-bet",
-          "userAgent": "Mozilla/5.0 (Linux; Android 12; Wiseplay TV Build/SQ1A.220105.002) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36",
-          "playInNatPlayer": "true"
-        },
-        {
-          "name": "03:00 Sevilla -. Málaga",
-          "image": "https://static.ppvservices.st/assets/thumb/19151fa4bd44effda1cd8c21b7bf97db-thumbnail.jpg",
-          "url": "https://ppv.st/live/laliga/2026-12-07/sev-mcf",
-          "referer": "https://ppv.st/live/laliga/2026-12-07/sev-mcf",
-          "userAgent": "Mozilla/5.0 (Linux; Android 12; Wiseplay TV Build/SQ1A.220105.002) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36",
-          "playInNatPlayer": "true"
-        }
-      ]
-    },
-    {
       "name": "Serie A",
       "image": "https://board.dookeela.live/wp-content/uploads/2024/07/cropped-favicon-32x32-1.png",
       "stations": [
-        {
-          "name": "21:00 Monza -. Como",
-          "image": "https://static.ppvservices.st/assets/thumb/5cb2778a2c043909292dbcb738dbc36f-thumbnail.jpg",
-          "url": "https://ppv.st/live/seriea/2026-12-05/mon-como",
-          "referer": "https://ppv.st/live/seriea/2026-12-05/mon-como",
-          "userAgent": "Mozilla/5.0 (Linux; Android 12; Wiseplay TV Build/SQ1A.220105.002) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36",
-          "playInNatPlayer": "true"
-        },
-        {
-          "name": "00:00 Frosinone -. Inter Milan",
-          "image": "https://static.ppvservices.st/assets/thumb/fb7fac195a0f8929331f8bdaea670237-thumbnail.jpg",
-          "url": "https://ppv.st/live/seriea/2026-12-05/fro-int",
-          "referer": "https://ppv.st/live/seriea/2026-12-05/fro-int",
-          "userAgent": "Mozilla/5.0 (Linux; Android 12; Wiseplay TV Build/SQ1A.220105.002) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36",
-          "playInNatPlayer": "true"
-        },
         {
           "name": "02:45 Napoli -. Lecce",
           "image": "https://static.ppvservices.st/assets/thumb/730ad9b586d9449ef2858c88247762c0-thumbnail.jpg",
@@ -639,157 +427,9 @@
       ]
     },
     {
-      "name": "Bundesliga",
-      "image": "https://board.dookeela.live/wp-content/uploads/2024/07/cropped-favicon-32x32-1.png",
-      "stations": [
-        {
-          "name": "21:30 1. FC Union Berlin -. Hamburg SV",
-          "image": "https://static.ppvservices.st/assets/thumb/d0b33ec7042cb518e5fa49b575776c36-thumbnail.jpg",
-          "url": "https://ppv.st/live/bundesliga/2026-12-05/fcu-hsv",
-          "referer": "https://ppv.st/live/bundesliga/2026-12-05/fcu-hsv",
-          "userAgent": "Mozilla/5.0 (Linux; Android 12; Wiseplay TV Build/SQ1A.220105.002) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36",
-          "playInNatPlayer": "true"
-        },
-        {
-          "name": "21:30 Bayer Leverkusen -. Borussia Mönchengladbach",
-          "image": "https://static.ppvservices.st/assets/thumb/da11f767c1c01acbfcd623000077349a-thumbnail.jpg",
-          "url": "https://ppv.st/live/bundesliga/2026-12-05/b04-bmg",
-          "referer": "https://ppv.st/live/bundesliga/2026-12-05/b04-bmg",
-          "userAgent": "Mozilla/5.0 (Linux; Android 12; Wiseplay TV Build/SQ1A.220105.002) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36",
-          "playInNatPlayer": "true"
-        },
-        {
-          "name": "21:30 FC Augsburg -. FC Cologne",
-          "image": "https://static.ppvservices.st/assets/thumb/7738f914e3fdb273fe5868adb2491323-thumbnail.jpg",
-          "url": "https://ppv.st/live/bundesliga/2026-12-05/fca-koe",
-          "referer": "https://ppv.st/live/bundesliga/2026-12-05/fca-koe",
-          "userAgent": "Mozilla/5.0 (Linux; Android 12; Wiseplay TV Build/SQ1A.220105.002) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36",
-          "playInNatPlayer": "true"
-        },
-        {
-          "name": "21:30 RB Leipzig -. Mainz",
-          "image": "https://static.ppvservices.st/assets/thumb/eaf70ec74cb0b487f6989539269de9ff-thumbnail.jpg",
-          "url": "https://ppv.st/live/bundesliga/2026-12-05/rbl-m05",
-          "referer": "https://ppv.st/live/bundesliga/2026-12-05/rbl-m05",
-          "userAgent": "Mozilla/5.0 (Linux; Android 12; Wiseplay TV Build/SQ1A.220105.002) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36",
-          "playInNatPlayer": "true"
-        },
-        {
-          "name": "21:30 SC Freiburg -. TSG Hoffenheim",
-          "image": "https://static.ppvservices.st/assets/thumb/4f4b5d2ba7a5305d3a0fbc2051b30cd0-thumbnail.jpg",
-          "url": "https://ppv.st/live/bundesliga/2026-12-05/scf-tsg",
-          "referer": "https://ppv.st/live/bundesliga/2026-12-05/scf-tsg",
-          "userAgent": "Mozilla/5.0 (Linux; Android 12; Wiseplay TV Build/SQ1A.220105.002) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36",
-          "playInNatPlayer": "true"
-        },
-        {
-          "name": "00:30 Eintracht Frankfurt -. Werder Bremen",
-          "image": "https://static.ppvservices.st/assets/thumb/67152e23b56f43b1f416ab4ef492d3ca-thumbnail.jpg",
-          "url": "https://ppv.st/live/bundesliga/2026-12-05/sge-svw",
-          "referer": "https://ppv.st/live/bundesliga/2026-12-05/sge-svw",
-          "userAgent": "Mozilla/5.0 (Linux; Android 12; Wiseplay TV Build/SQ1A.220105.002) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36",
-          "playInNatPlayer": "true"
-        },
-        {
-          "name": "21:30 Schalke 04 -. Borussia Dortmund",
-          "image": "https://static.ppvservices.st/assets/thumb/6ca8941af601eb90529367d8f6cbdaa4-thumbnail.jpg",
-          "url": "https://ppv.st/live/bundesliga/2026-12-06/s04-dor",
-          "referer": "https://ppv.st/live/bundesliga/2026-12-06/s04-dor",
-          "userAgent": "Mozilla/5.0 (Linux; Android 12; Wiseplay TV Build/SQ1A.220105.002) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36",
-          "playInNatPlayer": "true"
-        },
-        {
-          "name": "23:30 SV Elversberg -. VfB Stuttgart",
-          "image": "https://static.ppvservices.st/assets/thumb/1cd6e2a53faa927b67b75c3761fd65af-thumbnail.jpg",
-          "url": "https://ppv.st/live/bundesliga/2026-12-06/elv-vfb",
-          "referer": "https://ppv.st/live/bundesliga/2026-12-06/elv-vfb",
-          "userAgent": "Mozilla/5.0 (Linux; Android 12; Wiseplay TV Build/SQ1A.220105.002) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36",
-          "playInNatPlayer": "true"
-        }
-      ]
-    },
-    {
-      "name": "Eredivisie",
-      "image": "https://board.dookeela.live/wp-content/uploads/2024/07/cropped-favicon-32x32-1.png",
-      "stations": [
-        {
-          "name": "22:30 Willem II -. Feyenoord Rotterdam",
-          "image": "https://static.ppvservices.st/assets/thumb/326102f58a867f8c0f603d2c4eeddd2b-thumbnail.jpg",
-          "url": "https://ppv.st/live/eredivisie/2026-12-05/wil-fey",
-          "referer": "https://ppv.st/live/eredivisie/2026-12-05/wil-fey",
-          "userAgent": "Mozilla/5.0 (Linux; Android 12; Wiseplay TV Build/SQ1A.220105.002) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36",
-          "playInNatPlayer": "true"
-        },
-        {
-          "name": "00:45 Sparta Rotterdam -. NEC Nijmegen",
-          "image": "https://static.ppvservices.st/assets/thumb/8a3c8b1b8d50d644530be64e92db8ed8-thumbnail.jpg",
-          "url": "https://ppv.st/live/eredivisie/2026-12-05/spa-nec",
-          "referer": "https://ppv.st/live/eredivisie/2026-12-05/spa-nec",
-          "userAgent": "Mozilla/5.0 (Linux; Android 12; Wiseplay TV Build/SQ1A.220105.002) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36",
-          "playInNatPlayer": "true"
-        },
-        {
-          "name": "02:00 AZ Alkmaar -. PSV Eindhoven",
-          "image": "https://static.ppvservices.st/assets/thumb/565c1d73da57f74744fdb3ccc5964567-thumbnail.jpg",
-          "url": "https://ppv.st/live/eredivisie/2026-12-05/az-psv",
-          "referer": "https://ppv.st/live/eredivisie/2026-12-05/az-psv",
-          "userAgent": "Mozilla/5.0 (Linux; Android 12; Wiseplay TV Build/SQ1A.220105.002) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36",
-          "playInNatPlayer": "true"
-        },
-        {
-          "name": "03:00 Fortuna Sittard -. PEC Zwolle",
-          "image": "https://static.ppvservices.st/assets/thumb/b1db4901e269be6d2cb3c9f067b5937a-thumbnail.jpg",
-          "url": "https://ppv.st/live/eredivisie/2026-12-05/for-pec",
-          "referer": "https://ppv.st/live/eredivisie/2026-12-05/for-pec",
-          "userAgent": "Mozilla/5.0 (Linux; Android 12; Wiseplay TV Build/SQ1A.220105.002) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36",
-          "playInNatPlayer": "true"
-        },
-        {
-          "name": "18:15 Heerenveen -. SC Cambuur",
-          "image": "https://static.ppvservices.st/assets/thumb/4eea98ffffd1ebca0006cc3282f3b0ea-thumbnail.jpg",
-          "url": "https://ppv.st/live/eredivisie/2026-12-06/hee-cam",
-          "referer": "https://ppv.st/live/eredivisie/2026-12-06/hee-cam",
-          "userAgent": "Mozilla/5.0 (Linux; Android 12; Wiseplay TV Build/SQ1A.220105.002) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36",
-          "playInNatPlayer": "true"
-        },
-        {
-          "name": "20:30 Ajax Amsterdam -. FC Utrecht",
-          "image": "https://static.ppvservices.st/assets/thumb/c794558347821583934588431288be2e-thumbnail.jpg",
-          "url": "https://ppv.st/live/eredivisie/2026-12-06/aja-utr",
-          "referer": "https://ppv.st/live/eredivisie/2026-12-06/aja-utr",
-          "userAgent": "Mozilla/5.0 (Linux; Android 12; Wiseplay TV Build/SQ1A.220105.002) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36",
-          "playInNatPlayer": "true"
-        },
-        {
-          "name": "20:30 Go Ahead Eagles -. FC Twente",
-          "image": "https://static.ppvservices.st/assets/thumb/038fa5fedfe335c22776379075a8617b-thumbnail.jpg",
-          "url": "https://ppv.st/live/eredivisie/2026-12-06/gae-twe",
-          "referer": "https://ppv.st/live/eredivisie/2026-12-06/gae-twe",
-          "userAgent": "Mozilla/5.0 (Linux; Android 12; Wiseplay TV Build/SQ1A.220105.002) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36",
-          "playInNatPlayer": "true"
-        },
-        {
-          "name": "22:45 ADO Den Haag -. Excelsior",
-          "image": "https://static.ppvservices.st/assets/thumb/250ad548b452e1a4d0ccc7b382f9c81c-thumbnail.jpg",
-          "url": "https://ppv.st/live/eredivisie/2026-12-06/ado-exc",
-          "referer": "https://ppv.st/live/eredivisie/2026-12-06/ado-exc",
-          "userAgent": "Mozilla/5.0 (Linux; Android 12; Wiseplay TV Build/SQ1A.220105.002) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36",
-          "playInNatPlayer": "true"
-        }
-      ]
-    },
-    {
       "name": "Ligue 1",
       "image": "https://board.dookeela.live/wp-content/uploads/2024/07/cropped-favicon-32x32-1.png",
       "stations": [
-        {
-          "name": "23:15 Lille -. AJ Auxerre",
-          "image": "https://static.ppvservices.st/assets/thumb/1b63b57d13168f75ddbb71e1ec63b064-thumbnail.jpg",
-          "url": "https://ppv.st/live/ligue1/2026-12-05/lill-aux",
-          "referer": "https://ppv.st/live/ligue1/2026-12-05/lill-aux",
-          "userAgent": "Mozilla/5.0 (Linux; Android 12; Wiseplay TV Build/SQ1A.220105.002) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36",
-          "playInNatPlayer": "true"
-        },
         {
           "name": "02:45 AS Monaco -. Angers",
           "image": "https://static.ppvservices.st/assets/thumb/ab59d36c1e8568c59cb7eee0ec775271-thumbnail.jpg",
@@ -841,25 +481,169 @@
       ]
     },
     {
-      "name": "NHL",
+      "name": "LaLiga",
       "image": "https://board.dookeela.live/wp-content/uploads/2024/07/cropped-favicon-32x32-1.png",
       "stations": [
         {
-          "name": "01:00 Detroit Red Wings -. Boston Bruins",
-          "image": "https://static.ppvservices.st/assets/thumb/b6c3dd36c09c7849fd6634985fa9cac2-thumbnail.jpg",
-          "url": "https://ppv.st/live/nhl/2026-12-05/det-bos",
-          "referer": "https://ppv.st/live/nhl/2026-12-05/det-bos",
+          "name": "03:00 Barcelona -. Celta Vigo",
+          "image": "https://static.ppvservices.st/assets/thumb/baab0ccac534acf1c57f3f86328a796b-thumbnail.jpg",
+          "url": "https://ppv.st/live/laliga/2026-12-05/bar-cel",
+          "referer": "https://ppv.st/live/laliga/2026-12-05/bar-cel",
           "userAgent": "Mozilla/5.0 (Linux; Android 12; Wiseplay TV Build/SQ1A.220105.002) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36",
           "playInNatPlayer": "true"
         },
         {
-          "name": "01:00 Florida Panthers -. Montreal Canadiens",
-          "image": "https://static.ppvservices.st/assets/thumb/fa968477626c24222e2a223240686b53-thumbnail.jpg",
-          "url": "https://ppv.st/live/nhl/2026-12-05/fla-mtl",
-          "referer": "https://ppv.st/live/nhl/2026-12-05/fla-mtl",
+          "name": "20:00 Osasuna -. Elche",
+          "image": "https://static.ppvservices.st/assets/thumb/62d143162cb32f64ef3a7a32d3e4c448-thumbnail.jpg",
+          "url": "https://ppv.st/live/laliga/2026-12-06/osa-elc",
+          "referer": "https://ppv.st/live/laliga/2026-12-06/osa-elc",
           "userAgent": "Mozilla/5.0 (Linux; Android 12; Wiseplay TV Build/SQ1A.220105.002) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36",
           "playInNatPlayer": "true"
         },
+        {
+          "name": "22:15 Athletic Club -. Real Madrid",
+          "image": "https://static.ppvservices.st/assets/thumb/43831e45d98f3b66c849afaa9cd7012b-thumbnail.jpg",
+          "url": "https://ppv.st/live/laliga/2026-12-06/ath-rma",
+          "referer": "https://ppv.st/live/laliga/2026-12-06/ath-rma",
+          "userAgent": "Mozilla/5.0 (Linux; Android 12; Wiseplay TV Build/SQ1A.220105.002) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36",
+          "playInNatPlayer": "true"
+        },
+        {
+          "name": "00:30 Getafe -. Valencia",
+          "image": "https://static.ppvservices.st/assets/thumb/8e9c3bb9a1c5a83e941600fb761aa354-thumbnail.jpg",
+          "url": "https://ppv.st/live/laliga/2026-12-06/get-val",
+          "referer": "https://ppv.st/live/laliga/2026-12-06/get-val",
+          "userAgent": "Mozilla/5.0 (Linux; Android 12; Wiseplay TV Build/SQ1A.220105.002) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36",
+          "playInNatPlayer": "true"
+        },
+        {
+          "name": "03:00 Atlético Madrid -. Real Betis",
+          "image": "https://static.ppvservices.st/assets/thumb/176b2bd2bb4d721911a734ac71d53e07-thumbnail.jpg",
+          "url": "https://ppv.st/live/laliga/2026-12-06/atm-bet",
+          "referer": "https://ppv.st/live/laliga/2026-12-06/atm-bet",
+          "userAgent": "Mozilla/5.0 (Linux; Android 12; Wiseplay TV Build/SQ1A.220105.002) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36",
+          "playInNatPlayer": "true"
+        },
+        {
+          "name": "03:00 Sevilla -. Málaga",
+          "image": "https://static.ppvservices.st/assets/thumb/19151fa4bd44effda1cd8c21b7bf97db-thumbnail.jpg",
+          "url": "https://ppv.st/live/laliga/2026-12-07/sev-mcf",
+          "referer": "https://ppv.st/live/laliga/2026-12-07/sev-mcf",
+          "userAgent": "Mozilla/5.0 (Linux; Android 12; Wiseplay TV Build/SQ1A.220105.002) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36",
+          "playInNatPlayer": "true"
+        }
+      ]
+    },
+    {
+      "name": "Premier League",
+      "image": "https://board.dookeela.live/wp-content/uploads/2024/07/cropped-favicon-32x32-1.png",
+      "stations": [
+        {
+          "name": "03:00 Brentford -. Manchester City",
+          "image": "https://static.ppvservices.st/assets/thumb/23489b01a62172fa035abc096808c8ed-thumbnail.jpg",
+          "url": "https://ppv.st/live/pl/2026-12-05/bre-mci",
+          "referer": "https://ppv.st/live/pl/2026-12-05/bre-mci",
+          "userAgent": "Mozilla/5.0 (Linux; Android 12; Wiseplay TV Build/SQ1A.220105.002) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36",
+          "playInNatPlayer": "true"
+        },
+        {
+          "name": "21:00 Everton -. Fulham",
+          "image": "https://static.ppvservices.st/assets/thumb/67286dc502b5b295229d77bae58166c7-thumbnail.jpg",
+          "url": "https://ppv.st/live/pl/2026-12-06/eve-ful",
+          "referer": "https://ppv.st/live/pl/2026-12-06/eve-ful",
+          "userAgent": "Mozilla/5.0 (Linux; Android 12; Wiseplay TV Build/SQ1A.220105.002) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36",
+          "playInNatPlayer": "true"
+        },
+        {
+          "name": "21:00 Newcastle United -. Sunderland",
+          "image": "https://static.ppvservices.st/assets/thumb/e4c48d036032e5e3a0d32f1e8a59e7f4-thumbnail.jpg",
+          "url": "https://ppv.st/live/pl/2026-12-06/new-sun",
+          "referer": "https://ppv.st/live/pl/2026-12-06/new-sun",
+          "userAgent": "Mozilla/5.0 (Linux; Android 12; Wiseplay TV Build/SQ1A.220105.002) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36",
+          "playInNatPlayer": "true"
+        },
+        {
+          "name": "23:30 Tottenham Hotspur -. Arsenal",
+          "image": "https://static.ppvservices.st/assets/thumb/d3a1dbf18001545c2133d62ed3029266-thumbnail.jpg",
+          "url": "https://ppv.st/live/pl/2026-12-06/tot-ars",
+          "referer": "https://ppv.st/live/pl/2026-12-06/tot-ars",
+          "userAgent": "Mozilla/5.0 (Linux; Android 12; Wiseplay TV Build/SQ1A.220105.002) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36",
+          "playInNatPlayer": "true"
+        }
+      ]
+    },
+    {
+      "name": "Eredivisie",
+      "image": "https://board.dookeela.live/wp-content/uploads/2024/07/cropped-favicon-32x32-1.png",
+      "stations": [
+        {
+          "name": "03:00 Fortuna Sittard -. PEC Zwolle",
+          "image": "https://static.ppvservices.st/assets/thumb/b1db4901e269be6d2cb3c9f067b5937a-thumbnail.jpg",
+          "url": "https://ppv.st/live/eredivisie/2026-12-05/for-pec",
+          "referer": "https://ppv.st/live/eredivisie/2026-12-05/for-pec",
+          "userAgent": "Mozilla/5.0 (Linux; Android 12; Wiseplay TV Build/SQ1A.220105.002) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36",
+          "playInNatPlayer": "true"
+        },
+        {
+          "name": "18:15 Heerenveen -. SC Cambuur",
+          "image": "https://static.ppvservices.st/assets/thumb/4eea98ffffd1ebca0006cc3282f3b0ea-thumbnail.jpg",
+          "url": "https://ppv.st/live/eredivisie/2026-12-06/hee-cam",
+          "referer": "https://ppv.st/live/eredivisie/2026-12-06/hee-cam",
+          "userAgent": "Mozilla/5.0 (Linux; Android 12; Wiseplay TV Build/SQ1A.220105.002) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36",
+          "playInNatPlayer": "true"
+        },
+        {
+          "name": "20:30 Ajax Amsterdam -. FC Utrecht",
+          "image": "https://static.ppvservices.st/assets/thumb/c794558347821583934588431288be2e-thumbnail.jpg",
+          "url": "https://ppv.st/live/eredivisie/2026-12-06/aja-utr",
+          "referer": "https://ppv.st/live/eredivisie/2026-12-06/aja-utr",
+          "userAgent": "Mozilla/5.0 (Linux; Android 12; Wiseplay TV Build/SQ1A.220105.002) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36",
+          "playInNatPlayer": "true"
+        },
+        {
+          "name": "20:30 Go Ahead Eagles -. FC Twente",
+          "image": "https://static.ppvservices.st/assets/thumb/038fa5fedfe335c22776379075a8617b-thumbnail.jpg",
+          "url": "https://ppv.st/live/eredivisie/2026-12-06/gae-twe",
+          "referer": "https://ppv.st/live/eredivisie/2026-12-06/gae-twe",
+          "userAgent": "Mozilla/5.0 (Linux; Android 12; Wiseplay TV Build/SQ1A.220105.002) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36",
+          "playInNatPlayer": "true"
+        },
+        {
+          "name": "22:45 ADO Den Haag -. Excelsior",
+          "image": "https://static.ppvservices.st/assets/thumb/250ad548b452e1a4d0ccc7b382f9c81c-thumbnail.jpg",
+          "url": "https://ppv.st/live/eredivisie/2026-12-06/ado-exc",
+          "referer": "https://ppv.st/live/eredivisie/2026-12-06/ado-exc",
+          "userAgent": "Mozilla/5.0 (Linux; Android 12; Wiseplay TV Build/SQ1A.220105.002) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36",
+          "playInNatPlayer": "true"
+        }
+      ]
+    },
+    {
+      "name": "Bundesliga",
+      "image": "https://board.dookeela.live/wp-content/uploads/2024/07/cropped-favicon-32x32-1.png",
+      "stations": [
+        {
+          "name": "21:30 Schalke 04 -. Borussia Dortmund",
+          "image": "https://static.ppvservices.st/assets/thumb/6ca8941af601eb90529367d8f6cbdaa4-thumbnail.jpg",
+          "url": "https://ppv.st/live/bundesliga/2026-12-06/s04-dor",
+          "referer": "https://ppv.st/live/bundesliga/2026-12-06/s04-dor",
+          "userAgent": "Mozilla/5.0 (Linux; Android 12; Wiseplay TV Build/SQ1A.220105.002) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36",
+          "playInNatPlayer": "true"
+        },
+        {
+          "name": "23:30 SV Elversberg -. VfB Stuttgart",
+          "image": "https://static.ppvservices.st/assets/thumb/1cd6e2a53faa927b67b75c3761fd65af-thumbnail.jpg",
+          "url": "https://ppv.st/live/bundesliga/2026-12-06/elv-vfb",
+          "referer": "https://ppv.st/live/bundesliga/2026-12-06/elv-vfb",
+          "userAgent": "Mozilla/5.0 (Linux; Android 12; Wiseplay TV Build/SQ1A.220105.002) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36",
+          "playInNatPlayer": "true"
+        }
+      ]
+    },
+    {
+      "name": "NHL",
+      "image": "https://board.dookeela.live/wp-content/uploads/2024/07/cropped-favicon-32x32-1.png",
+      "stations": [
         {
           "name": "02:00 Columbus Blue Jackets -. Nashville Predators",
           "image": "https://static.ppvservices.st/assets/thumb/fe47881809211ed59df3364e6dd5f4bc-thumbnail.jpg",
@@ -960,14 +744,6 @@
       "name": "Formula 1",
       "image": "https://board.dookeela.live/wp-content/uploads/2024/07/cropped-favicon-32x32-1.png",
       "stations": [
-        {
-          "name": "21:00 Abu Dhabi Grand Prix - Qualifying",
-          "image": "https://static.ppvservices.st/assets/thumb/b7a0d5b7555c4e41536793ebce3150af-thumbnail.jpg",
-          "url": "https://ppv.st/live/f1/2026/united-arab-emirates/qualifying",
-          "referer": "https://ppv.st/live/f1/2026/united-arab-emirates/qualifying",
-          "userAgent": "Mozilla/5.0 (Linux; Android 12; Wiseplay TV Build/SQ1A.220105.002) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36",
-          "playInNatPlayer": "true"
-        },
         {
           "name": "20:00 Abu Dhabi Grand Prix - Race",
           "image": "https://static.ppvservices.st/assets/thumb/e975cefdb37f3bde150f03d2b195e7c3-thumbnail.jpg",

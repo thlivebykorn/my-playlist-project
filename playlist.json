@@ -437,40 +437,10 @@
       "image": "https://board.dookeela.live/wp-content/uploads/2024/07/cropped-favicon-32x32-1.png",
       "stations": [
         {
-          "name": "19:30 World Darts Championship - Day 6 Afternoon",
-          "image": "https://static.ppvservices.st/assets/thumb/9663390f2b19b4419f86f22be294c482-thumbnail.jpg",
-          "url": "https://ppv.st/live/world-darts-championship---day-6-afternoon-33910",
-          "referer": "https://ppv.st/live/world-darts-championship---day-6-afternoon-33910",
-          "userAgent": "Mozilla/5.0 (Linux; Android 12; Wiseplay TV Build/SQ1A.220105.002) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36",
-          "playInNatPlayer": "true"
-        },
-        {
           "name": "02:00 World Darts Championship - Day 6 Evening",
           "image": "https://static.ppvservices.st/assets/thumb/9663390f2b19b4419f86f22be294c482-thumbnail.jpg",
           "url": "https://ppv.st/live/world-darts-championship---day-6-evening-33911",
           "referer": "https://ppv.st/live/world-darts-championship---day-6-evening-33911",
-          "userAgent": "Mozilla/5.0 (Linux; Android 12; Wiseplay TV Build/SQ1A.220105.002) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36",
-          "playInNatPlayer": "true"
-        }
-      ]
-    },
-    {
-      "name": "Carabao Cup",
-      "image": "https://board.dookeela.live/wp-content/uploads/2024/07/cropped-favicon-32x32-1.png",
-      "stations": [
-        {
-          "name": "02:30 Crystal Palace -. Sunderland",
-          "image": "https://static.ppvservices.st/assets/thumb/c7660adc4b99d964698152722452c8f4-thumbnail.jpg",
-          "url": "https://ppv.st/live/carabao-cup/2026-12-16/cry-sun",
-          "referer": "https://ppv.st/live/carabao-cup/2026-12-16/cry-sun",
-          "userAgent": "Mozilla/5.0 (Linux; Android 12; Wiseplay TV Build/SQ1A.220105.002) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36",
-          "playInNatPlayer": "true"
-        },
-        {
-          "name": "03:00 Liverpool -. AFC Bournemouth",
-          "image": "https://static.ppvservices.st/assets/thumb/924c5c1252ce09c46aa7e22c354b6f09-thumbnail.jpg",
-          "url": "https://ppv.st/live/carabao-cup/2026-12-16/liv-bou",
-          "referer": "https://ppv.st/live/carabao-cup/2026-12-16/liv-bou",
           "userAgent": "Mozilla/5.0 (Linux; Android 12; Wiseplay TV Build/SQ1A.220105.002) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36",
           "playInNatPlayer": "true"
         }

@@ -195,22 +195,6 @@
       "image": "https://board.dookeela.live/wp-content/uploads/2024/07/cropped-favicon-32x32-1.png",
       "stations": [
         {
-          "name": "01:00 South Carolina Upstate Spartans at Miami Hurricanes",
-          "image": "https://static.ppvservices.st/assets/thumb/d46123739e927f01c9c12ee7742bc11b-thumbnail.jpg",
-          "url": "https://ppv.st/live/cbb/2026-12-21/upst-mia",
-          "referer": "https://ppv.st/live/cbb/2026-12-21/upst-mia",
-          "userAgent": "Mozilla/5.0 (Linux; Android 12; Wiseplay TV Build/SQ1A.220105.002) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36",
-          "playInNatPlayer": "true"
-        },
-        {
-          "name": "02:00 North Florida Ospreys at Texas A&M Aggies",
-          "image": "https://static.ppvservices.st/assets/thumb/b2522619bdc1ebb092d76db6aaf343c7-thumbnail.jpg",
-          "url": "https://ppv.st/live/cbb/2026-12-21/unf-tam",
-          "referer": "https://ppv.st/live/cbb/2026-12-21/unf-tam",
-          "userAgent": "Mozilla/5.0 (Linux; Android 12; Wiseplay TV Build/SQ1A.220105.002) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36",
-          "playInNatPlayer": "true"
-        },
-        {
           "name": "05:00 Milwaukee Panthers at Vanderbilt Commodores",
           "image": "https://static.ppvservices.st/assets/thumb/bcd26b54426905b195158ae6bed66a24-thumbnail.jpg",
           "url": "https://ppv.st/live/cbb/2026-12-21/milw-van",
@@ -457,31 +441,9 @@
       ]
     },
     {
-      "name": "LaLiga",
-      "image": "https://board.dookeela.live/wp-content/uploads/2024/07/cropped-favicon-32x32-1.png",
-      "stations": [
-        {
-          "name": "03:00 Athletic Club -. Real Betis",
-          "image": "https://static.ppvservices.st/assets/thumb/3348370a5344fbb31426efac17ef3359-thumbnail.jpg",
-          "url": "https://ppv.st/live/laliga/2026-12-21/ath-bet",
-          "referer": "https://ppv.st/live/laliga/2026-12-21/ath-bet",
-          "userAgent": "Mozilla/5.0 (Linux; Android 12; Wiseplay TV Build/SQ1A.220105.002) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36",
-          "playInNatPlayer": "true"
-        }
-      ]
-    },
-    {
       "name": "Premier League",
       "image": "https://board.dookeela.live/wp-content/uploads/2024/07/cropped-favicon-32x32-1.png",
       "stations": [
-        {
-          "name": "03:00 Chelsea -. Aston Villa",
-          "image": "https://static.ppvservices.st/assets/thumb/3457318fba83e4777ca7d507c3a63c49-thumbnail.jpg",
-          "url": "https://ppv.st/live/pl/2026-12-21/che-avl",
-          "referer": "https://ppv.st/live/pl/2026-12-21/che-avl",
-          "userAgent": "Mozilla/5.0 (Linux; Android 12; Wiseplay TV Build/SQ1A.220105.002) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36",
-          "playInNatPlayer": "true"
-        },
         {
           "name": "19:30 Aston Villa -. Leeds United",
           "image": "https://static.ppvservices.st/assets/thumb/655bcff8c5e4c38dc53cb62635cc1373-thumbnail.jpg",
@@ -568,14 +530,6 @@
       "name": "NHL",
       "image": "https://board.dookeela.live/wp-content/uploads/2024/07/cropped-favicon-32x32-1.png",
       "stations": [
-        {
-          "name": "02:00 Washington Capitals -. Toronto Maple Leafs",
-          "image": "https://static.ppvservices.st/assets/thumb/534974cd4ea8d568581bc61a5390e7a6-thumbnail.jpg",
-          "url": "https://ppv.st/live/nhl/2026-12-21/wsh-tor",
-          "referer": "https://ppv.st/live/nhl/2026-12-21/wsh-tor",
-          "userAgent": "Mozilla/5.0 (Linux; Android 12; Wiseplay TV Build/SQ1A.220105.002) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36",
-          "playInNatPlayer": "true"
-        },
         {
           "name": "07:00 St. Louis Blues -. Florida Panthers",
           "image": "https://static.ppvservices.st/assets/thumb/715ab461a4fbef2784d7934a91038a27-thumbnail.jpg",

@@ -183,25 +183,87 @@
       ]
     },
     {
-      "name": "NBA",
+      "name": "College Basketball",
       "image": "https://board.dookeela.live/wp-content/uploads/2024/07/cropped-favicon-32x32-1.png",
       "stations": [
         {
-          "name": "10:00 Indiana Pacers -. Los Angeles Lakers",
-          "image": "https://static.ppvservices.st/assets/thumb/3b4784f14d32fc021ac87460eca7bf1b-thumbnail.jpg",
-          "url": "https://ppv.st/live/nba/2026-12-21/ind-lal",
-          "referer": "https://ppv.st/live/nba/2026-12-21/ind-lal",
+          "name": "01:00 Sacred Heart Pioneers at Kentucky Wildcats",
+          "image": "https://static.ppvservices.st/assets/thumb/2fb9ac769e3085f5448e6e91b9753710-thumbnail.jpg",
+          "url": "https://ppv.st/live/cbb/2026-12-22/shu-uk",
+          "referer": "https://ppv.st/live/cbb/2026-12-22/shu-uk",
           "userAgent": "Mozilla/5.0 (Linux; Android 12; Wiseplay TV Build/SQ1A.220105.002) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36",
           "playInNatPlayer": "true"
         },
         {
-          "name": "10:30 Denver Nuggets -. LA Clippers",
-          "image": "https://static.ppvservices.st/assets/thumb/e17e34175e765c260952b0f0d2c24b11-thumbnail.jpg",
-          "url": "https://ppv.st/live/nba/2026-12-21/den-lac",
-          "referer": "https://ppv.st/live/nba/2026-12-21/den-lac",
+          "name": "04:00 Southern Miss Golden Eagles at Ole Miss Rebels",
+          "image": "https://static.ppvservices.st/assets/thumb/f1bfc37698759444b35bec7429fd9d89-thumbnail.jpg",
+          "url": "https://ppv.st/live/cbb/2026-12-22/usm-miss",
+          "referer": "https://ppv.st/live/cbb/2026-12-22/usm-miss",
           "userAgent": "Mozilla/5.0 (Linux; Android 12; Wiseplay TV Build/SQ1A.220105.002) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36",
           "playInNatPlayer": "true"
         },
+        {
+          "name": "06:00 Oakland Golden Grizzlies at Michigan State Spartans",
+          "image": "https://static.ppvservices.st/assets/thumb/3453333db392104140323ee97eb03bd7-thumbnail.jpg",
+          "url": "https://ppv.st/live/cbb/2026-12-22/oak-msu",
+          "referer": "https://ppv.st/live/cbb/2026-12-22/oak-msu",
+          "userAgent": "Mozilla/5.0 (Linux; Android 12; Wiseplay TV Build/SQ1A.220105.002) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36",
+          "playInNatPlayer": "true"
+        },
+        {
+          "name": "06:00 Louisiana Ragin' Cajuns at LSU Tigers",
+          "image": "https://static.ppvservices.st/assets/thumb/0876d60507c2abc8f24d3d440e6cbc3b-thumbnail.jpg",
+          "url": "https://ppv.st/live/cbb/2026-12-22/ul-lsu",
+          "referer": "https://ppv.st/live/cbb/2026-12-22/ul-lsu",
+          "userAgent": "Mozilla/5.0 (Linux; Android 12; Wiseplay TV Build/SQ1A.220105.002) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36",
+          "playInNatPlayer": "true"
+        },
+        {
+          "name": "06:00 Indiana State Sycamores at Kansas Jayhawks",
+          "image": "https://static.ppvservices.st/assets/thumb/878acf24f77666b0381cd857cf1a31dd-thumbnail.jpg",
+          "url": "https://ppv.st/live/cbb/2026-12-22/inst-ku",
+          "referer": "https://ppv.st/live/cbb/2026-12-22/inst-ku",
+          "userAgent": "Mozilla/5.0 (Linux; Android 12; Wiseplay TV Build/SQ1A.220105.002) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36",
+          "playInNatPlayer": "true"
+        },
+        {
+          "name": "09:00 La Salle Explorers at BYU Cougars",
+          "image": "https://static.ppvservices.st/assets/thumb/fe0ff054ff5163ef1306502a55af08a8-thumbnail.jpg",
+          "url": "https://ppv.st/live/cbb/2026-12-22/las-byu",
+          "referer": "https://ppv.st/live/cbb/2026-12-22/las-byu",
+          "userAgent": "Mozilla/5.0 (Linux; Android 12; Wiseplay TV Build/SQ1A.220105.002) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36",
+          "playInNatPlayer": "true"
+        },
+        {
+          "name": "10:00 Western Michigan Broncos at USC Trojans",
+          "image": "https://static.ppvservices.st/assets/thumb/7f60867b23e6f1cb4f3a9d855e31acbe-thumbnail.jpg",
+          "url": "https://ppv.st/live/cbb/2026-12-22/wmu-usc",
+          "referer": "https://ppv.st/live/cbb/2026-12-22/wmu-usc",
+          "userAgent": "Mozilla/5.0 (Linux; Android 12; Wiseplay TV Build/SQ1A.220105.002) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36",
+          "playInNatPlayer": "true"
+        },
+        {
+          "name": "03:00 Georgetown Hoyas at UConn Huskies",
+          "image": "https://static.ppvservices.st/assets/thumb/82a88911c0d54803fe8782d7bd6622e3-thumbnail.jpg",
+          "url": "https://ppv.st/live/cbb/2026-12-23/gtwn-conn",
+          "referer": "https://ppv.st/live/cbb/2026-12-23/gtwn-conn",
+          "userAgent": "Mozilla/5.0 (Linux; Android 12; Wiseplay TV Build/SQ1A.220105.002) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36",
+          "playInNatPlayer": "true"
+        },
+        {
+          "name": "08:00 St. John's Red Storm at Seton Hall Pirates",
+          "image": "https://static.ppvservices.st/assets/thumb/d50a84c66a758a6e8f81e6e93ed23eb4-thumbnail.jpg",
+          "url": "https://ppv.st/live/cbb/2026-12-23/sju-hall",
+          "referer": "https://ppv.st/live/cbb/2026-12-23/sju-hall",
+          "userAgent": "Mozilla/5.0 (Linux; Android 12; Wiseplay TV Build/SQ1A.220105.002) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36",
+          "playInNatPlayer": "true"
+        }
+      ]
+    },
+    {
+      "name": "NBA",
+      "image": "https://board.dookeela.live/wp-content/uploads/2024/07/cropped-favicon-32x32-1.png",
+      "stations": [
         {
           "name": "07:00 Toronto Raptors -. Washington Wizards",
           "image": "https://static.ppvservices.st/assets/thumb/43896509fb8da0199ac9b558f69f334b-thumbnail.jpg",
@@ -353,112 +415,10 @@
       "image": "https://board.dookeela.live/wp-content/uploads/2024/07/cropped-favicon-32x32-1.png",
       "stations": [
         {
-          "name": "13:30 New Zealand Breakers -. Brisbane Bullets",
-          "image": "https://static.ppvservices.st/assets/thumb/4ceecc6bac4435e7e691f5dcd288cca5-thumbnail.jpg",
-          "url": "https://ppv.st/live/nbl/2026-12-22/nzl-bri",
-          "referer": "https://ppv.st/live/nbl/2026-12-22/nzl-bri",
-          "userAgent": "Mozilla/5.0 (Linux; Android 12; Wiseplay TV Build/SQ1A.220105.002) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36",
-          "playInNatPlayer": "true"
-        },
-        {
           "name": "16:00 Melbourne United -. Cairns Taipans",
           "image": "https://static.ppvservices.st/assets/thumb/25249cd45d5f182634a5d7cc4829c6c2-thumbnail.jpg",
           "url": "https://ppv.st/live/nbl/2026-12-23/mel-cns",
           "referer": "https://ppv.st/live/nbl/2026-12-23/mel-cns",
-          "userAgent": "Mozilla/5.0 (Linux; Android 12; Wiseplay TV Build/SQ1A.220105.002) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36",
-          "playInNatPlayer": "true"
-        }
-      ]
-    },
-    {
-      "name": "College Basketball",
-      "image": "https://board.dookeela.live/wp-content/uploads/2024/07/cropped-favicon-32x32-1.png",
-      "stations": [
-        {
-          "name": "01:00 Sacred Heart Pioneers at Kentucky Wildcats",
-          "image": "https://static.ppvservices.st/assets/thumb/2fb9ac769e3085f5448e6e91b9753710-thumbnail.jpg",
-          "url": "https://ppv.st/live/cbb/2026-12-22/shu-uk",
-          "referer": "https://ppv.st/live/cbb/2026-12-22/shu-uk",
-          "userAgent": "Mozilla/5.0 (Linux; Android 12; Wiseplay TV Build/SQ1A.220105.002) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36",
-          "playInNatPlayer": "true"
-        },
-        {
-          "name": "04:00 UC Riverside Highlanders at UCLA Bruins",
-          "image": "https://static.ppvservices.st/assets/thumb/0fbf178796bf0aa05c15fb5352f701bc-thumbnail.jpg",
-          "url": "https://ppv.st/live/cbb/2026-12-22/ucr-ucla",
-          "referer": "https://ppv.st/live/cbb/2026-12-22/ucr-ucla",
-          "userAgent": "Mozilla/5.0 (Linux; Android 12; Wiseplay TV Build/SQ1A.220105.002) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36",
-          "playInNatPlayer": "true"
-        },
-        {
-          "name": "04:00 Southern Miss Golden Eagles at Ole Miss Rebels",
-          "image": "https://static.ppvservices.st/assets/thumb/f1bfc37698759444b35bec7429fd9d89-thumbnail.jpg",
-          "url": "https://ppv.st/live/cbb/2026-12-22/usm-miss",
-          "referer": "https://ppv.st/live/cbb/2026-12-22/usm-miss",
-          "userAgent": "Mozilla/5.0 (Linux; Android 12; Wiseplay TV Build/SQ1A.220105.002) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36",
-          "playInNatPlayer": "true"
-        },
-        {
-          "name": "06:00 Oakland Golden Grizzlies at Michigan State Spartans",
-          "image": "https://static.ppvservices.st/assets/thumb/3453333db392104140323ee97eb03bd7-thumbnail.jpg",
-          "url": "https://ppv.st/live/cbb/2026-12-22/oak-msu",
-          "referer": "https://ppv.st/live/cbb/2026-12-22/oak-msu",
-          "userAgent": "Mozilla/5.0 (Linux; Android 12; Wiseplay TV Build/SQ1A.220105.002) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36",
-          "playInNatPlayer": "true"
-        },
-        {
-          "name": "06:00 Louisiana Ragin' Cajuns at LSU Tigers",
-          "image": "https://static.ppvservices.st/assets/thumb/0876d60507c2abc8f24d3d440e6cbc3b-thumbnail.jpg",
-          "url": "https://ppv.st/live/cbb/2026-12-22/ul-lsu",
-          "referer": "https://ppv.st/live/cbb/2026-12-22/ul-lsu",
-          "userAgent": "Mozilla/5.0 (Linux; Android 12; Wiseplay TV Build/SQ1A.220105.002) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36",
-          "playInNatPlayer": "true"
-        },
-        {
-          "name": "06:00 Indiana State Sycamores at Kansas Jayhawks",
-          "image": "https://static.ppvservices.st/assets/thumb/878acf24f77666b0381cd857cf1a31dd-thumbnail.jpg",
-          "url": "https://ppv.st/live/cbb/2026-12-22/inst-ku",
-          "referer": "https://ppv.st/live/cbb/2026-12-22/inst-ku",
-          "userAgent": "Mozilla/5.0 (Linux; Android 12; Wiseplay TV Build/SQ1A.220105.002) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36",
-          "playInNatPlayer": "true"
-        },
-        {
-          "name": "07:00 Fairleigh Dickinson Knights at Indiana Hoosiers",
-          "image": "https://static.ppvservices.st/assets/thumb/d96d983f008db09b70f85d05e62bd687-thumbnail.jpg",
-          "url": "https://ppv.st/live/cbb/2026-12-22/fdu-iu",
-          "referer": "https://ppv.st/live/cbb/2026-12-22/fdu-iu",
-          "userAgent": "Mozilla/5.0 (Linux; Android 12; Wiseplay TV Build/SQ1A.220105.002) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36",
-          "playInNatPlayer": "true"
-        },
-        {
-          "name": "09:00 La Salle Explorers at BYU Cougars",
-          "image": "https://static.ppvservices.st/assets/thumb/fe0ff054ff5163ef1306502a55af08a8-thumbnail.jpg",
-          "url": "https://ppv.st/live/cbb/2026-12-22/las-byu",
-          "referer": "https://ppv.st/live/cbb/2026-12-22/las-byu",
-          "userAgent": "Mozilla/5.0 (Linux; Android 12; Wiseplay TV Build/SQ1A.220105.002) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36",
-          "playInNatPlayer": "true"
-        },
-        {
-          "name": "10:00 Western Michigan Broncos at USC Trojans",
-          "image": "https://static.ppvservices.st/assets/thumb/7f60867b23e6f1cb4f3a9d855e31acbe-thumbnail.jpg",
-          "url": "https://ppv.st/live/cbb/2026-12-22/wmu-usc",
-          "referer": "https://ppv.st/live/cbb/2026-12-22/wmu-usc",
-          "userAgent": "Mozilla/5.0 (Linux; Android 12; Wiseplay TV Build/SQ1A.220105.002) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36",
-          "playInNatPlayer": "true"
-        },
-        {
-          "name": "03:00 Georgetown Hoyas at UConn Huskies",
-          "image": "https://static.ppvservices.st/assets/thumb/82a88911c0d54803fe8782d7bd6622e3-thumbnail.jpg",
-          "url": "https://ppv.st/live/cbb/2026-12-23/gtwn-conn",
-          "referer": "https://ppv.st/live/cbb/2026-12-23/gtwn-conn",
-          "userAgent": "Mozilla/5.0 (Linux; Android 12; Wiseplay TV Build/SQ1A.220105.002) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36",
-          "playInNatPlayer": "true"
-        },
-        {
-          "name": "08:00 St. John's Red Storm at Seton Hall Pirates",
-          "image": "https://static.ppvservices.st/assets/thumb/d50a84c66a758a6e8f81e6e93ed23eb4-thumbnail.jpg",
-          "url": "https://ppv.st/live/cbb/2026-12-23/sju-hall",
-          "referer": "https://ppv.st/live/cbb/2026-12-23/sju-hall",
           "userAgent": "Mozilla/5.0 (Linux; Android 12; Wiseplay TV Build/SQ1A.220105.002) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36",
           "playInNatPlayer": "true"
         }
@@ -554,14 +514,6 @@
       "name": "NHL",
       "image": "https://board.dookeela.live/wp-content/uploads/2024/07/cropped-favicon-32x32-1.png",
       "stations": [
-        {
-          "name": "10:00 Carolina Hurricanes -. Vegas Golden Knights",
-          "image": "https://static.ppvservices.st/assets/thumb/418ce4ee4a812f0f938e15620a6397ab-thumbnail.jpg",
-          "url": "https://ppv.st/live/nhl/2026-12-21/car-vgk",
-          "referer": "https://ppv.st/live/nhl/2026-12-21/car-vgk",
-          "userAgent": "Mozilla/5.0 (Linux; Android 12; Wiseplay TV Build/SQ1A.220105.002) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36",
-          "playInNatPlayer": "true"
-        },
         {
           "name": "07:00 St. Louis Blues -. Tampa Bay Lightning",
           "image": "https://static.ppvservices.st/assets/thumb/b47d75afacb3fbf82a2f5792a4249ae4-thumbnail.jpg",

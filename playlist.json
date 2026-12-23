@@ -337,14 +337,62 @@
       ]
     },
     {
-      "name": "Saudi Super Cup",
+      "name": "Darts",
       "image": "https://board.dookeela.live/wp-content/uploads/2024/07/cropped-favicon-32x32-1.png",
       "stations": [
         {
-          "name": "23:00 Al Ahli -. Al Nassr",
-          "image": "https://static.ppvservices.st/assets/thumb/5b2845d590d67257cf9f8f23cb94566a-thumbnail.jpg",
-          "url": "https://ppv.st/live/al-ahli-vs-al-nassr-34162",
-          "referer": "https://ppv.st/live/al-ahli-vs-al-nassr-34162",
+          "name": "02:00 2026/27 World Championships | Day 13 - Evening Session",
+          "image": "https://static.ppvservices.st/assets/thumb/dc9cc6790faa637e3154fab50f74fa8f-thumbnail.jpg",
+          "url": "https://ppv.st/live/darts/2026-12-23/world-championships-day-13-evening-session",
+          "referer": "https://ppv.st/live/darts/2026-12-23/world-championships-day-13-evening-session",
+          "userAgent": "Mozilla/5.0 (Linux; Android 12; Wiseplay TV Build/SQ1A.220105.002) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36",
+          "playInNatPlayer": "true"
+        },
+        {
+          "name": "19:30 2026/27 World Championships | Day 14 - Morning Session",
+          "image": "https://static.ppvservices.st/assets/thumb/dc9cc6790faa637e3154fab50f74fa8f-thumbnail.jpg",
+          "url": "https://ppv.st/live/darts/2026-12-27/world-championships-day-14-morning-session",
+          "referer": "https://ppv.st/live/darts/2026-12-27/world-championships-day-14-morning-session",
+          "userAgent": "Mozilla/5.0 (Linux; Android 12; Wiseplay TV Build/SQ1A.220105.002) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36",
+          "playInNatPlayer": "true"
+        },
+        {
+          "name": "02:00 2026/27 World Championships | Day 14 - Evening Session",
+          "image": "https://static.ppvservices.st/assets/thumb/dc9cc6790faa637e3154fab50f74fa8f-thumbnail.jpg",
+          "url": "https://ppv.st/live/darts/2026-12-27/world-championships-day-14-evening-session",
+          "referer": "https://ppv.st/live/darts/2026-12-27/world-championships-day-14-evening-session",
+          "userAgent": "Mozilla/5.0 (Linux; Android 12; Wiseplay TV Build/SQ1A.220105.002) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36",
+          "playInNatPlayer": "true"
+        },
+        {
+          "name": "19:30 2026/27 World Championships | Day 15 - Morning Session",
+          "image": "https://static.ppvservices.st/assets/thumb/dc9cc6790faa637e3154fab50f74fa8f-thumbnail.jpg",
+          "url": "https://ppv.st/live/darts/2026-12-28/world-championships-day-15-morning-session",
+          "referer": "https://ppv.st/live/darts/2026-12-28/world-championships-day-15-morning-session",
+          "userAgent": "Mozilla/5.0 (Linux; Android 12; Wiseplay TV Build/SQ1A.220105.002) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36",
+          "playInNatPlayer": "true"
+        },
+        {
+          "name": "02:00 2026/27 World Championships | Day 15 - Evening Session",
+          "image": "https://static.ppvservices.st/assets/thumb/dc9cc6790faa637e3154fab50f74fa8f-thumbnail.jpg",
+          "url": "https://ppv.st/live/darts/2026-12-28/world-championships-day-15-evening-session",
+          "referer": "https://ppv.st/live/darts/2026-12-28/world-championships-day-15-evening-session",
+          "userAgent": "Mozilla/5.0 (Linux; Android 12; Wiseplay TV Build/SQ1A.220105.002) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36",
+          "playInNatPlayer": "true"
+        },
+        {
+          "name": "19:30 2026/27 World Championships | Day 16 - Morning Session",
+          "image": "https://static.ppvservices.st/assets/thumb/dc9cc6790faa637e3154fab50f74fa8f-thumbnail.jpg",
+          "url": "https://ppv.st/live/darts/2026-12-29/world-championships-day-16-morning-session",
+          "referer": "https://ppv.st/live/darts/2026-12-29/world-championships-day-16-morning-session",
+          "userAgent": "Mozilla/5.0 (Linux; Android 12; Wiseplay TV Build/SQ1A.220105.002) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36",
+          "playInNatPlayer": "true"
+        },
+        {
+          "name": "02:00 2026/27 World Championships | Day 16 - Evening Session",
+          "image": "https://static.ppvservices.st/assets/thumb/dc9cc6790faa637e3154fab50f74fa8f-thumbnail.jpg",
+          "url": "https://ppv.st/live/darts/2026-12-29/world-championships-day-16-evening-session",
+          "referer": "https://ppv.st/live/darts/2026-12-29/world-championships-day-16-evening-session",
           "userAgent": "Mozilla/5.0 (Linux; Android 12; Wiseplay TV Build/SQ1A.220105.002) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36",
           "playInNatPlayer": "true"
         }

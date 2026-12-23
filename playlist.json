@@ -187,22 +187,6 @@
       "image": "https://board.dookeela.live/wp-content/uploads/2024/07/cropped-favicon-32x32-1.png",
       "stations": [
         {
-          "name": "01:00 Sacred Heart Pioneers at Kentucky Wildcats",
-          "image": "https://static.ppvservices.st/assets/thumb/2fb9ac769e3085f5448e6e91b9753710-thumbnail.jpg",
-          "url": "https://ppv.st/live/cbb/2026-12-22/shu-uk",
-          "referer": "https://ppv.st/live/cbb/2026-12-22/shu-uk",
-          "userAgent": "Mozilla/5.0 (Linux; Android 12; Wiseplay TV Build/SQ1A.220105.002) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36",
-          "playInNatPlayer": "true"
-        },
-        {
-          "name": "04:00 Southern Miss Golden Eagles at Ole Miss Rebels",
-          "image": "https://static.ppvservices.st/assets/thumb/f1bfc37698759444b35bec7429fd9d89-thumbnail.jpg",
-          "url": "https://ppv.st/live/cbb/2026-12-22/usm-miss",
-          "referer": "https://ppv.st/live/cbb/2026-12-22/usm-miss",
-          "userAgent": "Mozilla/5.0 (Linux; Android 12; Wiseplay TV Build/SQ1A.220105.002) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36",
-          "playInNatPlayer": "true"
-        },
-        {
           "name": "06:00 Oakland Golden Grizzlies at Michigan State Spartans",
           "image": "https://static.ppvservices.st/assets/thumb/3453333db392104140323ee97eb03bd7-thumbnail.jpg",
           "url": "https://ppv.st/live/cbb/2026-12-22/oak-msu",
@@ -419,48 +403,6 @@
           "image": "https://static.ppvservices.st/assets/thumb/25249cd45d5f182634a5d7cc4829c6c2-thumbnail.jpg",
           "url": "https://ppv.st/live/nbl/2026-12-23/mel-cns",
           "referer": "https://ppv.st/live/nbl/2026-12-23/mel-cns",
-          "userAgent": "Mozilla/5.0 (Linux; Android 12; Wiseplay TV Build/SQ1A.220105.002) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36",
-          "playInNatPlayer": "true"
-        }
-      ]
-    },
-    {
-      "name": "EFL Trophy",
-      "image": "https://board.dookeela.live/wp-content/uploads/2024/07/cropped-favicon-32x32-1.png",
-      "stations": [
-        {
-          "name": "02:00 Barnet -. Leicester City",
-          "image": "https://static.ppvservices.st/assets/thumb/afd0eaf8cf254369b13f586b7f2b6ed8-thumbnail.jpg",
-          "url": "https://ppv.st/live/efl-trophy/2026-12-22/bar-lei",
-          "referer": "https://ppv.st/live/efl-trophy/2026-12-22/bar-lei",
-          "userAgent": "Mozilla/5.0 (Linux; Android 12; Wiseplay TV Build/SQ1A.220105.002) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36",
-          "playInNatPlayer": "true"
-        }
-      ]
-    },
-    {
-      "name": "EFL League One",
-      "image": "https://board.dookeela.live/wp-content/uploads/2024/07/cropped-favicon-32x32-1.png",
-      "stations": [
-        {
-          "name": "02:45 Mansfield Town -. Leyton Orient",
-          "image": "https://static.ppvservices.st/assets/thumb/67c621ad2cc73e27acd315ac15342c25-thumbnail.jpg",
-          "url": "https://ppv.st/live/efl-league-one/2026-12-22/mnf-ley",
-          "referer": "https://ppv.st/live/efl-league-one/2026-12-22/mnf-ley",
-          "userAgent": "Mozilla/5.0 (Linux; Android 12; Wiseplay TV Build/SQ1A.220105.002) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36",
-          "playInNatPlayer": "true"
-        }
-      ]
-    },
-    {
-      "name": "Italian Supercoppa",
-      "image": "https://board.dookeela.live/wp-content/uploads/2024/07/cropped-favicon-32x32-1.png",
-      "stations": [
-        {
-          "name": "03:00 Inter Milan -. Lazio",
-          "image": "https://static.ppvservices.st/assets/thumb/0b090d9553b249f57018635922402f5e-thumbnail.jpg",
-          "url": "https://ppv.st/live/italian-supercoppa/2026-12-22/int-laz",
-          "referer": "https://ppv.st/live/italian-supercoppa/2026-12-22/int-laz",
           "userAgent": "Mozilla/5.0 (Linux; Android 12; Wiseplay TV Build/SQ1A.220105.002) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36",
           "playInNatPlayer": "true"
         }

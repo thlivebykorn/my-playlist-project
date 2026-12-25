@@ -167,36 +167,6 @@
       ]
     },
     {
-      "name": "NBL",
-      "image": "https://board.dookeela.live/wp-content/uploads/2024/07/cropped-favicon-32x32-1.png",
-      "stations": [
-        {
-          "name": "15:30 Sydney Kings -. Illawarra Hawks",
-          "image": "https://static.ppvservices.st/assets/thumb/cb19316fbaa3626b5e3b5aec76eb0fb6-thumbnail.jpg",
-          "url": "https://ppv.st/live/nbl/2026-12-25/syd-hwk",
-          "referer": "https://ppv.st/live/nbl/2026-12-25/syd-hwk",
-          "userAgent": "Mozilla/5.0 (Linux; Android 12; Wiseplay TV Build/SQ1A.220105.002) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36",
-          "playInNatPlayer": "true"
-        },
-        {
-          "name": "15:30 Tasmania JackJumpers -. South East Melbourne Phoenix",
-          "image": "https://static.ppvservices.st/assets/thumb/c3ea6ecc3d8439decdce6befa78b5c47-thumbnail.jpg",
-          "url": "https://ppv.st/live/nbl/2026-12-26/tas-pnx",
-          "referer": "https://ppv.st/live/nbl/2026-12-26/tas-pnx",
-          "userAgent": "Mozilla/5.0 (Linux; Android 12; Wiseplay TV Build/SQ1A.220105.002) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36",
-          "playInNatPlayer": "true"
-        },
-        {
-          "name": "11:00 Illawarra Hawks -. New Zealand Breakers",
-          "image": "https://static.ppvservices.st/assets/thumb/312f81f1b5c0dd8b757da99e5ac3ff8e-thumbnail.jpg",
-          "url": "https://ppv.st/live/nbl/2026-12-27/hwk-nzl",
-          "referer": "https://ppv.st/live/nbl/2026-12-27/hwk-nzl",
-          "userAgent": "Mozilla/5.0 (Linux; Android 12; Wiseplay TV Build/SQ1A.220105.002) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36",
-          "playInNatPlayer": "true"
-        }
-      ]
-    },
-    {
       "name": "NBA",
       "image": "https://board.dookeela.live/wp-content/uploads/2024/07/cropped-favicon-32x32-1.png",
       "stations": [
@@ -301,6 +271,28 @@
           "image": "https://static.ppvservices.st/assets/thumb/ef5b12ea1db2a0d98c72c27dc814f3bd-thumbnail.jpg",
           "url": "https://ppv.st/live/nba/2026-12-26/mem-lac",
           "referer": "https://ppv.st/live/nba/2026-12-26/mem-lac",
+          "userAgent": "Mozilla/5.0 (Linux; Android 12; Wiseplay TV Build/SQ1A.220105.002) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36",
+          "playInNatPlayer": "true"
+        }
+      ]
+    },
+    {
+      "name": "NBL",
+      "image": "https://board.dookeela.live/wp-content/uploads/2024/07/cropped-favicon-32x32-1.png",
+      "stations": [
+        {
+          "name": "15:30 Tasmania JackJumpers -. South East Melbourne Phoenix",
+          "image": "https://static.ppvservices.st/assets/thumb/c3ea6ecc3d8439decdce6befa78b5c47-thumbnail.jpg",
+          "url": "https://ppv.st/live/nbl/2026-12-26/tas-pnx",
+          "referer": "https://ppv.st/live/nbl/2026-12-26/tas-pnx",
+          "userAgent": "Mozilla/5.0 (Linux; Android 12; Wiseplay TV Build/SQ1A.220105.002) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36",
+          "playInNatPlayer": "true"
+        },
+        {
+          "name": "11:00 Illawarra Hawks -. New Zealand Breakers",
+          "image": "https://static.ppvservices.st/assets/thumb/312f81f1b5c0dd8b757da99e5ac3ff8e-thumbnail.jpg",
+          "url": "https://ppv.st/live/nbl/2026-12-27/hwk-nzl",
+          "referer": "https://ppv.st/live/nbl/2026-12-27/hwk-nzl",
           "userAgent": "Mozilla/5.0 (Linux; Android 12; Wiseplay TV Build/SQ1A.220105.002) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36",
           "playInNatPlayer": "true"
         }

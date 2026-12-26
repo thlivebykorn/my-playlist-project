@@ -389,46 +389,6 @@
       "image": "https://board.dookeela.live/wp-content/uploads/2024/07/cropped-favicon-32x32-1.png",
       "stations": [
         {
-          "name": "19:30 Aston Villa -. Leeds United",
-          "image": "https://static.ppvservices.st/assets/thumb/655bcff8c5e4c38dc53cb62635cc1373-thumbnail.jpg",
-          "url": "https://ppv.st/live/pl/2026-12-26/avl-lee",
-          "referer": "https://ppv.st/live/pl/2026-12-26/avl-lee",
-          "userAgent": "Mozilla/5.0 (Linux; Android 12; Wiseplay TV Build/SQ1A.220105.002) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36",
-          "playInNatPlayer": "true"
-        },
-        {
-          "name": "22:00 Everton -. Sunderland",
-          "image": "https://static.ppvservices.st/assets/thumb/2b09accff6a13b590562debaef956f3c-thumbnail.jpg",
-          "url": "https://ppv.st/live/pl/2026-12-26/eve-sun",
-          "referer": "https://ppv.st/live/pl/2026-12-26/eve-sun",
-          "userAgent": "Mozilla/5.0 (Linux; Android 12; Wiseplay TV Build/SQ1A.220105.002) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36",
-          "playInNatPlayer": "true"
-        },
-        {
-          "name": "22:00 Fulham -. Brighton & Hove Albion",
-          "image": "https://static.ppvservices.st/assets/thumb/509f935b3f45dbe772b323724a07cf60-thumbnail.jpg",
-          "url": "https://ppv.st/live/pl/2026-12-26/ful-bha",
-          "referer": "https://ppv.st/live/pl/2026-12-26/ful-bha",
-          "userAgent": "Mozilla/5.0 (Linux; Android 12; Wiseplay TV Build/SQ1A.220105.002) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36",
-          "playInNatPlayer": "true"
-        },
-        {
-          "name": "22:00 Ipswich Town -. Brentford",
-          "image": "https://static.ppvservices.st/assets/thumb/672e16a2d683ec93aeda769d6651b384-thumbnail.jpg",
-          "url": "https://ppv.st/live/pl/2026-12-26/ips-bre",
-          "referer": "https://ppv.st/live/pl/2026-12-26/ips-bre",
-          "userAgent": "Mozilla/5.0 (Linux; Android 12; Wiseplay TV Build/SQ1A.220105.002) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36",
-          "playInNatPlayer": "true"
-        },
-        {
-          "name": "22:00 Tottenham Hotspur -. AFC Bournemouth",
-          "image": "https://static.ppvservices.st/assets/thumb/f01e4566384babe0f774482ff81b366c-thumbnail.jpg",
-          "url": "https://ppv.st/live/pl/2026-12-26/tot-bou",
-          "referer": "https://ppv.st/live/pl/2026-12-26/tot-bou",
-          "userAgent": "Mozilla/5.0 (Linux; Android 12; Wiseplay TV Build/SQ1A.220105.002) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36",
-          "playInNatPlayer": "true"
-        },
-        {
           "name": "00:30 Hull City -. Liverpool",
           "image": "https://static.ppvservices.st/assets/thumb/7531b652158f7be30ebd27cc153a97fd-thumbnail.jpg",
           "url": "https://ppv.st/live/pl/2026-12-26/hul-liv",
@@ -465,28 +425,6 @@
           "image": "https://static.ppvservices.st/assets/thumb/69813345d31496ef7db3b55725a46446-thumbnail.jpg",
           "url": "https://ppv.st/live/pl/2026-12-27/cry-ars",
           "referer": "https://ppv.st/live/pl/2026-12-27/cry-ars",
-          "userAgent": "Mozilla/5.0 (Linux; Android 12; Wiseplay TV Build/SQ1A.220105.002) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36",
-          "playInNatPlayer": "true"
-        }
-      ]
-    },
-    {
-      "name": "EFL Championship",
-      "image": "https://board.dookeela.live/wp-content/uploads/2024/07/cropped-favicon-32x32-1.png",
-      "stations": [
-        {
-          "name": "22:00 Wolverhampton Wanderers -. Swansea City",
-          "image": "https://static.ppvservices.st/assets/thumb/4abe12af87aa5f4b2985a6d6194888ac-thumbnail.jpg",
-          "url": "https://ppv.st/live/efl-championship/2026-12-26/wol-swa",
-          "referer": "https://ppv.st/live/efl-championship/2026-12-26/wol-swa",
-          "userAgent": "Mozilla/5.0 (Linux; Android 12; Wiseplay TV Build/SQ1A.220105.002) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36",
-          "playInNatPlayer": "true"
-        },
-        {
-          "name": "22:00 Lincoln City -. West Bromwich Albion",
-          "image": "https://static.ppvservices.st/assets/thumb/9e4e633734623117495f15bdc733b330-thumbnail.jpg",
-          "url": "https://ppv.st/live/efl-championship/2026-12-26/lcn-wba",
-          "referer": "https://ppv.st/live/efl-championship/2026-12-26/lcn-wba",
           "userAgent": "Mozilla/5.0 (Linux; Android 12; Wiseplay TV Build/SQ1A.220105.002) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36",
           "playInNatPlayer": "true"
         }

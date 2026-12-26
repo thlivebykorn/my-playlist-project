@@ -147,14 +147,6 @@
       "image": "https://board.dookeela.live/wp-content/uploads/2024/07/cropped-favicon-32x32-1.png",
       "stations": [
         {
-          "name": "01:00 Portland Trail Blazers -. Washington Wizards",
-          "image": "https://static.ppvservices.st/assets/thumb/fc4c2b4b1cf236662a51191b2efa5f3e-thumbnail.jpg",
-          "url": "https://ppv.st/live/nba/2026-12-26/por-wsh",
-          "referer": "https://ppv.st/live/nba/2026-12-26/por-wsh",
-          "userAgent": "Mozilla/5.0 (Linux; Android 12; Wiseplay TV Build/SQ1A.220105.002) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36",
-          "playInNatPlayer": "true"
-        },
-        {
           "name": "03:30 Charlotte Hornets -. Atlanta Hawks",
           "image": "https://static.ppvservices.st/assets/thumb/d1d7ac57f71178a1bf192fe6fca712ae-thumbnail.jpg",
           "url": "https://ppv.st/live/nba/2026-12-26/cha-atl",
@@ -388,22 +380,6 @@
       "name": "Premier League",
       "image": "https://board.dookeela.live/wp-content/uploads/2024/07/cropped-favicon-32x32-1.png",
       "stations": [
-        {
-          "name": "00:30 Hull City -. Liverpool",
-          "image": "https://static.ppvservices.st/assets/thumb/7531b652158f7be30ebd27cc153a97fd-thumbnail.jpg",
-          "url": "https://ppv.st/live/pl/2026-12-26/hul-liv",
-          "referer": "https://ppv.st/live/pl/2026-12-26/hul-liv",
-          "userAgent": "Mozilla/5.0 (Linux; Android 12; Wiseplay TV Build/SQ1A.220105.002) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36",
-          "playInNatPlayer": "true"
-        },
-        {
-          "name": "03:00 Newcastle United -. Manchester City",
-          "image": "https://static.ppvservices.st/assets/thumb/5b6b193c22e5a5f422d5c6d64354f46d-thumbnail.jpg",
-          "url": "https://ppv.st/live/pl/2026-12-26/new-mci",
-          "referer": "https://ppv.st/live/pl/2026-12-26/new-mci",
-          "userAgent": "Mozilla/5.0 (Linux; Android 12; Wiseplay TV Build/SQ1A.220105.002) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36",
-          "playInNatPlayer": "true"
-        },
         {
           "name": "21:00 Coventry City -. Chelsea",
           "image": "https://static.ppvservices.st/assets/thumb/cf3efa7819ff3670993583d48f8fce94-thumbnail.jpg",

@@ -7,14 +7,6 @@
       "image": "https://board.dookeela.live/wp-content/uploads/2024/07/cropped-favicon-32x32-1.png",
       "stations": [
         {
-          "name": "08:15 Los Angeles Rams at Seattle Seahawks",
-          "image": "https://static.ppvservices.st/assets/thumb/52855220e664739559ff86b38c86a8ba-thumbnail.jpg",
-          "url": "https://ppv.st/live/nfl/2026-12-25/lar-sea",
-          "referer": "https://ppv.st/live/nfl/2026-12-25/lar-sea",
-          "userAgent": "Mozilla/5.0 (Linux; Android 12; Wiseplay TV Build/SQ1A.220105.002) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36",
-          "playInNatPlayer": "true"
-        },
-        {
           "name": "04:30 Cincinnati Bengals at Indianapolis Colts",
           "image": "https://static.ppvservices.st/assets/thumb/0babe233c8536c70803062833677435e-thumbnail.jpg",
           "url": "https://ppv.st/live/nfl/2026-12-26/cin-ind",
@@ -154,14 +146,6 @@
       "name": "NBA",
       "image": "https://board.dookeela.live/wp-content/uploads/2024/07/cropped-favicon-32x32-1.png",
       "stations": [
-        {
-          "name": "10:30 Denver Nuggets -. Golden State Warriors",
-          "image": "https://static.ppvservices.st/assets/thumb/b76f52a95342bf4ddcc2b32a1e3246f2-thumbnail.jpg",
-          "url": "https://ppv.st/live/nba/2026-12-25/den-gs",
-          "referer": "https://ppv.st/live/nba/2026-12-25/den-gs",
-          "userAgent": "Mozilla/5.0 (Linux; Android 12; Wiseplay TV Build/SQ1A.220105.002) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36",
-          "playInNatPlayer": "true"
-        },
         {
           "name": "01:00 Portland Trail Blazers -. Washington Wizards",
           "image": "https://static.ppvservices.st/assets/thumb/fc4c2b4b1cf236662a51191b2efa5f3e-thumbnail.jpg",
@@ -328,14 +312,6 @@
       "name": "NBL",
       "image": "https://board.dookeela.live/wp-content/uploads/2024/07/cropped-favicon-32x32-1.png",
       "stations": [
-        {
-          "name": "15:30 Tasmania JackJumpers -. South East Melbourne Phoenix",
-          "image": "https://static.ppvservices.st/assets/thumb/c3ea6ecc3d8439decdce6befa78b5c47-thumbnail.jpg",
-          "url": "https://ppv.st/live/nbl/2026-12-26/tas-pnx",
-          "referer": "https://ppv.st/live/nbl/2026-12-26/tas-pnx",
-          "userAgent": "Mozilla/5.0 (Linux; Android 12; Wiseplay TV Build/SQ1A.220105.002) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36",
-          "playInNatPlayer": "true"
-        },
         {
           "name": "11:00 Illawarra Hawks -. New Zealand Breakers",
           "image": "https://static.ppvservices.st/assets/thumb/312f81f1b5c0dd8b757da99e5ac3ff8e-thumbnail.jpg",

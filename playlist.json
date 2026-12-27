@@ -7,54 +7,6 @@
       "image": "https://board.dookeela.live/wp-content/uploads/2024/07/cropped-favicon-32x32-1.png",
       "stations": [
         {
-          "name": "01:00 Tampa Bay Buccaneers at Atlanta Falcons",
-          "image": "https://static.ppvservices.st/assets/thumb/3c230585d8dfaf8eb68b70dc52783527-thumbnail.jpg",
-          "url": "https://ppv.st/live/nfl/2026-12-27/tb-atl",
-          "referer": "https://ppv.st/live/nfl/2026-12-27/tb-atl",
-          "userAgent": "Mozilla/5.0 (Linux; Android 12; Wiseplay TV Build/SQ1A.220105.002) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36",
-          "playInNatPlayer": "true"
-        },
-        {
-          "name": "01:00 Los Angeles Chargers at Miami Dolphins",
-          "image": "https://static.ppvservices.st/assets/thumb/83632ff9078136bc4c0a5750c87e8908-thumbnail.jpg",
-          "url": "https://ppv.st/live/nfl/2026-12-27/lac-mia",
-          "referer": "https://ppv.st/live/nfl/2026-12-27/lac-mia",
-          "userAgent": "Mozilla/5.0 (Linux; Android 12; Wiseplay TV Build/SQ1A.220105.002) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36",
-          "playInNatPlayer": "true"
-        },
-        {
-          "name": "01:00 Arizona Cardinals at New Orleans Saints",
-          "image": "https://static.ppvservices.st/assets/thumb/823dec4b618a96b7ac0a440673d71920-thumbnail.jpg",
-          "url": "https://ppv.st/live/nfl/2026-12-27/ari-no",
-          "referer": "https://ppv.st/live/nfl/2026-12-27/ari-no",
-          "userAgent": "Mozilla/5.0 (Linux; Android 12; Wiseplay TV Build/SQ1A.220105.002) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36",
-          "playInNatPlayer": "true"
-        },
-        {
-          "name": "01:00 New England Patriots at New York Jets",
-          "image": "https://static.ppvservices.st/assets/thumb/1f7bd53f07cac2f740f93bca7ad2be1b-thumbnail.jpg",
-          "url": "https://ppv.st/live/nfl/2026-12-27/ne-nyj",
-          "referer": "https://ppv.st/live/nfl/2026-12-27/ne-nyj",
-          "userAgent": "Mozilla/5.0 (Linux; Android 12; Wiseplay TV Build/SQ1A.220105.002) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36",
-          "playInNatPlayer": "true"
-        },
-        {
-          "name": "01:00 Carolina Panthers at Pittsburgh Steelers",
-          "image": "https://static.ppvservices.st/assets/thumb/5fb099b59ba43595d049ea1eb8c8a4b3-thumbnail.jpg",
-          "url": "https://ppv.st/live/nfl/2026-12-27/car-pit",
-          "referer": "https://ppv.st/live/nfl/2026-12-27/car-pit",
-          "userAgent": "Mozilla/5.0 (Linux; Android 12; Wiseplay TV Build/SQ1A.220105.002) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36",
-          "playInNatPlayer": "true"
-        },
-        {
-          "name": "01:00 Cleveland Browns at Baltimore Ravens",
-          "image": "https://static.ppvservices.st/assets/thumb/d80a164a5822ecb913b2aad11413e5c4-thumbnail.jpg",
-          "url": "https://ppv.st/live/nfl/2026-12-27/cle-bal",
-          "referer": "https://ppv.st/live/nfl/2026-12-27/cle-bal",
-          "userAgent": "Mozilla/5.0 (Linux; Android 12; Wiseplay TV Build/SQ1A.220105.002) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36",
-          "playInNatPlayer": "true"
-        },
-        {
           "name": "01:00 NFL RedZone",
           "image": "https://static.ppvservices.st/assets/thumb/a66bbcaa04317bdc032f473fdc8c9add-thumbnail.jpg",
           "url": "https://ppv.st/live/nfl-redzone-34268",
@@ -138,14 +90,6 @@
       "name": "NBA",
       "image": "https://board.dookeela.live/wp-content/uploads/2024/07/cropped-favicon-32x32-1.png",
       "stations": [
-        {
-          "name": "03:30 Oklahoma City Thunder -. Houston Rockets",
-          "image": "https://static.ppvservices.st/assets/thumb/7640679185fa59ca0f2d2713ffde7853-thumbnail.jpg",
-          "url": "https://ppv.st/live/nba/2026-12-27/okc-hou",
-          "referer": "https://ppv.st/live/nba/2026-12-27/okc-hou",
-          "userAgent": "Mozilla/5.0 (Linux; Android 12; Wiseplay TV Build/SQ1A.220105.002) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36",
-          "playInNatPlayer": "true"
-        },
         {
           "name": "06:00 Washington Wizards -. Cleveland Cavaliers",
           "image": "https://static.ppvservices.st/assets/thumb/7e7adb9d47b78097af1fcaa4bf2bad98-thumbnail.jpg",
@@ -361,39 +305,9 @@
       ]
     },
     {
-      "name": "Premier League",
-      "image": "https://board.dookeela.live/wp-content/uploads/2024/07/cropped-favicon-32x32-1.png",
-      "stations": [
-        {
-          "name": "23:30 Manchester United -. Nottingham Forest",
-          "image": "https://static.ppvservices.st/assets/thumb/ea7b05a8e10da5423eb028f21ae11881-thumbnail.jpg",
-          "url": "https://ppv.st/live/pl/2026-12-27/mun-nfo",
-          "referer": "https://ppv.st/live/pl/2026-12-27/mun-nfo",
-          "userAgent": "Mozilla/5.0 (Linux; Android 12; Wiseplay TV Build/SQ1A.220105.002) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36",
-          "playInNatPlayer": "true"
-        },
-        {
-          "name": "02:00 Crystal Palace -. Arsenal",
-          "image": "https://static.ppvservices.st/assets/thumb/69813345d31496ef7db3b55725a46446-thumbnail.jpg",
-          "url": "https://ppv.st/live/pl/2026-12-27/cry-ars",
-          "referer": "https://ppv.st/live/pl/2026-12-27/cry-ars",
-          "userAgent": "Mozilla/5.0 (Linux; Android 12; Wiseplay TV Build/SQ1A.220105.002) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36",
-          "playInNatPlayer": "true"
-        }
-      ]
-    },
-    {
       "name": "NHL",
       "image": "https://board.dookeela.live/wp-content/uploads/2024/07/cropped-favicon-32x32-1.png",
       "stations": [
-        {
-          "name": "03:00 Philadelphia Flyers -. Chicago Blackhawks",
-          "image": "https://static.ppvservices.st/assets/thumb/abea4c9dec3c02f7772d7d54538d990d-thumbnail.jpg",
-          "url": "https://ppv.st/live/nhl/2026-12-27/phi-chi",
-          "referer": "https://ppv.st/live/nhl/2026-12-27/phi-chi",
-          "userAgent": "Mozilla/5.0 (Linux; Android 12; Wiseplay TV Build/SQ1A.220105.002) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36",
-          "playInNatPlayer": "true"
-        },
         {
           "name": "05:00 New York Rangers -. St. Louis Blues",
           "image": "https://static.ppvservices.st/assets/thumb/290b20c91f8fda8139692e382682a76d-thumbnail.jpg",

@@ -231,28 +231,6 @@
       ]
     },
     {
-      "name": "NBL",
-      "image": "https://board.dookeela.live/wp-content/uploads/2024/07/cropped-favicon-32x32-1.png",
-      "stations": [
-        {
-          "name": "15:30 Sydney Kings -. Melbourne United",
-          "image": "https://static.ppvservices.st/assets/thumb/026a09e511aeab53c601eda667b93cb0-thumbnail.jpg",
-          "url": "https://ppv.st/live/nbl/2026-12-29/syd-mel",
-          "referer": "https://ppv.st/live/nbl/2026-12-29/syd-mel",
-          "userAgent": "Mozilla/5.0 (Linux; Android 12; Wiseplay TV Build/SQ1A.220105.002) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36",
-          "playInNatPlayer": "true"
-        },
-        {
-          "name": "15:30 Brisbane Bullets -. Adelaide 36ers",
-          "image": "https://static.ppvservices.st/assets/thumb/46f2773e4e2815671d6a3c76fc11ab78-thumbnail.jpg",
-          "url": "https://ppv.st/live/nbl/2026-12-30/bri-adl",
-          "referer": "https://ppv.st/live/nbl/2026-12-30/bri-adl",
-          "userAgent": "Mozilla/5.0 (Linux; Android 12; Wiseplay TV Build/SQ1A.220105.002) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36",
-          "playInNatPlayer": "true"
-        }
-      ]
-    },
-    {
       "name": "College Basketball",
       "image": "https://board.dookeela.live/wp-content/uploads/2024/07/cropped-favicon-32x32-1.png",
       "stations": [
@@ -521,17 +499,23 @@
       ]
     },
     {
-      "name": "Darts",
+      "name": "NBL",
       "image": "https://board.dookeela.live/wp-content/uploads/2024/07/cropped-favicon-32x32-1.png",
       "stations": [
         {
-          "name": "19:30 2026/27 World Championships | Day 16 - Morning Session",
-          "image": "https://static.ppvservices.st/assets/thumb/dc9cc6790faa637e3154fab50f74fa8f-thumbnail.jpg",
-          "url": "https://ppv.st/live/darts/2026-12-29/world-championships-day-16-morning-session",
-          "referer": "https://ppv.st/live/darts/2026-12-29/world-championships-day-16-morning-session",
+          "name": "15:30 Brisbane Bullets -. Adelaide 36ers",
+          "image": "https://static.ppvservices.st/assets/thumb/46f2773e4e2815671d6a3c76fc11ab78-thumbnail.jpg",
+          "url": "https://ppv.st/live/nbl/2026-12-30/bri-adl",
+          "referer": "https://ppv.st/live/nbl/2026-12-30/bri-adl",
           "userAgent": "Mozilla/5.0 (Linux; Android 12; Wiseplay TV Build/SQ1A.220105.002) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36",
           "playInNatPlayer": "true"
-        },
+        }
+      ]
+    },
+    {
+      "name": "Darts",
+      "image": "https://board.dookeela.live/wp-content/uploads/2024/07/cropped-favicon-32x32-1.png",
+      "stations": [
         {
           "name": "02:00 2026/27 World Championships | Day 16 - Evening Session",
           "image": "https://static.ppvservices.st/assets/thumb/dc9cc6790faa637e3154fab50f74fa8f-thumbnail.jpg",
@@ -703,6 +687,42 @@
           "image": "https://static.ppvservices.st/assets/thumb/810f199d97cfe5203e57d1d99bc869c2-thumbnail.jpg",
           "url": "https://ppv.st/live/pl/2027-01-03/mci-tot",
           "referer": "https://ppv.st/live/pl/2027-01-03/mci-tot",
+          "userAgent": "Mozilla/5.0 (Linux; Android 12; Wiseplay TV Build/SQ1A.220105.002) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36",
+          "playInNatPlayer": "true"
+        }
+      ]
+    },
+    {
+      "name": "EFL Championship",
+      "image": "https://board.dookeela.live/wp-content/uploads/2024/07/cropped-favicon-32x32-1.png",
+      "stations": [
+        {
+          "name": "02:45 West Bromwich Albion -. Preston North End",
+          "image": "https://static.ppvservices.st/assets/thumb/4116f1341e7f91c531e612ec2f68d038-thumbnail.jpg",
+          "url": "https://ppv.st/live/efl-championship/2026-12-29/wba-pne",
+          "referer": "https://ppv.st/live/efl-championship/2026-12-29/wba-pne",
+          "userAgent": "Mozilla/5.0 (Linux; Android 12; Wiseplay TV Build/SQ1A.220105.002) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36",
+          "playInNatPlayer": "true"
+        },
+        {
+          "name": "02:45 Watford -. Wolverhampton Wanderers",
+          "image": "https://static.ppvservices.st/assets/thumb/d8047ab4718ed1fc2852ed39088cf048-thumbnail.jpg",
+          "url": "https://ppv.st/live/efl-championship/2026-12-29/wat-wol",
+          "referer": "https://ppv.st/live/efl-championship/2026-12-29/wat-wol",
+          "userAgent": "Mozilla/5.0 (Linux; Android 12; Wiseplay TV Build/SQ1A.220105.002) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36",
+          "playInNatPlayer": "true"
+        }
+      ]
+    },
+    {
+      "name": "EFL League Two",
+      "image": "https://board.dookeela.live/wp-content/uploads/2024/07/cropped-favicon-32x32-1.png",
+      "stations": [
+        {
+          "name": "02:45 Grimsby Town -. Oldham Athletic",
+          "image": "https://static.ppvservices.st/assets/thumb/e59f010b81dceeb114321b4d11cf959a-thumbnail.jpg",
+          "url": "https://ppv.st/live/efl-league-two/2026-12-29/gri-old",
+          "referer": "https://ppv.st/live/efl-league-two/2026-12-29/gri-old",
           "userAgent": "Mozilla/5.0 (Linux; Android 12; Wiseplay TV Build/SQ1A.220105.002) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36",
           "playInNatPlayer": "true"
         }
@@ -953,6 +973,44 @@
           "image": "https://static.ppvservices.st/assets/thumb/eeafc600fbb88adc81b45fc649ae4f5d-thumbnail.jpg",
           "url": "https://ppv.st/live/ligue1/2027-01-03/rcl-psg",
           "referer": "https://ppv.st/live/ligue1/2027-01-03/rcl-psg",
+          "userAgent": "Mozilla/5.0 (Linux; Android 12; Wiseplay TV Build/SQ1A.220105.002) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36",
+          "playInNatPlayer": "true"
+        }
+      ]
+    },
+    {
+      "name": "IIHF World Juniors",
+      "image": "https://board.dookeela.live/wp-content/uploads/2024/07/cropped-favicon-32x32-1.png",
+      "stations": [
+        {
+          "name": "01:00 Switzerland -. Czechia",
+          "image": "https://static.ppvservices.st/assets/thumb/dd3ec365716296ef6fc5c8a1c9af66a2-thumbnail.jpg",
+          "url": "https://ppv.st/live/iihf-world-juniors/2026-12-29/sui-cze",
+          "referer": "https://ppv.st/live/iihf-world-juniors/2026-12-29/sui-cze",
+          "userAgent": "Mozilla/5.0 (Linux; Android 12; Wiseplay TV Build/SQ1A.220105.002) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36",
+          "playInNatPlayer": "true"
+        },
+        {
+          "name": "03:30 Finland -. United States",
+          "image": "https://static.ppvservices.st/assets/thumb/407a777f821db6d3b9c0cd3e00316654-thumbnail.jpg",
+          "url": "https://ppv.st/live/iihf-world-juniors/2026-12-29/fin-usa",
+          "referer": "https://ppv.st/live/iihf-world-juniors/2026-12-29/fin-usa",
+          "userAgent": "Mozilla/5.0 (Linux; Android 12; Wiseplay TV Build/SQ1A.220105.002) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36",
+          "playInNatPlayer": "true"
+        },
+        {
+          "name": "06:00 Norway -. Canada",
+          "image": "https://static.ppvservices.st/assets/thumb/31024ab8cef297c6e2c1c9aef2f276b3-thumbnail.jpg",
+          "url": "https://ppv.st/live/iihf-world-juniors/2026-12-29/nor-can",
+          "referer": "https://ppv.st/live/iihf-world-juniors/2026-12-29/nor-can",
+          "userAgent": "Mozilla/5.0 (Linux; Android 12; Wiseplay TV Build/SQ1A.220105.002) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36",
+          "playInNatPlayer": "true"
+        },
+        {
+          "name": "08:30 Sweden -. Germany",
+          "image": "https://static.ppvservices.st/assets/thumb/932f1c84e0955ef1f715b93af6f99591-thumbnail.jpg",
+          "url": "https://ppv.st/live/iihf-world-juniors/2026-12-29/swe-ger",
+          "referer": "https://ppv.st/live/iihf-world-juniors/2026-12-29/swe-ger",
           "userAgent": "Mozilla/5.0 (Linux; Android 12; Wiseplay TV Build/SQ1A.220105.002) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36",
           "playInNatPlayer": "true"
         }

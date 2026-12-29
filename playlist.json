@@ -7,6 +7,14 @@
       "image": "https://board.dookeela.live/wp-content/uploads/2024/07/cropped-favicon-32x32-1.png",
       "stations": [
         {
+          "name": "05:30 Oklahoma State Cowboys at Clemson Tigers",
+          "image": "https://static.ppvservices.st/assets/thumb/586b7f1762eb4c770345db9b9d5347e6-thumbnail.jpg",
+          "url": "https://ppv.st/live/cfb/2026-12-29/okst-clem",
+          "referer": "https://ppv.st/live/cfb/2026-12-29/okst-clem",
+          "userAgent": "Mozilla/5.0 (Linux; Android 12; Wiseplay TV Build/SQ1A.220105.002) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36",
+          "playInNatPlayer": "true"
+        },
+        {
           "name": "09:00 Houston Cougars at Oregon Ducks",
           "image": "https://static.ppvservices.st/assets/thumb/12f8d62803b84855971f469382dfc5f3-thumbnail.jpg",
           "url": "https://ppv.st/live/cfb/2026-12-29/hou-ore",
@@ -63,6 +71,14 @@
           "playInNatPlayer": "true"
         },
         {
+          "name": "07:30 Baylor Bears at Missouri Tigers",
+          "image": "https://static.ppvservices.st/assets/thumb/b354291da918994380b5e3e35898d39c-thumbnail.jpg",
+          "url": "https://ppv.st/live/cfb/2026-12-31/bay-miz",
+          "referer": "https://ppv.st/live/cfb/2026-12-31/bay-miz",
+          "userAgent": "Mozilla/5.0 (Linux; Android 12; Wiseplay TV Build/SQ1A.220105.002) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36",
+          "playInNatPlayer": "true"
+        },
+        {
           "name": "00:00 Iowa Hawkeyes at Notre Dame Fighting Irish",
           "image": "https://static.ppvservices.st/assets/thumb/24d28c13d0036c05638047fe1b8d11c4-thumbnail.jpg",
           "url": "https://ppv.st/live/cfb/2027-01-01/iowa-nd",
@@ -91,6 +107,30 @@
           "image": "https://static.ppvservices.st/assets/thumb/ffc1455e0f101cc276b11ffa07ea7013-thumbnail.jpg",
           "url": "https://ppv.st/live/cfb/2027-01-02/ou-wis",
           "referer": "https://ppv.st/live/cfb/2027-01-02/ou-wis",
+          "userAgent": "Mozilla/5.0 (Linux; Android 12; Wiseplay TV Build/SQ1A.220105.002) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36",
+          "playInNatPlayer": "true"
+        },
+        {
+          "name": "03:30 Memphis Tigers at Louisiana Tech Bulldogs",
+          "image": "https://static.ppvservices.st/assets/thumb/e2138e2f0b81aa275e948f07305a0954-thumbnail.jpg",
+          "url": "https://ppv.st/live/cfb/2027-01-02/mem-lt",
+          "referer": "https://ppv.st/live/cfb/2027-01-02/mem-lt",
+          "userAgent": "Mozilla/5.0 (Linux; Android 12; Wiseplay TV Build/SQ1A.220105.002) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36",
+          "playInNatPlayer": "true"
+        },
+        {
+          "name": "04:30 Ohio Bobcats at North Dakota State Bison",
+          "image": "https://static.ppvservices.st/assets/thumb/50700850de9b6352ae1f83a53948fe82-thumbnail.jpg",
+          "url": "https://ppv.st/live/cfb/2027-01-02/ohio-ndsu",
+          "referer": "https://ppv.st/live/cfb/2027-01-02/ohio-ndsu",
+          "userAgent": "Mozilla/5.0 (Linux; Android 12; Wiseplay TV Build/SQ1A.220105.002) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36",
+          "playInNatPlayer": "true"
+        },
+        {
+          "name": "07:30 Iowa State Cyclones at LSU Tigers",
+          "image": "https://static.ppvservices.st/assets/thumb/7452259f685d70748f2bbfff61131125-thumbnail.jpg",
+          "url": "https://ppv.st/live/cfb/2027-01-02/isu-lsu",
+          "referer": "https://ppv.st/live/cfb/2027-01-02/isu-lsu",
           "userAgent": "Mozilla/5.0 (Linux; Android 12; Wiseplay TV Build/SQ1A.220105.002) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36",
           "playInNatPlayer": "true"
         }
@@ -234,22 +274,6 @@
       "name": "College Basketball",
       "image": "https://board.dookeela.live/wp-content/uploads/2024/07/cropped-favicon-32x32-1.png",
       "stations": [
-        {
-          "name": "00:00 Virginia Cavaliers at Clemson Tigers",
-          "image": "https://static.ppvservices.st/assets/thumb/450b1b74b5f1015900a5148df6927807-thumbnail.jpg",
-          "url": "https://ppv.st/live/cbb/2026-12-29/uva-clem",
-          "referer": "https://ppv.st/live/cbb/2026-12-29/uva-clem",
-          "userAgent": "Mozilla/5.0 (Linux; Android 12; Wiseplay TV Build/SQ1A.220105.002) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36",
-          "playInNatPlayer": "true"
-        },
-        {
-          "name": "02:00 Texas A&M-Corpus Christi Islanders at Houston Cougars",
-          "image": "https://static.ppvservices.st/assets/thumb/ff9d47ec5b74a706fb755390a5b70376-thumbnail.jpg",
-          "url": "https://ppv.st/live/cbb/2026-12-29/amcc-hou",
-          "referer": "https://ppv.st/live/cbb/2026-12-29/amcc-hou",
-          "userAgent": "Mozilla/5.0 (Linux; Android 12; Wiseplay TV Build/SQ1A.220105.002) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36",
-          "playInNatPlayer": "true"
-        },
         {
           "name": "06:00 Long Island University Sharks at Florida Gators",
           "image": "https://static.ppvservices.st/assets/thumb/7f4048ebc07385754c9c5411ed95d517-thumbnail.jpg",
@@ -531,30 +555,6 @@
       "image": "https://board.dookeela.live/wp-content/uploads/2024/07/cropped-favicon-32x32-1.png",
       "stations": [
         {
-          "name": "02:30 Hull City -. Leeds United",
-          "image": "https://static.ppvservices.st/assets/thumb/34e0ed585581217e73dbe80911fb1c80-thumbnail.jpg",
-          "url": "https://ppv.st/live/pl/2026-12-29/hul-lee",
-          "referer": "https://ppv.st/live/pl/2026-12-29/hul-lee",
-          "userAgent": "Mozilla/5.0 (Linux; Android 12; Wiseplay TV Build/SQ1A.220105.002) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36",
-          "playInNatPlayer": "true"
-        },
-        {
-          "name": "02:30 Tottenham Hotspur -. Brighton & Hove Albion",
-          "image": "https://static.ppvservices.st/assets/thumb/25b6ccce29af9369a9b0b067baa06df6-thumbnail.jpg",
-          "url": "https://ppv.st/live/pl/2026-12-29/tot-bha",
-          "referer": "https://ppv.st/live/pl/2026-12-29/tot-bha",
-          "userAgent": "Mozilla/5.0 (Linux; Android 12; Wiseplay TV Build/SQ1A.220105.002) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36",
-          "playInNatPlayer": "true"
-        },
-        {
-          "name": "03:15 Everton -. Manchester City",
-          "image": "https://static.ppvservices.st/assets/thumb/354ab3e35e823e86137ea6b4709aaea9-thumbnail.jpg",
-          "url": "https://ppv.st/live/pl/2026-12-29/eve-mci",
-          "referer": "https://ppv.st/live/pl/2026-12-29/eve-mci",
-          "userAgent": "Mozilla/5.0 (Linux; Android 12; Wiseplay TV Build/SQ1A.220105.002) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36",
-          "playInNatPlayer": "true"
-        },
-        {
           "name": "02:30 Coventry City -. Brentford",
           "image": "https://static.ppvservices.st/assets/thumb/a97340198b872d65d0b72757f76668c1-thumbnail.jpg",
           "url": "https://ppv.st/live/pl/2026-12-30/cov-bre",
@@ -687,42 +687,6 @@
           "image": "https://static.ppvservices.st/assets/thumb/810f199d97cfe5203e57d1d99bc869c2-thumbnail.jpg",
           "url": "https://ppv.st/live/pl/2027-01-03/mci-tot",
           "referer": "https://ppv.st/live/pl/2027-01-03/mci-tot",
-          "userAgent": "Mozilla/5.0 (Linux; Android 12; Wiseplay TV Build/SQ1A.220105.002) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36",
-          "playInNatPlayer": "true"
-        }
-      ]
-    },
-    {
-      "name": "EFL Championship",
-      "image": "https://board.dookeela.live/wp-content/uploads/2024/07/cropped-favicon-32x32-1.png",
-      "stations": [
-        {
-          "name": "02:45 West Bromwich Albion -. Preston North End",
-          "image": "https://static.ppvservices.st/assets/thumb/4116f1341e7f91c531e612ec2f68d038-thumbnail.jpg",
-          "url": "https://ppv.st/live/efl-championship/2026-12-29/wba-pne",
-          "referer": "https://ppv.st/live/efl-championship/2026-12-29/wba-pne",
-          "userAgent": "Mozilla/5.0 (Linux; Android 12; Wiseplay TV Build/SQ1A.220105.002) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36",
-          "playInNatPlayer": "true"
-        },
-        {
-          "name": "02:45 Watford -. Wolverhampton Wanderers",
-          "image": "https://static.ppvservices.st/assets/thumb/d8047ab4718ed1fc2852ed39088cf048-thumbnail.jpg",
-          "url": "https://ppv.st/live/efl-championship/2026-12-29/wat-wol",
-          "referer": "https://ppv.st/live/efl-championship/2026-12-29/wat-wol",
-          "userAgent": "Mozilla/5.0 (Linux; Android 12; Wiseplay TV Build/SQ1A.220105.002) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36",
-          "playInNatPlayer": "true"
-        }
-      ]
-    },
-    {
-      "name": "EFL League Two",
-      "image": "https://board.dookeela.live/wp-content/uploads/2024/07/cropped-favicon-32x32-1.png",
-      "stations": [
-        {
-          "name": "02:45 Grimsby Town -. Oldham Athletic",
-          "image": "https://static.ppvservices.st/assets/thumb/e59f010b81dceeb114321b4d11cf959a-thumbnail.jpg",
-          "url": "https://ppv.st/live/efl-league-two/2026-12-29/gri-old",
-          "referer": "https://ppv.st/live/efl-league-two/2026-12-29/gri-old",
           "userAgent": "Mozilla/5.0 (Linux; Android 12; Wiseplay TV Build/SQ1A.220105.002) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36",
           "playInNatPlayer": "true"
         }
@@ -982,22 +946,6 @@
       "name": "IIHF World Juniors",
       "image": "https://board.dookeela.live/wp-content/uploads/2024/07/cropped-favicon-32x32-1.png",
       "stations": [
-        {
-          "name": "01:00 Switzerland -. Czechia",
-          "image": "https://static.ppvservices.st/assets/thumb/dd3ec365716296ef6fc5c8a1c9af66a2-thumbnail.jpg",
-          "url": "https://ppv.st/live/iihf-world-juniors/2026-12-29/sui-cze",
-          "referer": "https://ppv.st/live/iihf-world-juniors/2026-12-29/sui-cze",
-          "userAgent": "Mozilla/5.0 (Linux; Android 12; Wiseplay TV Build/SQ1A.220105.002) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36",
-          "playInNatPlayer": "true"
-        },
-        {
-          "name": "03:30 Finland -. United States",
-          "image": "https://static.ppvservices.st/assets/thumb/407a777f821db6d3b9c0cd3e00316654-thumbnail.jpg",
-          "url": "https://ppv.st/live/iihf-world-juniors/2026-12-29/fin-usa",
-          "referer": "https://ppv.st/live/iihf-world-juniors/2026-12-29/fin-usa",
-          "userAgent": "Mozilla/5.0 (Linux; Android 12; Wiseplay TV Build/SQ1A.220105.002) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36",
-          "playInNatPlayer": "true"
-        },
         {
           "name": "06:00 Norway -. Canada",
           "image": "https://static.ppvservices.st/assets/thumb/31024ab8cef297c6e2c1c9aef2f276b3-thumbnail.jpg",

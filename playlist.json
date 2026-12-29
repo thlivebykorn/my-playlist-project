@@ -525,22 +525,6 @@
       "image": "https://board.dookeela.live/wp-content/uploads/2024/07/cropped-favicon-32x32-1.png",
       "stations": [
         {
-          "name": "19:30 2026/27 World Championships | Day 15 - Morning Session",
-          "image": "https://static.ppvservices.st/assets/thumb/dc9cc6790faa637e3154fab50f74fa8f-thumbnail.jpg",
-          "url": "https://ppv.st/live/darts/2026-12-28/world-championships-day-15-morning-session",
-          "referer": "https://ppv.st/live/darts/2026-12-28/world-championships-day-15-morning-session",
-          "userAgent": "Mozilla/5.0 (Linux; Android 12; Wiseplay TV Build/SQ1A.220105.002) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36",
-          "playInNatPlayer": "true"
-        },
-        {
-          "name": "02:00 2026/27 World Championships | Day 15 - Evening Session",
-          "image": "https://static.ppvservices.st/assets/thumb/dc9cc6790faa637e3154fab50f74fa8f-thumbnail.jpg",
-          "url": "https://ppv.st/live/darts/2026-12-28/world-championships-day-15-evening-session",
-          "referer": "https://ppv.st/live/darts/2026-12-28/world-championships-day-15-evening-session",
-          "userAgent": "Mozilla/5.0 (Linux; Android 12; Wiseplay TV Build/SQ1A.220105.002) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36",
-          "playInNatPlayer": "true"
-        },
-        {
           "name": "19:30 2026/27 World Championships | Day 16 - Morning Session",
           "image": "https://static.ppvservices.st/assets/thumb/dc9cc6790faa637e3154fab50f74fa8f-thumbnail.jpg",
           "url": "https://ppv.st/live/darts/2026-12-29/world-championships-day-16-morning-session",
@@ -975,17 +959,23 @@
       ]
     },
     {
-      "name": "NHL",
+      "name": "IIHF World Juniors",
       "image": "https://board.dookeela.live/wp-content/uploads/2024/07/cropped-favicon-32x32-1.png",
       "stations": [
         {
-          "name": "02:00 Vegas Golden Knights -. Minnesota Wild",
-          "image": "https://static.ppvservices.st/assets/thumb/dac4ffba5501330dc79aea61111b6e46-thumbnail.jpg",
-          "url": "https://ppv.st/live/nhl/2026-12-28/vgk-min",
-          "referer": "https://ppv.st/live/nhl/2026-12-28/vgk-min",
+          "name": "06:00 Canada -. Latvia",
+          "image": "https://static.ppvservices.st/assets/thumb/f05d1a46764e03801859cdbce58bd5ff-thumbnail.jpg",
+          "url": "https://ppv.st/live/iihf-world-juniors/2026-12-28/can-lat",
+          "referer": "https://ppv.st/live/iihf-world-juniors/2026-12-28/can-lat",
           "userAgent": "Mozilla/5.0 (Linux; Android 12; Wiseplay TV Build/SQ1A.220105.002) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36",
           "playInNatPlayer": "true"
-        },
+        }
+      ]
+    },
+    {
+      "name": "NHL",
+      "image": "https://board.dookeela.live/wp-content/uploads/2024/07/cropped-favicon-32x32-1.png",
+      "stations": [
         {
           "name": "07:00 Detroit Red Wings -. Buffalo Sabres",
           "image": "https://static.ppvservices.st/assets/thumb/5047366094ea2856ae2487678cb92ed5-thumbnail.jpg",

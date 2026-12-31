@@ -381,18 +381,28 @@
           "referer": "https://ppv.st/live/nbl/2027-01-01/tas-per",
           "userAgent": "Mozilla/5.0 (Linux; Android 12; Wiseplay TV Build/SQ1A.220105.002) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36",
           "playInNatPlayer": "true"
-        }
-      ]
-    },
-    {
-      "name": "MMA",
-      "image": "https://board.dookeela.live/wp-content/uploads/2024/07/cropped-favicon-32x32-1.png",
-      "stations": [
+        },
         {
-          "name": "11:00 SUPER RIZIN.6: Nagoya’s Year-End Underdog Festival",
-          "image": "https://static.ppvservices.st/assets/thumb/4154aeee74da25f3ebf49bf934309a7d-thumbnail.jpg",
-          "url": "https://ppv.st/live/super-rizin6-nagoyas-year-end-underdog-festival-34483",
-          "referer": "https://ppv.st/live/super-rizin6-nagoyas-year-end-underdog-festival-34483",
+          "name": "13:30 Illawarra Hawks -. Cairns Taipans",
+          "image": "https://static.ppvservices.st/assets/thumb/268e6f536327b4e614ae56d331fc6b76-thumbnail.jpg",
+          "url": "https://ppv.st/live/nbl/2027-01-02/hwk-cns",
+          "referer": "https://ppv.st/live/nbl/2027-01-02/hwk-cns",
+          "userAgent": "Mozilla/5.0 (Linux; Android 12; Wiseplay TV Build/SQ1A.220105.002) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36",
+          "playInNatPlayer": "true"
+        },
+        {
+          "name": "15:30 Adelaide 36ers -. South East Melbourne Phoenix",
+          "image": "https://static.ppvservices.st/assets/thumb/42d7a36ab190da9b6fb854fb7c8050ff-thumbnail.jpg",
+          "url": "https://ppv.st/live/nbl/2027-01-02/adl-pnx",
+          "referer": "https://ppv.st/live/nbl/2027-01-02/adl-pnx",
+          "userAgent": "Mozilla/5.0 (Linux; Android 12; Wiseplay TV Build/SQ1A.220105.002) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36",
+          "playInNatPlayer": "true"
+        },
+        {
+          "name": "11:00 New Zealand Breakers -. Perth Wildcats",
+          "image": "https://static.ppvservices.st/assets/thumb/55fe029b9e66127b3f5a262a491548c4-thumbnail.jpg",
+          "url": "https://ppv.st/live/nbl/2027-01-03/nzl-per",
+          "referer": "https://ppv.st/live/nbl/2027-01-03/nzl-per",
           "userAgent": "Mozilla/5.0 (Linux; Android 12; Wiseplay TV Build/SQ1A.220105.002) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36",
           "playInNatPlayer": "true"
         }
@@ -767,6 +777,44 @@
           "image": "https://static.ppvservices.st/assets/thumb/eeafc600fbb88adc81b45fc649ae4f5d-thumbnail.jpg",
           "url": "https://ppv.st/live/ligue1/2027-01-03/rcl-psg",
           "referer": "https://ppv.st/live/ligue1/2027-01-03/rcl-psg",
+          "userAgent": "Mozilla/5.0 (Linux; Android 12; Wiseplay TV Build/SQ1A.220105.002) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36",
+          "playInNatPlayer": "true"
+        }
+      ]
+    },
+    {
+      "name": "IIHF World Juniors",
+      "image": "https://board.dookeela.live/wp-content/uploads/2024/07/cropped-favicon-32x32-1.png",
+      "stations": [
+        {
+          "name": "01:00 Latvia -. Switzerland",
+          "image": "https://static.ppvservices.st/assets/thumb/fa9a5f93575ebbd73758365a9720fdcb-thumbnail.jpg",
+          "url": "https://ppv.st/live/iihf-world-juniors/2026-12-31/lat-sui",
+          "referer": "https://ppv.st/live/iihf-world-juniors/2026-12-31/lat-sui",
+          "userAgent": "Mozilla/5.0 (Linux; Android 12; Wiseplay TV Build/SQ1A.220105.002) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36",
+          "playInNatPlayer": "true"
+        },
+        {
+          "name": "03:30 Finland -. Slovakia",
+          "image": "https://static.ppvservices.st/assets/thumb/c511a97d8b03afa323b7ff3105c90515-thumbnail.jpg",
+          "url": "https://ppv.st/live/iihf-world-juniors/2026-12-31/fin-svk",
+          "referer": "https://ppv.st/live/iihf-world-juniors/2026-12-31/fin-svk",
+          "userAgent": "Mozilla/5.0 (Linux; Android 12; Wiseplay TV Build/SQ1A.220105.002) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36",
+          "playInNatPlayer": "true"
+        },
+        {
+          "name": "06:00 Czechia -. Canada",
+          "image": "https://static.ppvservices.st/assets/thumb/cd98c91bba69f58f7457d4b13b213c80-thumbnail.jpg",
+          "url": "https://ppv.st/live/iihf-world-juniors/2026-12-31/cze-can",
+          "referer": "https://ppv.st/live/iihf-world-juniors/2026-12-31/cze-can",
+          "userAgent": "Mozilla/5.0 (Linux; Android 12; Wiseplay TV Build/SQ1A.220105.002) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36",
+          "playInNatPlayer": "true"
+        },
+        {
+          "name": "08:30 United States -. Sweden",
+          "image": "https://static.ppvservices.st/assets/thumb/741c0b680e1b01abe4ff62efd68363cc-thumbnail.jpg",
+          "url": "https://ppv.st/live/iihf-world-juniors/2026-12-31/usa-swe",
+          "referer": "https://ppv.st/live/iihf-world-juniors/2026-12-31/usa-swe",
           "userAgent": "Mozilla/5.0 (Linux; Android 12; Wiseplay TV Build/SQ1A.220105.002) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36",
           "playInNatPlayer": "true"
         }

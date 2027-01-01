@@ -191,44 +191,6 @@
       ]
     },
     {
-      "name": "NBL",
-      "image": "https://board.dookeela.live/wp-content/uploads/2024/07/cropped-favicon-32x32-1.png",
-      "stations": [
-        {
-          "name": "15:30 Tasmania JackJumpers -. Perth Wildcats",
-          "image": "https://static.ppvservices.st/assets/thumb/00e4a1fdb33e17fe50bb47b2b6ebfdfb-thumbnail.jpg",
-          "url": "https://ppv.st/live/nbl/2027-01-01/tas-per",
-          "referer": "https://ppv.st/live/nbl/2027-01-01/tas-per",
-          "userAgent": "Mozilla/5.0 (Linux; Android 12; Wiseplay TV Build/SQ1A.220105.002) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36",
-          "playInNatPlayer": "true"
-        },
-        {
-          "name": "13:30 Illawarra Hawks -. Cairns Taipans",
-          "image": "https://static.ppvservices.st/assets/thumb/268e6f536327b4e614ae56d331fc6b76-thumbnail.jpg",
-          "url": "https://ppv.st/live/nbl/2027-01-02/hwk-cns",
-          "referer": "https://ppv.st/live/nbl/2027-01-02/hwk-cns",
-          "userAgent": "Mozilla/5.0 (Linux; Android 12; Wiseplay TV Build/SQ1A.220105.002) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36",
-          "playInNatPlayer": "true"
-        },
-        {
-          "name": "15:30 Adelaide 36ers -. South East Melbourne Phoenix",
-          "image": "https://static.ppvservices.st/assets/thumb/42d7a36ab190da9b6fb854fb7c8050ff-thumbnail.jpg",
-          "url": "https://ppv.st/live/nbl/2027-01-02/adl-pnx",
-          "referer": "https://ppv.st/live/nbl/2027-01-02/adl-pnx",
-          "userAgent": "Mozilla/5.0 (Linux; Android 12; Wiseplay TV Build/SQ1A.220105.002) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36",
-          "playInNatPlayer": "true"
-        },
-        {
-          "name": "11:00 New Zealand Breakers -. Perth Wildcats",
-          "image": "https://static.ppvservices.st/assets/thumb/55fe029b9e66127b3f5a262a491548c4-thumbnail.jpg",
-          "url": "https://ppv.st/live/nbl/2027-01-03/nzl-per",
-          "referer": "https://ppv.st/live/nbl/2027-01-03/nzl-per",
-          "userAgent": "Mozilla/5.0 (Linux; Android 12; Wiseplay TV Build/SQ1A.220105.002) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36",
-          "playInNatPlayer": "true"
-        }
-      ]
-    },
-    {
       "name": "College Basketball",
       "image": "https://board.dookeela.live/wp-content/uploads/2024/07/cropped-favicon-32x32-1.png",
       "stations": [
@@ -513,17 +475,39 @@
       ]
     },
     {
-      "name": "Darts",
+      "name": "NBL",
       "image": "https://board.dookeela.live/wp-content/uploads/2024/07/cropped-favicon-32x32-1.png",
       "stations": [
         {
-          "name": "19:30 2026/27 World Championships | Day 18 - Afternoon Session",
-          "image": "https://static.ppvservices.st/assets/thumb/dc9cc6790faa637e3154fab50f74fa8f-thumbnail.jpg",
-          "url": "https://ppv.st/live/darts/2027-01-01/world-championships-day-18-afternoon-session",
-          "referer": "https://ppv.st/live/darts/2027-01-01/world-championships-day-18-afternoon-session",
+          "name": "13:30 Illawarra Hawks -. Cairns Taipans",
+          "image": "https://static.ppvservices.st/assets/thumb/268e6f536327b4e614ae56d331fc6b76-thumbnail.jpg",
+          "url": "https://ppv.st/live/nbl/2027-01-02/hwk-cns",
+          "referer": "https://ppv.st/live/nbl/2027-01-02/hwk-cns",
           "userAgent": "Mozilla/5.0 (Linux; Android 12; Wiseplay TV Build/SQ1A.220105.002) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36",
           "playInNatPlayer": "true"
         },
+        {
+          "name": "15:30 Adelaide 36ers -. South East Melbourne Phoenix",
+          "image": "https://static.ppvservices.st/assets/thumb/42d7a36ab190da9b6fb854fb7c8050ff-thumbnail.jpg",
+          "url": "https://ppv.st/live/nbl/2027-01-02/adl-pnx",
+          "referer": "https://ppv.st/live/nbl/2027-01-02/adl-pnx",
+          "userAgent": "Mozilla/5.0 (Linux; Android 12; Wiseplay TV Build/SQ1A.220105.002) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36",
+          "playInNatPlayer": "true"
+        },
+        {
+          "name": "11:00 New Zealand Breakers -. Perth Wildcats",
+          "image": "https://static.ppvservices.st/assets/thumb/55fe029b9e66127b3f5a262a491548c4-thumbnail.jpg",
+          "url": "https://ppv.st/live/nbl/2027-01-03/nzl-per",
+          "referer": "https://ppv.st/live/nbl/2027-01-03/nzl-per",
+          "userAgent": "Mozilla/5.0 (Linux; Android 12; Wiseplay TV Build/SQ1A.220105.002) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36",
+          "playInNatPlayer": "true"
+        }
+      ]
+    },
+    {
+      "name": "Darts",
+      "image": "https://board.dookeela.live/wp-content/uploads/2024/07/cropped-favicon-32x32-1.png",
+      "stations": [
         {
           "name": "02:00 2026/27 World Championships | Day 18 - Evening Session",
           "image": "https://static.ppvservices.st/assets/thumb/dc9cc6790faa637e3154fab50f74fa8f-thumbnail.jpg",
@@ -545,6 +529,20 @@
           "image": "https://static.ppvservices.st/assets/thumb/dc9cc6790faa637e3154fab50f74fa8f-thumbnail.jpg",
           "url": "https://ppv.st/live/darts/2027-01-03/world-championships-day-20-evening-session",
           "referer": "https://ppv.st/live/darts/2027-01-03/world-championships-day-20-evening-session",
+          "userAgent": "Mozilla/5.0 (Linux; Android 12; Wiseplay TV Build/SQ1A.220105.002) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36",
+          "playInNatPlayer": "true"
+        }
+      ]
+    },
+    {
+      "name": "EFL Championship",
+      "image": "https://board.dookeela.live/wp-content/uploads/2024/07/cropped-favicon-32x32-1.png",
+      "stations": [
+        {
+          "name": "00:30 Burnley -. Sheffield United",
+          "image": "https://static.ppvservices.st/assets/thumb/9dae10888b36f17259922d36ccc3eeed-thumbnail.jpg",
+          "url": "https://ppv.st/live/efl-championship/2027-01-01/bur-shu",
+          "referer": "https://ppv.st/live/efl-championship/2027-01-01/bur-shu",
           "userAgent": "Mozilla/5.0 (Linux; Android 12; Wiseplay TV Build/SQ1A.220105.002) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36",
           "playInNatPlayer": "true"
         }

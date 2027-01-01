@@ -7,30 +7,6 @@
       "image": "https://board.dookeela.live/wp-content/uploads/2024/07/cropped-favicon-32x32-1.png",
       "stations": [
         {
-          "name": "00:00 Florida Gators at Nebraska Cornhuskers",
-          "image": "https://static.ppvservices.st/assets/thumb/b4fe07b8dc23c9a962c7ac1d3567b55b-thumbnail.jpg",
-          "url": "https://ppv.st/live/cfb/2026-12-31/fla-neb",
-          "referer": "https://ppv.st/live/cfb/2026-12-31/fla-neb",
-          "userAgent": "Mozilla/5.0 (Linux; Android 12; Wiseplay TV Build/SQ1A.220105.002) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36",
-          "playInNatPlayer": "true"
-        },
-        {
-          "name": "02:00 SMU Mustangs at UCLA Bruins",
-          "image": "https://static.ppvservices.st/assets/thumb/de3bc5ac179040b03824d06d518b110d-thumbnail.jpg",
-          "url": "https://ppv.st/live/cfb/2026-12-31/smu-ucla",
-          "referer": "https://ppv.st/live/cfb/2026-12-31/smu-ucla",
-          "userAgent": "Mozilla/5.0 (Linux; Android 12; Wiseplay TV Build/SQ1A.220105.002) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36",
-          "playInNatPlayer": "true"
-        },
-        {
-          "name": "03:45 USC Trojans at Ole Miss Rebels",
-          "image": "https://static.ppvservices.st/assets/thumb/5124b847da3aa0ae2f227fbf7dac42d4-thumbnail.jpg",
-          "url": "https://ppv.st/live/cfb/2026-12-31/usc-miss",
-          "referer": "https://ppv.st/live/cfb/2026-12-31/usc-miss",
-          "userAgent": "Mozilla/5.0 (Linux; Android 12; Wiseplay TV Build/SQ1A.220105.002) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36",
-          "playInNatPlayer": "true"
-        },
-        {
           "name": "07:30 Baylor Bears at Missouri Tigers",
           "image": "https://static.ppvservices.st/assets/thumb/b354291da918994380b5e3e35898d39c-thumbnail.jpg",
           "url": "https://ppv.st/live/cfb/2026-12-31/bay-miz",
@@ -234,46 +210,6 @@
       "name": "NBA",
       "image": "https://board.dookeela.live/wp-content/uploads/2024/07/cropped-favicon-32x32-1.png",
       "stations": [
-        {
-          "name": "01:00 San Antonio Spurs -. Charlotte Hornets",
-          "image": "https://static.ppvservices.st/assets/thumb/5cf2b5357963182641dad754e3dd5b5f-thumbnail.jpg",
-          "url": "https://ppv.st/live/nba/2026-12-31/sa-cha",
-          "referer": "https://ppv.st/live/nba/2026-12-31/sa-cha",
-          "userAgent": "Mozilla/5.0 (Linux; Android 12; Wiseplay TV Build/SQ1A.220105.002) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36",
-          "playInNatPlayer": "true"
-        },
-        {
-          "name": "03:00 Milwaukee Bucks -. Atlanta Hawks",
-          "image": "https://static.ppvservices.st/assets/thumb/2a41b9eec2d643241638af5b3c5c4897-thumbnail.jpg",
-          "url": "https://ppv.st/live/nba/2026-12-31/mil-atl",
-          "referer": "https://ppv.st/live/nba/2026-12-31/mil-atl",
-          "userAgent": "Mozilla/5.0 (Linux; Android 12; Wiseplay TV Build/SQ1A.220105.002) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36",
-          "playInNatPlayer": "true"
-        },
-        {
-          "name": "03:00 LA Clippers -. Cleveland Cavaliers",
-          "image": "https://static.ppvservices.st/assets/thumb/fb13ddea00e3b31b22f2f000290d2a17-thumbnail.jpg",
-          "url": "https://ppv.st/live/nba/2026-12-31/lac-cle",
-          "referer": "https://ppv.st/live/nba/2026-12-31/lac-cle",
-          "userAgent": "Mozilla/5.0 (Linux; Android 12; Wiseplay TV Build/SQ1A.220105.002) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36",
-          "playInNatPlayer": "true"
-        },
-        {
-          "name": "03:00 Orlando Magic -. Indiana Pacers",
-          "image": "https://static.ppvservices.st/assets/thumb/a166d6a1d1194cfae35f52aa3343752e-thumbnail.jpg",
-          "url": "https://ppv.st/live/nba/2026-12-31/orl-ind",
-          "referer": "https://ppv.st/live/nba/2026-12-31/orl-ind",
-          "userAgent": "Mozilla/5.0 (Linux; Android 12; Wiseplay TV Build/SQ1A.220105.002) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36",
-          "playInNatPlayer": "true"
-        },
-        {
-          "name": "04:00 Denver Nuggets -. Minnesota Timberwolves",
-          "image": "https://static.ppvservices.st/assets/thumb/1647eea0d9fb22cf04c96ee88d07f215-thumbnail.jpg",
-          "url": "https://ppv.st/live/nba/2026-12-31/den-min",
-          "referer": "https://ppv.st/live/nba/2026-12-31/den-min",
-          "userAgent": "Mozilla/5.0 (Linux; Android 12; Wiseplay TV Build/SQ1A.220105.002) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36",
-          "playInNatPlayer": "true"
-        },
         {
           "name": "06:00 Brooklyn Nets -. Sacramento Kings",
           "image": "https://static.ppvservices.st/assets/thumb/ab28692d12509ff8fe4523b0ce516f7a-thumbnail.jpg",
@@ -783,87 +719,9 @@
       ]
     },
     {
-      "name": "IIHF World Juniors",
-      "image": "https://board.dookeela.live/wp-content/uploads/2024/07/cropped-favicon-32x32-1.png",
-      "stations": [
-        {
-          "name": "01:00 Latvia -. Switzerland",
-          "image": "https://static.ppvservices.st/assets/thumb/fa9a5f93575ebbd73758365a9720fdcb-thumbnail.jpg",
-          "url": "https://ppv.st/live/iihf-world-juniors/2026-12-31/lat-sui",
-          "referer": "https://ppv.st/live/iihf-world-juniors/2026-12-31/lat-sui",
-          "userAgent": "Mozilla/5.0 (Linux; Android 12; Wiseplay TV Build/SQ1A.220105.002) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36",
-          "playInNatPlayer": "true"
-        },
-        {
-          "name": "03:30 Finland -. Slovakia",
-          "image": "https://static.ppvservices.st/assets/thumb/c511a97d8b03afa323b7ff3105c90515-thumbnail.jpg",
-          "url": "https://ppv.st/live/iihf-world-juniors/2026-12-31/fin-svk",
-          "referer": "https://ppv.st/live/iihf-world-juniors/2026-12-31/fin-svk",
-          "userAgent": "Mozilla/5.0 (Linux; Android 12; Wiseplay TV Build/SQ1A.220105.002) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36",
-          "playInNatPlayer": "true"
-        },
-        {
-          "name": "06:00 Czechia -. Canada",
-          "image": "https://static.ppvservices.st/assets/thumb/cd98c91bba69f58f7457d4b13b213c80-thumbnail.jpg",
-          "url": "https://ppv.st/live/iihf-world-juniors/2026-12-31/cze-can",
-          "referer": "https://ppv.st/live/iihf-world-juniors/2026-12-31/cze-can",
-          "userAgent": "Mozilla/5.0 (Linux; Android 12; Wiseplay TV Build/SQ1A.220105.002) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36",
-          "playInNatPlayer": "true"
-        },
-        {
-          "name": "08:30 United States -. Sweden",
-          "image": "https://static.ppvservices.st/assets/thumb/741c0b680e1b01abe4ff62efd68363cc-thumbnail.jpg",
-          "url": "https://ppv.st/live/iihf-world-juniors/2026-12-31/usa-swe",
-          "referer": "https://ppv.st/live/iihf-world-juniors/2026-12-31/usa-swe",
-          "userAgent": "Mozilla/5.0 (Linux; Android 12; Wiseplay TV Build/SQ1A.220105.002) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36",
-          "playInNatPlayer": "true"
-        }
-      ]
-    },
-    {
       "name": "NHL",
       "image": "https://board.dookeela.live/wp-content/uploads/2024/07/cropped-favicon-32x32-1.png",
       "stations": [
-        {
-          "name": "02:00 Pittsburgh Penguins -. Ottawa Senators",
-          "image": "https://static.ppvservices.st/assets/thumb/a866f0030bd3863cf1cba767f718a89f-thumbnail.jpg",
-          "url": "https://ppv.st/live/nhl/2026-12-31/pit-ott",
-          "referer": "https://ppv.st/live/nhl/2026-12-31/pit-ott",
-          "userAgent": "Mozilla/5.0 (Linux; Android 12; Wiseplay TV Build/SQ1A.220105.002) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36",
-          "playInNatPlayer": "true"
-        },
-        {
-          "name": "02:00 Carolina Hurricanes -. Detroit Red Wings",
-          "image": "https://static.ppvservices.st/assets/thumb/191a5122349ca413737de703df99e863-thumbnail.jpg",
-          "url": "https://ppv.st/live/nhl/2026-12-31/car-det",
-          "referer": "https://ppv.st/live/nhl/2026-12-31/car-det",
-          "userAgent": "Mozilla/5.0 (Linux; Android 12; Wiseplay TV Build/SQ1A.220105.002) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36",
-          "playInNatPlayer": "true"
-        },
-        {
-          "name": "02:00 Montreal Canadiens -. Tampa Bay Lightning",
-          "image": "https://static.ppvservices.st/assets/thumb/aadc7da4945d0003c9c32afe3b6b1c12-thumbnail.jpg",
-          "url": "https://ppv.st/live/nhl/2026-12-31/mtl-tb",
-          "referer": "https://ppv.st/live/nhl/2026-12-31/mtl-tb",
-          "userAgent": "Mozilla/5.0 (Linux; Android 12; Wiseplay TV Build/SQ1A.220105.002) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36",
-          "playInNatPlayer": "true"
-        },
-        {
-          "name": "02:00 Washington Capitals -. Columbus Blue Jackets",
-          "image": "https://static.ppvservices.st/assets/thumb/b368bd39c4ccd92dd10e2ab2d7c5cb14-thumbnail.jpg",
-          "url": "https://ppv.st/live/nhl/2026-12-31/wsh-cbj",
-          "referer": "https://ppv.st/live/nhl/2026-12-31/wsh-cbj",
-          "userAgent": "Mozilla/5.0 (Linux; Android 12; Wiseplay TV Build/SQ1A.220105.002) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36",
-          "playInNatPlayer": "true"
-        },
-        {
-          "name": "03:00 St. Louis Blues -. Vegas Golden Knights",
-          "image": "https://static.ppvservices.st/assets/thumb/e29bb13a790548f3c33b41331f44f184-thumbnail.jpg",
-          "url": "https://ppv.st/live/nhl/2026-12-31/stl-vgk",
-          "referer": "https://ppv.st/live/nhl/2026-12-31/stl-vgk",
-          "userAgent": "Mozilla/5.0 (Linux; Android 12; Wiseplay TV Build/SQ1A.220105.002) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36",
-          "playInNatPlayer": "true"
-        },
         {
           "name": "06:00 Colorado Avalanche -. Utah Mammoth",
           "image": "https://static.ppvservices.st/assets/thumb/1ee170eaaf03ab9ad031e8d96b861793-thumbnail.jpg",
@@ -891,11 +749,33 @@
       ]
     },
     {
+      "name": "IIHF World Juniors",
+      "image": "https://board.dookeela.live/wp-content/uploads/2024/07/cropped-favicon-32x32-1.png",
+      "stations": [
+        {
+          "name": "06:00 Czechia -. Canada",
+          "image": "https://static.ppvservices.st/assets/thumb/cd98c91bba69f58f7457d4b13b213c80-thumbnail.jpg",
+          "url": "https://ppv.st/live/iihf-world-juniors/2026-12-31/cze-can",
+          "referer": "https://ppv.st/live/iihf-world-juniors/2026-12-31/cze-can",
+          "userAgent": "Mozilla/5.0 (Linux; Android 12; Wiseplay TV Build/SQ1A.220105.002) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36",
+          "playInNatPlayer": "true"
+        },
+        {
+          "name": "08:30 United States -. Sweden",
+          "image": "https://static.ppvservices.st/assets/thumb/741c0b680e1b01abe4ff62efd68363cc-thumbnail.jpg",
+          "url": "https://ppv.st/live/iihf-world-juniors/2026-12-31/usa-swe",
+          "referer": "https://ppv.st/live/iihf-world-juniors/2026-12-31/usa-swe",
+          "userAgent": "Mozilla/5.0 (Linux; Android 12; Wiseplay TV Build/SQ1A.220105.002) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36",
+          "playInNatPlayer": "true"
+        }
+      ]
+    },
+    {
       "name": "PPV",
       "image": "https://board.dookeela.live/wp-content/uploads/2024/07/cropped-favicon-32x32-1.png",
       "stations": [
         {
-          "name": "06:00 Kill Tony LIVE New Year's Eve 2026",
+          "name": "07:30 Kill Tony LIVE New Year's Eve 2026",
           "image": "https://static.ppvservices.st/assets/thumb/b34215465588fabefc5ed64051b4f8fc-thumbnail.jpg",
           "url": "https://ppv.st/live/kill-tony-live-new-years-eve-2026-33049",
           "referer": "https://ppv.st/live/kill-tony-live-new-years-eve-2026-33049",

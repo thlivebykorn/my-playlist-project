@@ -531,30 +531,6 @@
       "image": "https://board.dookeela.live/wp-content/uploads/2024/07/cropped-favicon-32x32-1.png",
       "stations": [
         {
-          "name": "18:30 Cagliari -. Genoa",
-          "image": "https://static.ppvservices.st/assets/thumb/f62b7161830d98d41494ac067340663d-thumbnail.jpg",
-          "url": "https://ppv.st/live/seriea/2027-01-02/cag-gen",
-          "referer": "https://ppv.st/live/seriea/2027-01-02/cag-gen",
-          "userAgent": "Mozilla/5.0 (Linux; Android 12; Wiseplay TV Build/SQ1A.220105.002) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36",
-          "playInNatPlayer": "true"
-        },
-        {
-          "name": "21:00 Fiorentina -. Lazio",
-          "image": "https://static.ppvservices.st/assets/thumb/4e386ec055a6446d5ff1dc729bb7eb9a-thumbnail.jpg",
-          "url": "https://ppv.st/live/seriea/2027-01-02/fio-laz",
-          "referer": "https://ppv.st/live/seriea/2027-01-02/fio-laz",
-          "userAgent": "Mozilla/5.0 (Linux; Android 12; Wiseplay TV Build/SQ1A.220105.002) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36",
-          "playInNatPlayer": "true"
-        },
-        {
-          "name": "21:00 Torino -. Venezia",
-          "image": "https://static.ppvservices.st/assets/thumb/0706baeabc560adf11cc063fb9732771-thumbnail.jpg",
-          "url": "https://ppv.st/live/seriea/2027-01-02/tor-ven",
-          "referer": "https://ppv.st/live/seriea/2027-01-02/tor-ven",
-          "userAgent": "Mozilla/5.0 (Linux; Android 12; Wiseplay TV Build/SQ1A.220105.002) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36",
-          "playInNatPlayer": "true"
-        },
-        {
           "name": "00:00 AS Roma -. Frosinone",
           "image": "https://static.ppvservices.st/assets/thumb/0eb0216da2feb9530d6af996d59e7d42-thumbnail.jpg",
           "url": "https://ppv.st/live/seriea/2027-01-02/roma-fro",
@@ -613,111 +589,9 @@
       ]
     },
     {
-      "name": "Premier League",
-      "image": "https://board.dookeela.live/wp-content/uploads/2024/07/cropped-favicon-32x32-1.png",
-      "stations": [
-        {
-          "name": "19:30 Brighton & Hove Albion -. Manchester United",
-          "image": "https://static.ppvservices.st/assets/thumb/ca4677b2222c00984458d7ee87890149-thumbnail.jpg",
-          "url": "https://ppv.st/live/pl/2027-01-02/bha-mun",
-          "referer": "https://ppv.st/live/pl/2027-01-02/bha-mun",
-          "userAgent": "Mozilla/5.0 (Linux; Android 12; Wiseplay TV Build/SQ1A.220105.002) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36",
-          "playInNatPlayer": "true"
-        },
-        {
-          "name": "22:00 Arsenal -. Ipswich Town",
-          "image": "https://static.ppvservices.st/assets/thumb/3cdcdb896e4c73a61a454bafbec9a6de-thumbnail.jpg",
-          "url": "https://ppv.st/live/pl/2027-01-02/ars-ips",
-          "referer": "https://ppv.st/live/pl/2027-01-02/ars-ips",
-          "userAgent": "Mozilla/5.0 (Linux; Android 12; Wiseplay TV Build/SQ1A.220105.002) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36",
-          "playInNatPlayer": "true"
-        },
-        {
-          "name": "22:00 Brentford -. Crystal Palace",
-          "image": "https://static.ppvservices.st/assets/thumb/f4d35965ed057b4790744d5efec8896a-thumbnail.jpg",
-          "url": "https://ppv.st/live/pl/2027-01-02/bre-cry",
-          "referer": "https://ppv.st/live/pl/2027-01-02/bre-cry",
-          "userAgent": "Mozilla/5.0 (Linux; Android 12; Wiseplay TV Build/SQ1A.220105.002) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36",
-          "playInNatPlayer": "true"
-        },
-        {
-          "name": "22:00 Liverpool -. Coventry City",
-          "image": "https://static.ppvservices.st/assets/thumb/f5cceefb412d7c310de47b82f19493e6-thumbnail.jpg",
-          "url": "https://ppv.st/live/pl/2027-01-02/liv-cov",
-          "referer": "https://ppv.st/live/pl/2027-01-02/liv-cov",
-          "userAgent": "Mozilla/5.0 (Linux; Android 12; Wiseplay TV Build/SQ1A.220105.002) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36",
-          "playInNatPlayer": "true"
-        },
-        {
-          "name": "22:00 Nottingham Forest -. Fulham",
-          "image": "https://static.ppvservices.st/assets/thumb/13af8708a0e6c3b48e91876565aee12e-thumbnail.jpg",
-          "url": "https://ppv.st/live/pl/2027-01-02/nfo-ful",
-          "referer": "https://ppv.st/live/pl/2027-01-02/nfo-ful",
-          "userAgent": "Mozilla/5.0 (Linux; Android 12; Wiseplay TV Build/SQ1A.220105.002) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36",
-          "playInNatPlayer": "true"
-        },
-        {
-          "name": "22:00 Sunderland -. Hull City",
-          "image": "https://static.ppvservices.st/assets/thumb/32ee216112f2d0cab410a4b6e5c7e2f8-thumbnail.jpg",
-          "url": "https://ppv.st/live/pl/2027-01-02/sun-hul",
-          "referer": "https://ppv.st/live/pl/2027-01-02/sun-hul",
-          "userAgent": "Mozilla/5.0 (Linux; Android 12; Wiseplay TV Build/SQ1A.220105.002) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36",
-          "playInNatPlayer": "true"
-        },
-        {
-          "name": "22:00 Goal Rush",
-          "image": "https://static.ppvservices.st/assets/thumb/38fc920f1e8474d74ae5314c519943ae-thumbnail.jpg",
-          "url": "https://ppv.st/live/goal-rush-34602",
-          "referer": "https://ppv.st/live/goal-rush-34602",
-          "userAgent": "Mozilla/5.0 (Linux; Android 12; Wiseplay TV Build/SQ1A.220105.002) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36",
-          "playInNatPlayer": "true"
-        },
-        {
-          "name": "00:30 AFC Bournemouth -. Aston Villa",
-          "image": "https://static.ppvservices.st/assets/thumb/f3bffa5dd029c4df88ba05c1ed0ebc9b-thumbnail.jpg",
-          "url": "https://ppv.st/live/pl/2027-01-02/bou-avl",
-          "referer": "https://ppv.st/live/pl/2027-01-02/bou-avl",
-          "userAgent": "Mozilla/5.0 (Linux; Android 12; Wiseplay TV Build/SQ1A.220105.002) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36",
-          "playInNatPlayer": "true"
-        },
-        {
-          "name": "21:00 Chelsea -. Newcastle United",
-          "image": "https://static.ppvservices.st/assets/thumb/480429f89ee6b4f11b6dd1d514f4cd21-thumbnail.jpg",
-          "url": "https://ppv.st/live/pl/2027-01-03/che-new",
-          "referer": "https://ppv.st/live/pl/2027-01-03/che-new",
-          "userAgent": "Mozilla/5.0 (Linux; Android 12; Wiseplay TV Build/SQ1A.220105.002) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36",
-          "playInNatPlayer": "true"
-        },
-        {
-          "name": "23:30 Manchester City -. Tottenham Hotspur",
-          "image": "https://static.ppvservices.st/assets/thumb/810f199d97cfe5203e57d1d99bc869c2-thumbnail.jpg",
-          "url": "https://ppv.st/live/pl/2027-01-03/mci-tot",
-          "referer": "https://ppv.st/live/pl/2027-01-03/mci-tot",
-          "userAgent": "Mozilla/5.0 (Linux; Android 12; Wiseplay TV Build/SQ1A.220105.002) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36",
-          "playInNatPlayer": "true"
-        }
-      ]
-    },
-    {
       "name": "LaLiga",
       "image": "https://board.dookeela.live/wp-content/uploads/2024/07/cropped-favicon-32x32-1.png",
       "stations": [
-        {
-          "name": "20:00 Rayo Vallecano -. Atlético Madrid",
-          "image": "https://static.ppvservices.st/assets/thumb/e9047637e27a301daf55592ba7c5fe63-thumbnail.jpg",
-          "url": "https://ppv.st/live/laliga/2027-01-02/ray-atm",
-          "referer": "https://ppv.st/live/laliga/2027-01-02/ray-atm",
-          "userAgent": "Mozilla/5.0 (Linux; Android 12; Wiseplay TV Build/SQ1A.220105.002) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36",
-          "playInNatPlayer": "true"
-        },
-        {
-          "name": "22:15 Levante -. Valencia",
-          "image": "https://static.ppvservices.st/assets/thumb/022619d6fed35dc827c108bb6055d470-thumbnail.jpg",
-          "url": "https://ppv.st/live/laliga/2027-01-02/lev-val",
-          "referer": "https://ppv.st/live/laliga/2027-01-02/lev-val",
-          "userAgent": "Mozilla/5.0 (Linux; Android 12; Wiseplay TV Build/SQ1A.220105.002) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36",
-          "playInNatPlayer": "true"
-        },
         {
           "name": "00:30 Real Sociedad -. Osasuna",
           "image": "https://static.ppvservices.st/assets/thumb/0083fb1c929e84e05291629cf0e66e0b-thumbnail.jpg",
@@ -785,17 +659,39 @@
       ]
     },
     {
-      "name": "Ligue 1",
+      "name": "Premier League",
       "image": "https://board.dookeela.live/wp-content/uploads/2024/07/cropped-favicon-32x32-1.png",
       "stations": [
         {
-          "name": "23:00 Brest -. Marseille",
-          "image": "https://static.ppvservices.st/assets/thumb/7c85b017d4414783207ae721b90e0eb7-thumbnail.jpg",
-          "url": "https://ppv.st/live/ligue1/2027-01-02/bre-olm",
-          "referer": "https://ppv.st/live/ligue1/2027-01-02/bre-olm",
+          "name": "00:30 AFC Bournemouth -. Aston Villa",
+          "image": "https://static.ppvservices.st/assets/thumb/f3bffa5dd029c4df88ba05c1ed0ebc9b-thumbnail.jpg",
+          "url": "https://ppv.st/live/pl/2027-01-02/bou-avl",
+          "referer": "https://ppv.st/live/pl/2027-01-02/bou-avl",
           "userAgent": "Mozilla/5.0 (Linux; Android 12; Wiseplay TV Build/SQ1A.220105.002) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36",
           "playInNatPlayer": "true"
         },
+        {
+          "name": "21:00 Chelsea -. Newcastle United",
+          "image": "https://static.ppvservices.st/assets/thumb/480429f89ee6b4f11b6dd1d514f4cd21-thumbnail.jpg",
+          "url": "https://ppv.st/live/pl/2027-01-03/che-new",
+          "referer": "https://ppv.st/live/pl/2027-01-03/che-new",
+          "userAgent": "Mozilla/5.0 (Linux; Android 12; Wiseplay TV Build/SQ1A.220105.002) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36",
+          "playInNatPlayer": "true"
+        },
+        {
+          "name": "23:30 Manchester City -. Tottenham Hotspur",
+          "image": "https://static.ppvservices.st/assets/thumb/810f199d97cfe5203e57d1d99bc869c2-thumbnail.jpg",
+          "url": "https://ppv.st/live/pl/2027-01-03/mci-tot",
+          "referer": "https://ppv.st/live/pl/2027-01-03/mci-tot",
+          "userAgent": "Mozilla/5.0 (Linux; Android 12; Wiseplay TV Build/SQ1A.220105.002) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36",
+          "playInNatPlayer": "true"
+        }
+      ]
+    },
+    {
+      "name": "Ligue 1",
+      "image": "https://board.dookeela.live/wp-content/uploads/2024/07/cropped-favicon-32x32-1.png",
+      "stations": [
         {
           "name": "03:00 AS Monaco -. Nice",
           "image": "https://static.ppvservices.st/assets/thumb/9cebb0a6bb6dd85b73ef582d06990bf8-thumbnail.jpg",
@@ -857,52 +753,6 @@
           "image": "https://static.ppvservices.st/assets/thumb/eeafc600fbb88adc81b45fc649ae4f5d-thumbnail.jpg",
           "url": "https://ppv.st/live/ligue1/2027-01-03/rcl-psg",
           "referer": "https://ppv.st/live/ligue1/2027-01-03/rcl-psg",
-          "userAgent": "Mozilla/5.0 (Linux; Android 12; Wiseplay TV Build/SQ1A.220105.002) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36",
-          "playInNatPlayer": "true"
-        }
-      ]
-    },
-    {
-      "name": "IIHF World Juniors",
-      "image": "https://board.dookeela.live/wp-content/uploads/2024/07/cropped-favicon-32x32-1.png",
-      "stations": [
-        {
-          "name": "23:00 Germany -. Norway",
-          "image": "https://static.ppvservices.st/assets/thumb/403aa82cd91a012903a7795cdb964119-thumbnail.jpg",
-          "url": "https://ppv.st/live/iihf-world-juniors/2027-01-02/ger-nor",
-          "referer": "https://ppv.st/live/iihf-world-juniors/2027-01-02/ger-nor",
-          "userAgent": "Mozilla/5.0 (Linux; Android 12; Wiseplay TV Build/SQ1A.220105.002) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36",
-          "playInNatPlayer": "true"
-        },
-        {
-          "name": "01:00 Finland -. Switzerland",
-          "image": "https://static.ppvservices.st/assets/thumb/a4c377f5c9d5d06262338413a6d8a6f8-thumbnail.jpg",
-          "url": "https://ppv.st/live/iihf-world-juniors/2027-01-02/fin-sui",
-          "referer": "https://ppv.st/live/iihf-world-juniors/2027-01-02/fin-sui",
-          "userAgent": "Mozilla/5.0 (Linux; Android 12; Wiseplay TV Build/SQ1A.220105.002) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36",
-          "playInNatPlayer": "true"
-        },
-        {
-          "name": "03:30 Czechia -. Sweden",
-          "image": "https://static.ppvservices.st/assets/thumb/cb5878c35a0eb4398d762e83e0987894-thumbnail.jpg",
-          "url": "https://ppv.st/live/iihf-world-juniors/2027-01-02/cze-swe",
-          "referer": "https://ppv.st/live/iihf-world-juniors/2027-01-02/cze-swe",
-          "userAgent": "Mozilla/5.0 (Linux; Android 12; Wiseplay TV Build/SQ1A.220105.002) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36",
-          "playInNatPlayer": "true"
-        },
-        {
-          "name": "06:00 United States -. Latvia",
-          "image": "https://static.ppvservices.st/assets/thumb/6bc414dca19e034679ae0a3e8b2d5788-thumbnail.jpg",
-          "url": "https://ppv.st/live/iihf-world-juniors/2027-01-02/usa-lat",
-          "referer": "https://ppv.st/live/iihf-world-juniors/2027-01-02/usa-lat",
-          "userAgent": "Mozilla/5.0 (Linux; Android 12; Wiseplay TV Build/SQ1A.220105.002) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36",
-          "playInNatPlayer": "true"
-        },
-        {
-          "name": "08:30 Canada -. Slovakia",
-          "image": "https://static.ppvservices.st/assets/thumb/87f2c84fa6c1eeabf512cfee78f79d07-thumbnail.jpg",
-          "url": "https://ppv.st/live/iihf-world-juniors/2027-01-02/can-svk",
-          "referer": "https://ppv.st/live/iihf-world-juniors/2027-01-02/can-svk",
           "userAgent": "Mozilla/5.0 (Linux; Android 12; Wiseplay TV Build/SQ1A.220105.002) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36",
           "playInNatPlayer": "true"
         }
@@ -1021,6 +871,44 @@
           "image": "https://static.ppvservices.st/assets/thumb/94e4fa86ef49f1d1ed75c663e57c3f6a-thumbnail.jpg",
           "url": "https://ppv.st/live/nhl/2027-01-02/nyi-sea",
           "referer": "https://ppv.st/live/nhl/2027-01-02/nyi-sea",
+          "userAgent": "Mozilla/5.0 (Linux; Android 12; Wiseplay TV Build/SQ1A.220105.002) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36",
+          "playInNatPlayer": "true"
+        }
+      ]
+    },
+    {
+      "name": "IIHF World Juniors",
+      "image": "https://board.dookeela.live/wp-content/uploads/2024/07/cropped-favicon-32x32-1.png",
+      "stations": [
+        {
+          "name": "01:00 Finland -. Switzerland",
+          "image": "https://static.ppvservices.st/assets/thumb/a4c377f5c9d5d06262338413a6d8a6f8-thumbnail.jpg",
+          "url": "https://ppv.st/live/iihf-world-juniors/2027-01-02/fin-sui",
+          "referer": "https://ppv.st/live/iihf-world-juniors/2027-01-02/fin-sui",
+          "userAgent": "Mozilla/5.0 (Linux; Android 12; Wiseplay TV Build/SQ1A.220105.002) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36",
+          "playInNatPlayer": "true"
+        },
+        {
+          "name": "03:30 Czechia -. Sweden",
+          "image": "https://static.ppvservices.st/assets/thumb/cb5878c35a0eb4398d762e83e0987894-thumbnail.jpg",
+          "url": "https://ppv.st/live/iihf-world-juniors/2027-01-02/cze-swe",
+          "referer": "https://ppv.st/live/iihf-world-juniors/2027-01-02/cze-swe",
+          "userAgent": "Mozilla/5.0 (Linux; Android 12; Wiseplay TV Build/SQ1A.220105.002) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36",
+          "playInNatPlayer": "true"
+        },
+        {
+          "name": "06:00 United States -. Latvia",
+          "image": "https://static.ppvservices.st/assets/thumb/6bc414dca19e034679ae0a3e8b2d5788-thumbnail.jpg",
+          "url": "https://ppv.st/live/iihf-world-juniors/2027-01-02/usa-lat",
+          "referer": "https://ppv.st/live/iihf-world-juniors/2027-01-02/usa-lat",
+          "userAgent": "Mozilla/5.0 (Linux; Android 12; Wiseplay TV Build/SQ1A.220105.002) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36",
+          "playInNatPlayer": "true"
+        },
+        {
+          "name": "08:30 Canada -. Slovakia",
+          "image": "https://static.ppvservices.st/assets/thumb/87f2c84fa6c1eeabf512cfee78f79d07-thumbnail.jpg",
+          "url": "https://ppv.st/live/iihf-world-juniors/2027-01-02/can-svk",
+          "referer": "https://ppv.st/live/iihf-world-juniors/2027-01-02/can-svk",
           "userAgent": "Mozilla/5.0 (Linux; Android 12; Wiseplay TV Build/SQ1A.220105.002) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36",
           "playInNatPlayer": "true"
         }

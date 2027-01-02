@@ -175,202 +175,6 @@
       ]
     },
     {
-      "name": "NBA",
-      "image": "https://board.dookeela.live/wp-content/uploads/2024/07/cropped-favicon-32x32-1.png",
-      "stations": [
-        {
-          "name": "09:30 Boston Celtics -. Utah Jazz",
-          "image": "https://static.ppvservices.st/assets/thumb/ca292f4bfa6da6f9b2e5eec2a3f329ae-thumbnail.jpg",
-          "url": "https://ppv.st/live/nba/2027-01-01/bos-utah",
-          "referer": "https://ppv.st/live/nba/2027-01-01/bos-utah",
-          "userAgent": "Mozilla/5.0 (Linux; Android 12; Wiseplay TV Build/SQ1A.220105.002) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36",
-          "playInNatPlayer": "true"
-        },
-        {
-          "name": "01:00 Cleveland Cavaliers -. Charlotte Hornets",
-          "image": "https://static.ppvservices.st/assets/thumb/a3f7a7908881877a32ce19e4ac7c92aa-thumbnail.jpg",
-          "url": "https://ppv.st/live/nba/2027-01-02/cle-cha",
-          "referer": "https://ppv.st/live/nba/2027-01-02/cle-cha",
-          "userAgent": "Mozilla/5.0 (Linux; Android 12; Wiseplay TV Build/SQ1A.220105.002) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36",
-          "playInNatPlayer": "true"
-        },
-        {
-          "name": "05:00 New York Knicks -. Denver Nuggets",
-          "image": "https://static.ppvservices.st/assets/thumb/87207f1512dcf76e0a5d427e913e0fd2-thumbnail.jpg",
-          "url": "https://ppv.st/live/nba/2027-01-02/ny-den",
-          "referer": "https://ppv.st/live/nba/2027-01-02/ny-den",
-          "userAgent": "Mozilla/5.0 (Linux; Android 12; Wiseplay TV Build/SQ1A.220105.002) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36",
-          "playInNatPlayer": "true"
-        },
-        {
-          "name": "07:00 Minnesota Timberwolves -. Indiana Pacers",
-          "image": "https://static.ppvservices.st/assets/thumb/f0c0b35ddaa1aa961adb05593336956d-thumbnail.jpg",
-          "url": "https://ppv.st/live/nba/2027-01-02/min-ind",
-          "referer": "https://ppv.st/live/nba/2027-01-02/min-ind",
-          "userAgent": "Mozilla/5.0 (Linux; Android 12; Wiseplay TV Build/SQ1A.220105.002) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36",
-          "playInNatPlayer": "true"
-        },
-        {
-          "name": "07:00 Miami Heat -. New Orleans Pelicans",
-          "image": "https://static.ppvservices.st/assets/thumb/dfff35a2a7f6e37d7f6347ca914df8cd-thumbnail.jpg",
-          "url": "https://ppv.st/live/nba/2027-01-02/mia-no",
-          "referer": "https://ppv.st/live/nba/2027-01-02/mia-no",
-          "userAgent": "Mozilla/5.0 (Linux; Android 12; Wiseplay TV Build/SQ1A.220105.002) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36",
-          "playInNatPlayer": "true"
-        },
-        {
-          "name": "07:30 Dallas Mavericks -. Atlanta Hawks",
-          "image": "https://static.ppvservices.st/assets/thumb/25be88ffdb612813db912ed80468ce5b-thumbnail.jpg",
-          "url": "https://ppv.st/live/nba/2027-01-02/dal-atl",
-          "referer": "https://ppv.st/live/nba/2027-01-02/dal-atl",
-          "userAgent": "Mozilla/5.0 (Linux; Android 12; Wiseplay TV Build/SQ1A.220105.002) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36",
-          "playInNatPlayer": "true"
-        },
-        {
-          "name": "08:00 Los Angeles Lakers -. Chicago Bulls",
-          "image": "https://static.ppvservices.st/assets/thumb/c15975c8e1109c525346f2f665f514bd-thumbnail.jpg",
-          "url": "https://ppv.st/live/nba/2027-01-02/lal-chi",
-          "referer": "https://ppv.st/live/nba/2027-01-02/lal-chi",
-          "userAgent": "Mozilla/5.0 (Linux; Android 12; Wiseplay TV Build/SQ1A.220105.002) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36",
-          "playInNatPlayer": "true"
-        },
-        {
-          "name": "08:00 Utah Jazz -. Oklahoma City Thunder",
-          "image": "https://static.ppvservices.st/assets/thumb/0afad4bdbb154cce2df710ba49a0bff6-thumbnail.jpg",
-          "url": "https://ppv.st/live/nba/2027-01-02/utah-okc",
-          "referer": "https://ppv.st/live/nba/2027-01-02/utah-okc",
-          "userAgent": "Mozilla/5.0 (Linux; Android 12; Wiseplay TV Build/SQ1A.220105.002) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36",
-          "playInNatPlayer": "true"
-        },
-        {
-          "name": "08:30 Brooklyn Nets -. Golden State Warriors",
-          "image": "https://static.ppvservices.st/assets/thumb/400f1305eba20b168be73963d42743c3-thumbnail.jpg",
-          "url": "https://ppv.st/live/nba/2027-01-02/bkn-gs",
-          "referer": "https://ppv.st/live/nba/2027-01-02/bkn-gs",
-          "userAgent": "Mozilla/5.0 (Linux; Android 12; Wiseplay TV Build/SQ1A.220105.002) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36",
-          "playInNatPlayer": "true"
-        },
-        {
-          "name": "09:00 Sacramento Kings -. Phoenix Suns",
-          "image": "https://static.ppvservices.st/assets/thumb/930aa102b79e1f08504276eb74283f03-thumbnail.jpg",
-          "url": "https://ppv.st/live/nba/2027-01-02/sac-phx",
-          "referer": "https://ppv.st/live/nba/2027-01-02/sac-phx",
-          "userAgent": "Mozilla/5.0 (Linux; Android 12; Wiseplay TV Build/SQ1A.220105.002) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36",
-          "playInNatPlayer": "true"
-        },
-        {
-          "name": "10:00 Boston Celtics -. Portland Trail Blazers",
-          "image": "https://static.ppvservices.st/assets/thumb/25d6a206ef6b452bbcdfb9b81bd43ef4-thumbnail.jpg",
-          "url": "https://ppv.st/live/nba/2027-01-02/bos-por",
-          "referer": "https://ppv.st/live/nba/2027-01-02/bos-por",
-          "userAgent": "Mozilla/5.0 (Linux; Android 12; Wiseplay TV Build/SQ1A.220105.002) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36",
-          "playInNatPlayer": "true"
-        },
-        {
-          "name": "05:00 Detroit Pistons -. Denver Nuggets",
-          "image": "https://static.ppvservices.st/assets/thumb/9c1c41fb05d00514db7d1b42fcc01c4d-thumbnail.jpg",
-          "url": "https://ppv.st/live/nba/2027-01-03/det-den",
-          "referer": "https://ppv.st/live/nba/2027-01-03/det-den",
-          "userAgent": "Mozilla/5.0 (Linux; Android 12; Wiseplay TV Build/SQ1A.220105.002) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36",
-          "playInNatPlayer": "true"
-        },
-        {
-          "name": "05:30 Charlotte Hornets -. Milwaukee Bucks",
-          "image": "https://static.ppvservices.st/assets/thumb/bd5ae82531bd564478e2a3e47a9c6b91-thumbnail.jpg",
-          "url": "https://ppv.st/live/nba/2027-01-03/cha-mil",
-          "referer": "https://ppv.st/live/nba/2027-01-03/cha-mil",
-          "userAgent": "Mozilla/5.0 (Linux; Android 12; Wiseplay TV Build/SQ1A.220105.002) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36",
-          "playInNatPlayer": "true"
-        },
-        {
-          "name": "06:00 Memphis Grizzlies -. Orlando Magic",
-          "image": "https://static.ppvservices.st/assets/thumb/ae49f3790c2755304cb3f1b3e4b69eb3-thumbnail.jpg",
-          "url": "https://ppv.st/live/nba/2027-01-03/mem-orl",
-          "referer": "https://ppv.st/live/nba/2027-01-03/mem-orl",
-          "userAgent": "Mozilla/5.0 (Linux; Android 12; Wiseplay TV Build/SQ1A.220105.002) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36",
-          "playInNatPlayer": "true"
-        },
-        {
-          "name": "07:00 Los Angeles Lakers -. Toronto Raptors",
-          "image": "https://static.ppvservices.st/assets/thumb/5ccbb5eec8585990fb3d758631756d71-thumbnail.jpg",
-          "url": "https://ppv.st/live/nba/2027-01-03/lal-tor",
-          "referer": "https://ppv.st/live/nba/2027-01-03/lal-tor",
-          "userAgent": "Mozilla/5.0 (Linux; Android 12; Wiseplay TV Build/SQ1A.220105.002) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36",
-          "playInNatPlayer": "true"
-        },
-        {
-          "name": "07:00 LA Clippers -. Washington Wizards",
-          "image": "https://static.ppvservices.st/assets/thumb/2a1f4b594f0f829de899fe502b6f089c-thumbnail.jpg",
-          "url": "https://ppv.st/live/nba/2027-01-03/lac-wsh",
-          "referer": "https://ppv.st/live/nba/2027-01-03/lac-wsh",
-          "userAgent": "Mozilla/5.0 (Linux; Android 12; Wiseplay TV Build/SQ1A.220105.002) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36",
-          "playInNatPlayer": "true"
-        },
-        {
-          "name": "07:00 Cleveland Cavaliers -. Houston Rockets",
-          "image": "https://static.ppvservices.st/assets/thumb/4d627eaad5d5bfdb8832956eadcb35d3-thumbnail.jpg",
-          "url": "https://ppv.st/live/nba/2027-01-03/cle-hou",
-          "referer": "https://ppv.st/live/nba/2027-01-03/cle-hou",
-          "userAgent": "Mozilla/5.0 (Linux; Android 12; Wiseplay TV Build/SQ1A.220105.002) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36",
-          "playInNatPlayer": "true"
-        },
-        {
-          "name": "07:00 San Antonio Spurs -. Minnesota Timberwolves",
-          "image": "https://static.ppvservices.st/assets/thumb/b95d818c22a212c3d76cb9cbb5eb34c1-thumbnail.jpg",
-          "url": "https://ppv.st/live/nba/2027-01-03/sa-min",
-          "referer": "https://ppv.st/live/nba/2027-01-03/sa-min",
-          "userAgent": "Mozilla/5.0 (Linux; Android 12; Wiseplay TV Build/SQ1A.220105.002) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36",
-          "playInNatPlayer": "true"
-        },
-        {
-          "name": "08:00 Sacramento Kings -. Oklahoma City Thunder",
-          "image": "https://static.ppvservices.st/assets/thumb/6b2d08543de77c447e0523360b9ae001-thumbnail.jpg",
-          "url": "https://ppv.st/live/nba/2027-01-03/sac-okc",
-          "referer": "https://ppv.st/live/nba/2027-01-03/sac-okc",
-          "userAgent": "Mozilla/5.0 (Linux; Android 12; Wiseplay TV Build/SQ1A.220105.002) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36",
-          "playInNatPlayer": "true"
-        }
-      ]
-    },
-    {
-      "name": "NBL",
-      "image": "https://board.dookeela.live/wp-content/uploads/2024/07/cropped-favicon-32x32-1.png",
-      "stations": [
-        {
-          "name": "13:30 Illawarra Hawks -. Cairns Taipans",
-          "image": "https://static.ppvservices.st/assets/thumb/268e6f536327b4e614ae56d331fc6b76-thumbnail.jpg",
-          "url": "https://ppv.st/live/nbl/2027-01-02/hwk-cns",
-          "referer": "https://ppv.st/live/nbl/2027-01-02/hwk-cns",
-          "userAgent": "Mozilla/5.0 (Linux; Android 12; Wiseplay TV Build/SQ1A.220105.002) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36",
-          "playInNatPlayer": "true"
-        },
-        {
-          "name": "15:30 Adelaide 36ers -. South East Melbourne Phoenix",
-          "image": "https://static.ppvservices.st/assets/thumb/42d7a36ab190da9b6fb854fb7c8050ff-thumbnail.jpg",
-          "url": "https://ppv.st/live/nbl/2027-01-02/adl-pnx",
-          "referer": "https://ppv.st/live/nbl/2027-01-02/adl-pnx",
-          "userAgent": "Mozilla/5.0 (Linux; Android 12; Wiseplay TV Build/SQ1A.220105.002) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36",
-          "playInNatPlayer": "true"
-        },
-        {
-          "name": "11:00 New Zealand Breakers -. Perth Wildcats",
-          "image": "https://static.ppvservices.st/assets/thumb/55fe029b9e66127b3f5a262a491548c4-thumbnail.jpg",
-          "url": "https://ppv.st/live/nbl/2027-01-03/nzl-per",
-          "referer": "https://ppv.st/live/nbl/2027-01-03/nzl-per",
-          "userAgent": "Mozilla/5.0 (Linux; Android 12; Wiseplay TV Build/SQ1A.220105.002) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36",
-          "playInNatPlayer": "true"
-        },
-        {
-          "name": "13:00 Brisbane Bullets -. Melbourne United",
-          "image": "https://static.ppvservices.st/assets/thumb/410e5b45295288abb0af3a8de4536dcd-thumbnail.jpg",
-          "url": "https://ppv.st/live/nbl/2027-01-03/bri-mel",
-          "referer": "https://ppv.st/live/nbl/2027-01-03/bri-mel",
-          "userAgent": "Mozilla/5.0 (Linux; Android 12; Wiseplay TV Build/SQ1A.220105.002) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36",
-          "playInNatPlayer": "true"
-        }
-      ]
-    },
-    {
       "name": "College Basketball",
       "image": "https://board.dookeela.live/wp-content/uploads/2024/07/cropped-favicon-32x32-1.png",
       "stations": [
@@ -523,6 +327,178 @@
           "image": "https://static.ppvservices.st/assets/thumb/e8548136af0762de5e2af9efd61ac12b-thumbnail.jpg",
           "url": "https://ppv.st/live/cbb/2027-01-03/sju-btlr",
           "referer": "https://ppv.st/live/cbb/2027-01-03/sju-btlr",
+          "userAgent": "Mozilla/5.0 (Linux; Android 12; Wiseplay TV Build/SQ1A.220105.002) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36",
+          "playInNatPlayer": "true"
+        }
+      ]
+    },
+    {
+      "name": "NBA",
+      "image": "https://board.dookeela.live/wp-content/uploads/2024/07/cropped-favicon-32x32-1.png",
+      "stations": [
+        {
+          "name": "01:00 Cleveland Cavaliers -. Charlotte Hornets",
+          "image": "https://static.ppvservices.st/assets/thumb/a3f7a7908881877a32ce19e4ac7c92aa-thumbnail.jpg",
+          "url": "https://ppv.st/live/nba/2027-01-02/cle-cha",
+          "referer": "https://ppv.st/live/nba/2027-01-02/cle-cha",
+          "userAgent": "Mozilla/5.0 (Linux; Android 12; Wiseplay TV Build/SQ1A.220105.002) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36",
+          "playInNatPlayer": "true"
+        },
+        {
+          "name": "05:00 New York Knicks -. Denver Nuggets",
+          "image": "https://static.ppvservices.st/assets/thumb/87207f1512dcf76e0a5d427e913e0fd2-thumbnail.jpg",
+          "url": "https://ppv.st/live/nba/2027-01-02/ny-den",
+          "referer": "https://ppv.st/live/nba/2027-01-02/ny-den",
+          "userAgent": "Mozilla/5.0 (Linux; Android 12; Wiseplay TV Build/SQ1A.220105.002) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36",
+          "playInNatPlayer": "true"
+        },
+        {
+          "name": "07:00 Minnesota Timberwolves -. Indiana Pacers",
+          "image": "https://static.ppvservices.st/assets/thumb/f0c0b35ddaa1aa961adb05593336956d-thumbnail.jpg",
+          "url": "https://ppv.st/live/nba/2027-01-02/min-ind",
+          "referer": "https://ppv.st/live/nba/2027-01-02/min-ind",
+          "userAgent": "Mozilla/5.0 (Linux; Android 12; Wiseplay TV Build/SQ1A.220105.002) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36",
+          "playInNatPlayer": "true"
+        },
+        {
+          "name": "07:00 Miami Heat -. New Orleans Pelicans",
+          "image": "https://static.ppvservices.st/assets/thumb/dfff35a2a7f6e37d7f6347ca914df8cd-thumbnail.jpg",
+          "url": "https://ppv.st/live/nba/2027-01-02/mia-no",
+          "referer": "https://ppv.st/live/nba/2027-01-02/mia-no",
+          "userAgent": "Mozilla/5.0 (Linux; Android 12; Wiseplay TV Build/SQ1A.220105.002) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36",
+          "playInNatPlayer": "true"
+        },
+        {
+          "name": "07:30 Dallas Mavericks -. Atlanta Hawks",
+          "image": "https://static.ppvservices.st/assets/thumb/25be88ffdb612813db912ed80468ce5b-thumbnail.jpg",
+          "url": "https://ppv.st/live/nba/2027-01-02/dal-atl",
+          "referer": "https://ppv.st/live/nba/2027-01-02/dal-atl",
+          "userAgent": "Mozilla/5.0 (Linux; Android 12; Wiseplay TV Build/SQ1A.220105.002) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36",
+          "playInNatPlayer": "true"
+        },
+        {
+          "name": "08:00 Los Angeles Lakers -. Chicago Bulls",
+          "image": "https://static.ppvservices.st/assets/thumb/c15975c8e1109c525346f2f665f514bd-thumbnail.jpg",
+          "url": "https://ppv.st/live/nba/2027-01-02/lal-chi",
+          "referer": "https://ppv.st/live/nba/2027-01-02/lal-chi",
+          "userAgent": "Mozilla/5.0 (Linux; Android 12; Wiseplay TV Build/SQ1A.220105.002) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36",
+          "playInNatPlayer": "true"
+        },
+        {
+          "name": "08:00 Utah Jazz -. Oklahoma City Thunder",
+          "image": "https://static.ppvservices.st/assets/thumb/0afad4bdbb154cce2df710ba49a0bff6-thumbnail.jpg",
+          "url": "https://ppv.st/live/nba/2027-01-02/utah-okc",
+          "referer": "https://ppv.st/live/nba/2027-01-02/utah-okc",
+          "userAgent": "Mozilla/5.0 (Linux; Android 12; Wiseplay TV Build/SQ1A.220105.002) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36",
+          "playInNatPlayer": "true"
+        },
+        {
+          "name": "08:30 Brooklyn Nets -. Golden State Warriors",
+          "image": "https://static.ppvservices.st/assets/thumb/400f1305eba20b168be73963d42743c3-thumbnail.jpg",
+          "url": "https://ppv.st/live/nba/2027-01-02/bkn-gs",
+          "referer": "https://ppv.st/live/nba/2027-01-02/bkn-gs",
+          "userAgent": "Mozilla/5.0 (Linux; Android 12; Wiseplay TV Build/SQ1A.220105.002) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36",
+          "playInNatPlayer": "true"
+        },
+        {
+          "name": "09:00 Sacramento Kings -. Phoenix Suns",
+          "image": "https://static.ppvservices.st/assets/thumb/930aa102b79e1f08504276eb74283f03-thumbnail.jpg",
+          "url": "https://ppv.st/live/nba/2027-01-02/sac-phx",
+          "referer": "https://ppv.st/live/nba/2027-01-02/sac-phx",
+          "userAgent": "Mozilla/5.0 (Linux; Android 12; Wiseplay TV Build/SQ1A.220105.002) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36",
+          "playInNatPlayer": "true"
+        },
+        {
+          "name": "10:00 Boston Celtics -. Portland Trail Blazers",
+          "image": "https://static.ppvservices.st/assets/thumb/25d6a206ef6b452bbcdfb9b81bd43ef4-thumbnail.jpg",
+          "url": "https://ppv.st/live/nba/2027-01-02/bos-por",
+          "referer": "https://ppv.st/live/nba/2027-01-02/bos-por",
+          "userAgent": "Mozilla/5.0 (Linux; Android 12; Wiseplay TV Build/SQ1A.220105.002) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36",
+          "playInNatPlayer": "true"
+        },
+        {
+          "name": "05:00 Detroit Pistons -. Denver Nuggets",
+          "image": "https://static.ppvservices.st/assets/thumb/9c1c41fb05d00514db7d1b42fcc01c4d-thumbnail.jpg",
+          "url": "https://ppv.st/live/nba/2027-01-03/det-den",
+          "referer": "https://ppv.st/live/nba/2027-01-03/det-den",
+          "userAgent": "Mozilla/5.0 (Linux; Android 12; Wiseplay TV Build/SQ1A.220105.002) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36",
+          "playInNatPlayer": "true"
+        },
+        {
+          "name": "05:30 Charlotte Hornets -. Milwaukee Bucks",
+          "image": "https://static.ppvservices.st/assets/thumb/bd5ae82531bd564478e2a3e47a9c6b91-thumbnail.jpg",
+          "url": "https://ppv.st/live/nba/2027-01-03/cha-mil",
+          "referer": "https://ppv.st/live/nba/2027-01-03/cha-mil",
+          "userAgent": "Mozilla/5.0 (Linux; Android 12; Wiseplay TV Build/SQ1A.220105.002) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36",
+          "playInNatPlayer": "true"
+        },
+        {
+          "name": "06:00 Memphis Grizzlies -. Orlando Magic",
+          "image": "https://static.ppvservices.st/assets/thumb/ae49f3790c2755304cb3f1b3e4b69eb3-thumbnail.jpg",
+          "url": "https://ppv.st/live/nba/2027-01-03/mem-orl",
+          "referer": "https://ppv.st/live/nba/2027-01-03/mem-orl",
+          "userAgent": "Mozilla/5.0 (Linux; Android 12; Wiseplay TV Build/SQ1A.220105.002) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36",
+          "playInNatPlayer": "true"
+        },
+        {
+          "name": "07:00 Los Angeles Lakers -. Toronto Raptors",
+          "image": "https://static.ppvservices.st/assets/thumb/5ccbb5eec8585990fb3d758631756d71-thumbnail.jpg",
+          "url": "https://ppv.st/live/nba/2027-01-03/lal-tor",
+          "referer": "https://ppv.st/live/nba/2027-01-03/lal-tor",
+          "userAgent": "Mozilla/5.0 (Linux; Android 12; Wiseplay TV Build/SQ1A.220105.002) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36",
+          "playInNatPlayer": "true"
+        },
+        {
+          "name": "07:00 LA Clippers -. Washington Wizards",
+          "image": "https://static.ppvservices.st/assets/thumb/2a1f4b594f0f829de899fe502b6f089c-thumbnail.jpg",
+          "url": "https://ppv.st/live/nba/2027-01-03/lac-wsh",
+          "referer": "https://ppv.st/live/nba/2027-01-03/lac-wsh",
+          "userAgent": "Mozilla/5.0 (Linux; Android 12; Wiseplay TV Build/SQ1A.220105.002) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36",
+          "playInNatPlayer": "true"
+        },
+        {
+          "name": "07:00 Cleveland Cavaliers -. Houston Rockets",
+          "image": "https://static.ppvservices.st/assets/thumb/4d627eaad5d5bfdb8832956eadcb35d3-thumbnail.jpg",
+          "url": "https://ppv.st/live/nba/2027-01-03/cle-hou",
+          "referer": "https://ppv.st/live/nba/2027-01-03/cle-hou",
+          "userAgent": "Mozilla/5.0 (Linux; Android 12; Wiseplay TV Build/SQ1A.220105.002) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36",
+          "playInNatPlayer": "true"
+        },
+        {
+          "name": "07:00 San Antonio Spurs -. Minnesota Timberwolves",
+          "image": "https://static.ppvservices.st/assets/thumb/b95d818c22a212c3d76cb9cbb5eb34c1-thumbnail.jpg",
+          "url": "https://ppv.st/live/nba/2027-01-03/sa-min",
+          "referer": "https://ppv.st/live/nba/2027-01-03/sa-min",
+          "userAgent": "Mozilla/5.0 (Linux; Android 12; Wiseplay TV Build/SQ1A.220105.002) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36",
+          "playInNatPlayer": "true"
+        },
+        {
+          "name": "08:00 Sacramento Kings -. Oklahoma City Thunder",
+          "image": "https://static.ppvservices.st/assets/thumb/6b2d08543de77c447e0523360b9ae001-thumbnail.jpg",
+          "url": "https://ppv.st/live/nba/2027-01-03/sac-okc",
+          "referer": "https://ppv.st/live/nba/2027-01-03/sac-okc",
+          "userAgent": "Mozilla/5.0 (Linux; Android 12; Wiseplay TV Build/SQ1A.220105.002) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36",
+          "playInNatPlayer": "true"
+        }
+      ]
+    },
+    {
+      "name": "NBL",
+      "image": "https://board.dookeela.live/wp-content/uploads/2024/07/cropped-favicon-32x32-1.png",
+      "stations": [
+        {
+          "name": "11:00 New Zealand Breakers -. Perth Wildcats",
+          "image": "https://static.ppvservices.st/assets/thumb/55fe029b9e66127b3f5a262a491548c4-thumbnail.jpg",
+          "url": "https://ppv.st/live/nbl/2027-01-03/nzl-per",
+          "referer": "https://ppv.st/live/nbl/2027-01-03/nzl-per",
+          "userAgent": "Mozilla/5.0 (Linux; Android 12; Wiseplay TV Build/SQ1A.220105.002) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36",
+          "playInNatPlayer": "true"
+        },
+        {
+          "name": "13:00 Brisbane Bullets -. Melbourne United",
+          "image": "https://static.ppvservices.st/assets/thumb/410e5b45295288abb0af3a8de4536dcd-thumbnail.jpg",
+          "url": "https://ppv.st/live/nbl/2027-01-03/bri-mel",
+          "referer": "https://ppv.st/live/nbl/2027-01-03/bri-mel",
           "userAgent": "Mozilla/5.0 (Linux; Android 12; Wiseplay TV Build/SQ1A.220105.002) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36",
           "playInNatPlayer": "true"
         }
@@ -685,6 +661,14 @@
           "image": "https://static.ppvservices.st/assets/thumb/32ee216112f2d0cab410a4b6e5c7e2f8-thumbnail.jpg",
           "url": "https://ppv.st/live/pl/2027-01-02/sun-hul",
           "referer": "https://ppv.st/live/pl/2027-01-02/sun-hul",
+          "userAgent": "Mozilla/5.0 (Linux; Android 12; Wiseplay TV Build/SQ1A.220105.002) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36",
+          "playInNatPlayer": "true"
+        },
+        {
+          "name": "22:00 Goal Rush",
+          "image": "https://static.ppvservices.st/assets/thumb/38fc920f1e8474d74ae5314c519943ae-thumbnail.jpg",
+          "url": "https://ppv.st/live/goal-rush-34602",
+          "referer": "https://ppv.st/live/goal-rush-34602",
           "userAgent": "Mozilla/5.0 (Linux; Android 12; Wiseplay TV Build/SQ1A.220105.002) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36",
           "playInNatPlayer": "true"
         },
@@ -873,6 +857,52 @@
           "image": "https://static.ppvservices.st/assets/thumb/eeafc600fbb88adc81b45fc649ae4f5d-thumbnail.jpg",
           "url": "https://ppv.st/live/ligue1/2027-01-03/rcl-psg",
           "referer": "https://ppv.st/live/ligue1/2027-01-03/rcl-psg",
+          "userAgent": "Mozilla/5.0 (Linux; Android 12; Wiseplay TV Build/SQ1A.220105.002) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36",
+          "playInNatPlayer": "true"
+        }
+      ]
+    },
+    {
+      "name": "IIHF World Juniors",
+      "image": "https://board.dookeela.live/wp-content/uploads/2024/07/cropped-favicon-32x32-1.png",
+      "stations": [
+        {
+          "name": "23:00 Germany -. Norway",
+          "image": "https://static.ppvservices.st/assets/thumb/403aa82cd91a012903a7795cdb964119-thumbnail.jpg",
+          "url": "https://ppv.st/live/iihf-world-juniors/2027-01-02/ger-nor",
+          "referer": "https://ppv.st/live/iihf-world-juniors/2027-01-02/ger-nor",
+          "userAgent": "Mozilla/5.0 (Linux; Android 12; Wiseplay TV Build/SQ1A.220105.002) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36",
+          "playInNatPlayer": "true"
+        },
+        {
+          "name": "01:00 Finland -. Switzerland",
+          "image": "https://static.ppvservices.st/assets/thumb/a4c377f5c9d5d06262338413a6d8a6f8-thumbnail.jpg",
+          "url": "https://ppv.st/live/iihf-world-juniors/2027-01-02/fin-sui",
+          "referer": "https://ppv.st/live/iihf-world-juniors/2027-01-02/fin-sui",
+          "userAgent": "Mozilla/5.0 (Linux; Android 12; Wiseplay TV Build/SQ1A.220105.002) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36",
+          "playInNatPlayer": "true"
+        },
+        {
+          "name": "03:30 Czechia -. Sweden",
+          "image": "https://static.ppvservices.st/assets/thumb/cb5878c35a0eb4398d762e83e0987894-thumbnail.jpg",
+          "url": "https://ppv.st/live/iihf-world-juniors/2027-01-02/cze-swe",
+          "referer": "https://ppv.st/live/iihf-world-juniors/2027-01-02/cze-swe",
+          "userAgent": "Mozilla/5.0 (Linux; Android 12; Wiseplay TV Build/SQ1A.220105.002) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36",
+          "playInNatPlayer": "true"
+        },
+        {
+          "name": "06:00 United States -. Latvia",
+          "image": "https://static.ppvservices.st/assets/thumb/6bc414dca19e034679ae0a3e8b2d5788-thumbnail.jpg",
+          "url": "https://ppv.st/live/iihf-world-juniors/2027-01-02/usa-lat",
+          "referer": "https://ppv.st/live/iihf-world-juniors/2027-01-02/usa-lat",
+          "userAgent": "Mozilla/5.0 (Linux; Android 12; Wiseplay TV Build/SQ1A.220105.002) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36",
+          "playInNatPlayer": "true"
+        },
+        {
+          "name": "08:30 Canada -. Slovakia",
+          "image": "https://static.ppvservices.st/assets/thumb/87f2c84fa6c1eeabf512cfee78f79d07-thumbnail.jpg",
+          "url": "https://ppv.st/live/iihf-world-juniors/2027-01-02/can-svk",
+          "referer": "https://ppv.st/live/iihf-world-juniors/2027-01-02/can-svk",
           "userAgent": "Mozilla/5.0 (Linux; Android 12; Wiseplay TV Build/SQ1A.220105.002) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36",
           "playInNatPlayer": "true"
         }
